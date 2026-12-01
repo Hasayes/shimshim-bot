@@ -1,8 +1,5 @@
 {
   "sent": [
-    "6b92d103c1bab61d7a892aa072446e31",
-    "a29d4add3f1daa6c0eaee8029596e029",
-    "93c0f48538ebc44189c36ce3cb36efb6",
     "81b399db0fc810d6cfeb07e28bbb3892",
     "1be187a123166177bb300c363ea6ee47",
     "9d4eaeef710b88f2e7a82fa16265228a",
@@ -1499,7 +1496,10 @@
     "ddcc6d62bd2fa6217e4b1af85fa05e1f",
     "87dd859b2038deaccbd00cb8f487214a",
     "b25e5d274fac29688169eb0642215748",
-    "c47ea751da43c8fa77baa3ea9e7f4a3b"
+    "c47ea751da43c8fa77baa3ea9e7f4a3b",
+    "e23702caa157fb709c668f2179217322",
+    "2ab17d1224489445a93da3ad00a35727",
+    "ca3efd25fbb5a63ce6e24694e90225bd"
   ],
   "deals": {
     "thompson -> arsenal": 2,
@@ -2117,7 +2117,6 @@
     "interest: nouri -> manchester united"
   ],
   "titles": [
-    "tottenham make enquiry for \u20ac35m striker with 11 goals in 11 games as arsenal and",
     "pochettino green lights man utd exit no 1 as \u00a383m replacement signing eyed",
     "transfer rumors, news: man united considering osimhen swoop",
     "transfer rumors, news: arsenal eyeing wolves' matheus cunha",
@@ -2416,7 +2415,8 @@
     "real madrid to complete first january 2027 signing this week",
     "alejandro garnacho set for shock january move? chelsea starlet linked with emoti",
     "rio ngumoha contract talks crumble with liverpool to decide on painful bayern mu",
-    "man utd: romano confirms striker \u2018offer\u2019 as he outlines latest transfer plan"
+    "man utd: romano confirms striker \u2018offer\u2019 as he outlines latest transfer plan",
+    "struggling man utd offered exiled tottenham flop richarlison as mauricio pochett"
   ],
   "tg_update_offset": 263617426,
   "photos": {

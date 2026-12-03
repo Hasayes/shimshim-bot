@@ -1,7 +1,5 @@
 {
   "sent": [
-    "2896379ee639c0f5f352e46873a69a0f",
-    "f47aa74944f0b6d16d6583f07d0d4dd3",
     "07b530b357929cda815018bd29601373",
     "eef7eac5298d59a95f646d27d2e8a3fd",
     "8d7d69ac4c5374603dc6d7068de92ef9",
@@ -1499,7 +1497,9 @@
     "023351676267d164dc3241c31872d4b3",
     "20e6115a90c08b9646a1769b8151be26",
     "8966dfd10b9e953a52b98578a739c24d",
-    "ab190a4e6efe00ed393e8581915dff95"
+    "ab190a4e6efe00ed393e8581915dff95",
+    "411fd61a3f99e2726d3755dca305ea16",
+    "2355e977fe5374673b53c2ec4d923598"
   ],
   "deals": {
     "thompson -> arsenal": 2,
@@ -2117,8 +2117,6 @@
     "interest: nouri -> manchester united"
   ],
   "titles": [
-    "\ud83d\udea8 former barcelona, al ittihad and real betis director ramon planes signs in tod",
-    "\ud83d\udd25 inter eye donnarumma, roma want cambiaghi, inacio update: today's news",
     "barcelona stand firm on bastoni deal despite inter's demands",
     "\ud83d\udea8 man uniter ceo omar berrada: \u201cwhen you sign a player that doesn't work out for",
     "\ud83d\udea8 florentino perez: \u201cwe are facing a massive fraud that affected the entire syst",
@@ -2416,7 +2414,9 @@
     "bayern munich news and rumours: will they sign italy's rising star?",
     "man united monitoring 28 year old defensive target amid growing contract uncerta",
     "man utd transfer news: red devils boost as future of bargain left back target re",
-    "man utd transfer news: david raum reacts to rb leipzig offer to stop old traffor"
+    "man utd transfer news: david raum reacts to rb leipzig offer to stop old traffor",
+    "newcastle react after liverpool make enquiries for world record transfer",
+    "bayern munich actively looking at nicolo tresoldi"
   ],
   "tg_update_offset": 263617426,
   "photos": {

@@ -1,7 +1,5 @@
 {
   "sent": [
-    "b5f376212674c65d61fb84926c33b650",
-    "7222a67111c6915fbd31a85c372ffbd5",
     "98f09dcf6da9514d80030af6012deb03",
     "f8bb719c228e504d32b77e729cfdb2de",
     "9c300f699ceb4d2b90e16d1bf7a9d821",
@@ -1499,7 +1497,9 @@
     "a04b3aa7fe0f93741cf0f85d01b726dc",
     "48d5017af98fb85de5a30ae6fb8e809d",
     "d48ba8e2e4ce73285e5165edb09ba64d",
-    "20105a21a53b668ffafcefa10cb9683c"
+    "20105a21a53b668ffafcefa10cb9683c",
+    "57f76f2035e8567aad7e9525b2b2115c",
+    "f0287200383f16b59f3d67918337cd40"
   ],
   "deals": {
     "thompson -> arsenal": 2,
@@ -2117,8 +2117,6 @@
     "interest: nouri -> manchester united"
   ],
   "titles": [
-    "\ud83d\udea8 \ud83d\udc99 \u2764\ufe0f official: xavi espart signs new contract at barcelona until june 2030 \u201csi",
-    "\ud83d\udea8 man united ceo omar berrada: \u201cwe have had 3 permanent managers in 3 seasons, w",
     "\ud83d\udea8 \ud83e\udd0d brahim diaz has signed a new deal at real madrid until june 2031, club state",
     "\ud83d\udea8 \ud83d\udd35 \u26aa\ufe0f brighton have agreed new deal with pascal gro\u00df until june 2028, signed to",
     "\ud83d\udea8 antonio conte on not becoming new man united coach: \u201cif anyone is frightened b",
@@ -2416,7 +2414,9 @@
     "man utd react after learning how much como want for nico paz",
     "liverpool: fabrizio romano reveals virgil van dijk private verdict on joining ba",
     "jj gabriel transfer from manchester united to real madrid not in danger despite ",
-    "strong possibility of bruno fernandes leaving united"
+    "strong possibility of bruno fernandes leaving united",
+    "liverpool could hijack chelsea in january to seal triple deal with one close to ",
+    "everton handed green light to sign tammy abraham in january"
   ],
   "tg_update_offset": 263617426,
   "photos": {

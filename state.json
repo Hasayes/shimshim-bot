@@ -1,7 +1,5 @@
 {
   "sent": [
-    "0e4f4e90f6a10763249a21b920c5f856",
-    "50e97ea98a527940210a729393b91f2a",
     "b84aed765a33cba5f2537c6aa6569975",
     "6341a14bf284f1bc951ef548aba86665",
     "2be4cb5e6e49d32ef3847e99f7e1c6c1",
@@ -1499,7 +1497,9 @@
     "89d5585e9060797ea427a43b28b60ec0",
     "21f39a2997007acdc8ea23b95dddfee0",
     "f2a651c4206fb2e7b53053f8754bb55f",
-    "e2074a5acc15e1da627e8959197579ce"
+    "e2074a5acc15e1da627e8959197579ce",
+    "5aed6f63cec5929c1d6084c3ec0c716d",
+    "de82c33078e84542786744e88e2f9880"
   ],
   "deals": {
     "thompson -> arsenal": 2,
@@ -2117,7 +2117,6 @@
     "interest: nouri -> manchester united"
   ],
   "titles": [
-    "second victim of \u2018huge\u2019 man utd \u2018shake up\u2019 revealed with berrada safe \u2018for now\u2019",
     "bayern make ngumoha their 'top target' as talks revealed euro transfer news",
     "man utd: key figure joins wilcox in old trafford exit as massive ineos shake up ",
     "\"right at the top of the list\": bayern munich's reported top winter transfer tar",
@@ -2416,7 +2415,8 @@
     "man utd takeover: beckham led saudi bid to buy out glazers driven by two social ",
     "cristiano ronaldo\u2019s al nassr receives clarity on joao felix\u2019s future amid barcel",
     "report: inter, juventus, como and fiorentina eye shakhtar\u2019s brazilian duo",
-    "\ud83d\udd25 roma eye a top star, inter's sacrifice, kdb to psv: today's news"
+    "\ud83d\udd25 roma eye a top star, inter's sacrifice, kdb to psv: today's news",
+    "'100 per cent': final decision made on real madrid star's future"
   ],
   "tg_update_offset": 263617426,
   "photos": {

@@ -1,5 +1,29 @@
 [
  {
+  "id": "65c4d8188a2b5cc762e93c5c04147cb2",
+  "ts": "2026-12-22T01:00:49+00:00",
+  "kind": "deal",
+  "photo": "https://r2.thesportsdb.com/images/media/player/cutout/qgim7p1757016148.png/small",
+  "stage": "Completed",
+  "player": "Richarlison",
+  "position": "\u2014",
+  "age": "\u2014",
+  "from_club": "Tottenham Hotspur",
+  "to_club": "Trabzonspor",
+  "fee": "\u00a310m",
+  "style": "Energetic and direct forward with strong work rate and physical presence in the final third.",
+  "fit": "Deploy as a rotational attacking option who can provide intensity and pressing to support Trabzonspor's offensive transitions.",
+  "source": "BBC",
+  "sources": [
+   "BBC"
+  ],
+  "srcTier": "tier1",
+  "summary": "Tottenham have agreed to sell Richarlison to Trabzonspor for \u00a310m.",
+  "outlet": "google",
+  "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOZEtEdkRGMWNvRU5FYnFlWGp4TUJGUUxDUEtCa0dORjVHdTNfSnViWmNDVnU5N3VBbmpOeG9QeTlRRnFuU1ZVRWg3X3lTVGJIbjQ5RmJhUUhwR0QxWWJVT0trMFprS1l4ZFlJTTZoVlF3bndwMjFxYTd2alNKUFdlZWlqYWVSZTB2NzdjcTFTRjZaNmhKelk0Y24tcV9fYkZmZkJMbTZWc1lSOVgwUVF0QnNIajN5eHFjaEhGT25iLTFHcGNfUWV6MElzSl9UZUp3Z2VRVGZzUUplZFM5NXRKZjU0WWpmM1NwZEZMWE9B?oc=5",
+  "title": "BBC: Tottenham agree to sell Richarlison to Trabzonzpor for \u00a310m - Cartilage Free Captain"
+ },
+ {
   "id": "3abda99e67dedcc93cac7ed0de837811",
   "ts": "2026-11-27T00:30:47+00:00",
   "kind": "deal",

@@ -1,7 +1,5 @@
 {
   "sent": [
-    "c3c5cba19b3ef494c5bd32433edbde84",
-    "e5ec19a31a69814efcf5b449256e48af",
     "e5014c7e005e2a4aac3ed1335c9e2079",
     "496e09e71ae25ff5c11b1aa3660e6598",
     "fe55a58abd390c6c2791d6b7e38b2231",
@@ -1499,7 +1497,9 @@
     "0ae4866f9d7df255810093ecd9c642e7",
     "61d8570b82e0e88a9ba8631862999c03",
     "667714699e6924e3e2e75b18d71094ef",
-    "8aef4cde415cbe7aac31f2f3ae5a69b9"
+    "8aef4cde415cbe7aac31f2f3ae5a69b9",
+    "87ee0066fefbda709f3b1608d6d07175",
+    "a4f05d8ac43bd45c2ec03f47484bd316"
   ],
   "deals": {
     "thompson -> arsenal": 2,
@@ -2117,8 +2117,6 @@
     "interest: nouri -> manchester united"
   ],
   "titles": [
-    "arsenal chasing \u2018one of the best wingers in europe\u2019 with release clause that wil",
-    "man utd given transfer decision by premier league striker \u2018dreaming\u2019 of joining",
     "\u201cthey\u2019re talking\u201d \u2013 fabrizio romano reveals arsenal\u2019s verbal offer to sign brazi",
     "man utd reach decision on signing rayan ait nouri from man city in january",
     "arsenal get immediate response after bidding for brazilian defender",
@@ -2416,7 +2414,9 @@
     "man utd: romano delivers shock mourinho \u2018message\u2019 on signing \u2018perfect\u2019 real madr",
     "man utd make contact to sign 28 year old champions league winner to fix key weak",
     "romano: roma contact atletico madrid over ademola lookman, gasperini's top targe",
-    "tottenham backed to make morgan gibbs white move as ornstein update emerges"
+    "tottenham backed to make morgan gibbs white move as ornstein update emerges",
+    "roma move for lookman: the latest",
+    "report: bayern munich is not planning to give manuel neuer a new contract"
   ],
   "tg_update_offset": 263617426,
   "photos": {

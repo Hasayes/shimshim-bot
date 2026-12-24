@@ -1,5 +1,29 @@
 [
  {
+  "id": "37eb0745c86ef9e239527243aecc98f3",
+  "ts": "2026-12-24T23:45:59+00:00",
+  "kind": "deal",
+  "photo": "https://r2.thesportsdb.com/images/media/player/cutout/cqkvsj1756984276.png/small",
+  "stage": "Completed",
+  "player": "Harvey Elliott",
+  "position": "\u2014",
+  "age": "\u2014",
+  "from_club": "Valencia",
+  "to_club": "Liverpool",
+  "fee": "\u2014",
+  "style": "Dynamic midfielder who combines technical ability with pressing intensity and creative passing range.",
+  "fit": "Can operate as a versatile midfielder option in Liverpool's high-pressing system, providing depth in midfield rotation.",
+  "source": "football365",
+  "sources": [
+   "football365"
+  ],
+  "srcTier": "standard",
+  "summary": "Harvey Elliott has decided to leave Valencia and return to Liverpool in the January transfer window.",
+  "outlet": "football365",
+  "url": "https://www.football365.com/news/liverpool-harvey-elliott-decision-terminate-valencia-loan",
+  "title": "Liverpool: Harvey Elliott makes decision on terminating his Valencia loan spell"
+ },
+ {
   "id": "65c4d8188a2b5cc762e93c5c04147cb2",
   "ts": "2026-12-22T01:00:49+00:00",
   "kind": "deal",

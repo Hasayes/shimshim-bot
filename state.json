@@ -1,7 +1,5 @@
 {
   "sent": [
-    "ffbe739477f89646ca13ea878ae691c2",
-    "45c8a64b0c0da436721ec335cde9ebe6",
     "98c2fa678eef2232aeabe9de0fde336b",
     "ef2d2c9b867d88a52d1dfd470a615f9a",
     "166a6f5355504ceb2b6208f9406e7e24",
@@ -1499,7 +1497,9 @@
     "c47eb81589ab63f2513fa7021be282a9",
     "37eb0745c86ef9e239527243aecc98f3",
     "7359ddf3af218a3f2fe2784cfb550152",
-    "f561b8a3dea33e6921cc32ad6cb633a0"
+    "f561b8a3dea33e6921cc32ad6cb633a0",
+    "2e7adde2e47c56a49b7991adedcf207b",
+    "de7741587f2e3e71d1d48165136fd921"
   ],
   "deals": {
     "thompson -> arsenal": 2,
@@ -2118,7 +2118,6 @@
     "interest: nouri -> manchester united"
   ],
   "titles": [
-    "report de bruyne closer than ever to psv after increased \u20ac3m offer",
     "pochettino explains why january will change the transfer approach of man united",
     "liverpool want to keep ronald araujo",
     "mctominay request, inter defence and juve sorloth opening: today's news \ud83d\udd25",
@@ -2417,7 +2416,8 @@
     "liverpool talks accelerate on real betis raid as ornstein shares big news on fsg",
     "liverpool: harvey elliott makes decision on terminating his valencia loan spell",
     "liverpool technical director: reds keen to appoint manu fajardo bbc",
-    "man utd: romano reveals mourinho\u2019s verdict on real madrid selling brazilian star"
+    "man utd: romano reveals mourinho\u2019s verdict on real madrid selling brazilian star",
+    "road to 1,000 goals: tracking ronaldo's historic scoring chase"
   ],
   "tg_update_offset": 263617426,
   "photos": {

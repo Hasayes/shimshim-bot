@@ -1,7 +1,5 @@
 {
   "sent": [
-    "6e0080ed773e7f8b77ca3ae6fa6c1a8c",
-    "0bfe15c7bf56b3fb0b740d77728e0d98",
     "83b3e09f5f568074e9dec0f43e330f81",
     "9dd0cb258620d05fb9a3a24dcdcc50b9",
     "9a03c83f2ba8ef1cade3fe73f2f1814e",
@@ -1499,7 +1497,9 @@
     "5a2d417e5f46a0045da6e8a3802e5368",
     "90cfa4bb562ab175db0f2fb865b067ec",
     "a3174b20132febe252ce29ab05cfa484",
-    "eddf4e6f9d3e63fade06a6f4fc77eaf1"
+    "eddf4e6f9d3e63fade06a6f4fc77eaf1",
+    "535af8a4464d8b8986aa98e7f6234dc8",
+    "c85b7152abe86a574c410f38348bebae"
   ],
   "deals": {
     "thompson -> arsenal": 2,
@@ -2118,7 +2118,6 @@
     "interest: nouri -> manchester united"
   ],
   "titles": [
-    "liverpool boss andoni iraola sends clear message to bayern munich over rio ngumo",
     "transfer rumors, news: real madrid, bayern eye liverpool's szoboszlai",
     "phil foden to leave man city for bayern munich? plettenberg issues latest update",
     "bayern in talks to sign liverpool star, he's reached 'full agreement' to join",
@@ -2417,7 +2416,8 @@
     "napoli: besiktas push for politano, two offers for beukema latest on andre, thor",
     "liverpool transfer news: interest in premier league midfielder 'denied' as andon",
     "fresh green light edges barcelona star closer to the premier league",
-    "fabrizio romano issues \u201cconfident\u201d update on rumoured chelsea transfer target\u2019s "
+    "fabrizio romano issues \u201cconfident\u201d update on rumoured chelsea transfer target\u2019s ",
+    "liverpool's awaited signing: a surprise that blows all the speculation away!"
   ],
   "tg_update_offset": 263617426,
   "photos": {

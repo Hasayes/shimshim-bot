@@ -1,7 +1,5 @@
 {
   "sent": [
-    "0dc07da0eaa84882a9e620745a9df367",
-    "bbf508739d690f769784ff68611afe28",
     "626600688b9ffcce5abd6c485fb5fd01",
     "7bb3cd705b2f4917c7c193dcee860db4",
     "35895bba62e1c56e8990585786ea8ab1",
@@ -1499,7 +1497,9 @@
     "bd6c2bc741fc0b21f6daa652d3f47430",
     "6a7f4aa38388c7bdb27618bcfbac665d",
     "458c942d436a530f6dfd609c6ae91bd4",
-    "f7d56a8fa780337556882fc3f7b88c35"
+    "f7d56a8fa780337556882fc3f7b88c35",
+    "bd72386be0ba6005d8b40edd16bb3ddb",
+    "87cfd2763f5d80a1496f04ae41f6fe7f"
   ],
   "deals": {
     "thompson -> arsenal": 2,
@@ -2118,8 +2118,6 @@
     "interest: nouri -> manchester united"
   ],
   "titles": [
-    "manchester united enter talks to sign jean philippe mateta",
-    "manchester united interested in \u20ac95 million rated as roma striker",
     "fabrizio romano confirms liverpool talks over \u00a359m midfielder signing \u2013 january ",
     "transfer rumors: psg plot yamal bid; bellingham threatens real madrid exit",
     "\ud83d\udea8 \ud83c\uddf9\ud83c\uddf7 breaking: richarlison has verbally agreed to join trabzonspor, here we go! ",
@@ -2417,7 +2415,9 @@
     "marcus rashford could make shock january transfer from man united to european gi",
     "man united\u2019s dorgu not for sale",
     "man utd react to bayern munich enquiry for marcus rashford transfer in january",
-    "man utd and barcelona eye mateta sunday's gossip"
+    "man utd and barcelona eye mateta sunday's gossip",
+    "lloyd kelly offered to manchester united",
+    "andoni iraola reveals linesman\u2019s 5 word message after hull goal controversy vs l"
   ],
   "tg_update_offset": 263617426,
   "photos": {

@@ -1,6 +1,5 @@
 {
   "sent": [
-    "tg:FabrizioRomanoTG/68151",
     "c06602c9d4b966ba9d3ebcbcacaed2fe",
     "2e2dc9e51907eb30e50c3e27757f0d42",
     "tg:FabrizioRomanoTG/68160",
@@ -1499,7 +1498,8 @@
     "tg:FabrizioRomanoTG/69835",
     "3ca493f3f17c50e97449d4cad329b7d5",
     "36d031b6a30d5f68a10c6f0a58bf23fa",
-    "tg:FabrizioRomanoTG/69841"
+    "tg:FabrizioRomanoTG/69841",
+    "tg:FabrizioRomanoTG/69847"
   ],
   "deals": {
     "thompson -> arsenal": 2,
@@ -2121,7 +2121,6 @@
     "interest: nouri -> manchester united"
   ],
   "titles": [
-    "iraola in dreamland as monaco 'ready to sell' lamine camara to liverpool now fab",
     "bayern munich plot january raid for liverpool starlet rio ngumoha as personal te",
     "man utd striker shortlist down to three names as goldbridge names who he\u2019d \u2018100%",
     "liverpool now 'clearly pushing' for \u00a359m star as 'more realistic' january signin",
@@ -2420,7 +2419,8 @@
     "\ud83d\udea8 \u2728 official: cristiano ronaldo wins \u201cthe greatest\u201d award at globe soccer awards",
     "man utd open talks with bassey\u2019s camp as fulham resist january move",
     "\u201ctop player\u201d: romano names defender man united recruitment chief wants to sign",
-    "\ud83d\udea8 \u2728 marc guehi\u2019s move to manchester city wins best investment award at globe soc"
+    "\ud83d\udea8 \u2728 marc guehi\u2019s move to manchester city wins best investment award at globe soc",
+    "\ud83d\udea8 tottenham defender alfie dorrington has officially signed with new agency as h"
   ],
   "tg_update_offset": 263617426,
   "photos": {
@@ -2725,7 +2725,7 @@
     "david alaba": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/20180610_FIFA_Friendly_Match_Austria_vs._Brazil_David_Alaba_850_1632.jpg/330px-20180610_FIFA_Friendly_Match_Austria_vs._Brazil_David_Alaba_850_1632.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
     "vincent joseph": ""
   },
-  "photo_repair_idx": 3,
+  "photo_repair_idx": 1,
   "crests": {
     "milan": "https://r2.thesportsdb.com/images/media/team/badge/wvspur1448806617.png/small",
     "aik": "https://r2.thesportsdb.com/images/media/team/badge/rwsrxq1420769503.png/small",

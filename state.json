@@ -1,6 +1,5 @@
 {
   "sent": [
-    "04341f0a1d4f14f2e3f5b631e78c2870",
     "9d0c1212a82c98241c0179923c47d24a",
     "a12b66e9031e73d4469fa53f56cb75fc",
     "tg:FabrizioRomanoTG/68135",
@@ -1499,7 +1498,8 @@
     "eeeb05aad3cd5058c18e969682ee9416",
     "tg:FabrizioRomanoTG/69789",
     "d240abaa83befe64a71b483103d5c845",
-    "20ed084b1c1be44ed97abadf12507bba"
+    "20ed084b1c1be44ed97abadf12507bba",
+    "88b627c088468cc621a3e145e93be7e6"
   ],
   "deals": {
     "thompson -> arsenal": 2,
@@ -2121,7 +2121,6 @@
     "interest: nouri -> manchester united"
   ],
   "titles": [
-    "fabrizio romano transfer news: camara to liverpool, man utd deal close, simakan ",
     "transfer news live: arsenal plot \u00a384m midfielder bid; man utd want fernandez; kv",
     "liverpool transfers: iraola \u2018pushing\u2019 for marquee \u00a359m january deal for \u2018one of ",
     "manchester united could get bigger january transfer budget amid premier league r",
@@ -2420,7 +2419,8 @@
     "real madrid enquire about real betis striker",
     "\ud83d\udea8 \ud83e\udd87 ilias akhomach to valencia, here we go! deal in place with villarreal for th",
     "'golden opportunity': psg, milan and atletico madrid move to snatch manchester u",
-    "lookman to roma remains on the cards: gasperini wants him, atletico set their te"
+    "lookman to roma remains on the cards: gasperini wants him, atletico set their te",
+    "barcelona see haaland deal as almost impossible as old desire links him to real "
   ],
   "tg_update_offset": 263617426,
   "photos": {
@@ -2725,7 +2725,7 @@
     "david alaba": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/20180610_FIFA_Friendly_Match_Austria_vs._Brazil_David_Alaba_850_1632.jpg/330px-20180610_FIFA_Friendly_Match_Austria_vs._Brazil_David_Alaba_850_1632.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
     "vincent joseph": ""
   },
-  "photo_repair_idx": 1,
+  "photo_repair_idx": 2,
   "crests": {
     "milan": "https://r2.thesportsdb.com/images/media/team/badge/wvspur1448806617.png/small",
     "aik": "https://r2.thesportsdb.com/images/media/team/badge/rwsrxq1420769503.png/small",

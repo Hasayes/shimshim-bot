@@ -1,7 +1,5 @@
 {
   "sent": [
-    "tg:FabrizioRomanoTG/68164",
-    "tg:FabrizioRomanoTG/68165",
     "tg:FabrizioRomanoTG/68166",
     "170d8c592b7d9cbbe0dab110bff76189",
     "72e54cd1eaad267a5aa7500b9e38a06d",
@@ -1499,7 +1497,9 @@
     "dfe4d39b05ade99405603176ba7b8c90",
     "tg:FabrizioRomanoTG/69853",
     "4b609db3f778b087da3bd33b50e25423",
-    "a49a88f1ddc6ed8bce66cd3146965574"
+    "a49a88f1ddc6ed8bce66cd3146965574",
+    "ffe583c3c6b75363f7416a0fcff94c83",
+    "a1e0dd17b8faee9c62b5193c7c00bf62"
   ],
   "deals": {
     "thompson -> arsenal": 2,
@@ -2121,8 +2121,6 @@
     "interest: nouri -> manchester united"
   ],
   "titles": [
-    "man utd \u2018eye former chelsea defender\u2019 in battle against relegation",
-    "man utd: prem rival make instant move for amad diallo after exit decision made",
     "arsenal in the clear for one \u00a3100m plus signing, as psg accelerate towards the o",
     "man utd choose three top priority striker targets as romano reveals two will say",
     "\u2018ready to leave\u2019 \u2013 fabrizio romano claims liverpool player \u2018has now decided\u2019 he ",
@@ -2420,7 +2418,9 @@
     "liverpool strike agreement for potential second january signing in huge blow for",
     "\ud83d\udfe1 \ud83d\udd35 \u2708\ufe0f paulos abraham has completed his move from hammarby to frosinone for \u20ac4m ",
     "man utd to accept \u2018top offer\u2019 for rashford as romano reveals decision reached on",
-    "chelsea could offer favourable transfer terms to facilitate alejandro garnacho e"
+    "chelsea could offer favourable transfer terms to facilitate alejandro garnacho e",
+    "bayern munich face obstacles in pursuit of rio ngumoha and marcus rashford",
+    "man united keen on rennes left back mahamadou nagida"
   ],
   "tg_update_offset": 263617426,
   "photos": {
@@ -2725,7 +2725,7 @@
     "david alaba": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/20180610_FIFA_Friendly_Match_Austria_vs._Brazil_David_Alaba_850_1632.jpg/330px-20180610_FIFA_Friendly_Match_Austria_vs._Brazil_David_Alaba_850_1632.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
     "vincent joseph": ""
   },
-  "photo_repair_idx": 3,
+  "photo_repair_idx": 1,
   "crests": {
     "milan": "https://r2.thesportsdb.com/images/media/team/badge/wvspur1448806617.png/small",
     "aik": "https://r2.thesportsdb.com/images/media/team/badge/rwsrxq1420769503.png/small",

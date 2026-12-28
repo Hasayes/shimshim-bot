@@ -1,6 +1,5 @@
 {
   "sent": [
-    "89518ca3a7d1c0684142478ecf062db2",
     "02f179d99a46d1f18425da3bec2e5a62",
     "04341f0a1d4f14f2e3f5b631e78c2870",
     "9d0c1212a82c98241c0179923c47d24a",
@@ -1499,7 +1498,8 @@
     "cc2ec93aa00291c22faecb7e46dab054",
     "tg:FabrizioRomanoTG/69786",
     "eeeb05aad3cd5058c18e969682ee9416",
-    "tg:FabrizioRomanoTG/69789"
+    "tg:FabrizioRomanoTG/69789",
+    "d240abaa83befe64a71b483103d5c845"
   ],
   "deals": {
     "thompson -> arsenal": 2,
@@ -2121,7 +2121,6 @@
     "interest: nouri -> manchester united"
   ],
   "titles": [
-    "alejandro balde: man united target ready for january premier league move, says f",
     "roma considering move to sign hamza abdelkarim on loan from barcelona",
     "fabrizio romano transfer news: camara to liverpool, man utd deal close, simakan ",
     "transfer news live: arsenal plot \u00a384m midfielder bid; man utd want fernandez; kv",
@@ -2420,7 +2419,8 @@
     "diallo exit? psg, milan and atletico eye man utd winger",
     "\ud83d\udea8 \ud83d\udfe2 \u26aa\ufe0f thiago pitarch to racing santander on loan from real madrid, deal agreed ",
     "real madrid enquire about real betis striker",
-    "\ud83d\udea8 \ud83e\udd87 ilias akhomach to valencia, here we go! deal in place with villarreal for th"
+    "\ud83d\udea8 \ud83e\udd87 ilias akhomach to valencia, here we go! deal in place with villarreal for th",
+    "'golden opportunity': psg, milan and atletico madrid move to snatch manchester u"
   ],
   "tg_update_offset": 263617426,
   "photos": {
@@ -2725,7 +2725,7 @@
     "david alaba": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/20180610_FIFA_Friendly_Match_Austria_vs._Brazil_David_Alaba_850_1632.jpg/330px-20180610_FIFA_Friendly_Match_Austria_vs._Brazil_David_Alaba_850_1632.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
     "vincent joseph": ""
   },
-  "photo_repair_idx": 2,
+  "photo_repair_idx": 3,
   "crests": {
     "milan": "https://r2.thesportsdb.com/images/media/team/badge/wvspur1448806617.png/small",
     "aik": "https://r2.thesportsdb.com/images/media/team/badge/rwsrxq1420769503.png/small",

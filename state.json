@@ -1,9 +1,5 @@
 {
   "sent": [
-    "f71571b6167af59d0889e45902140dc9",
-    "4eebecbf1d7378b0bf429a8b83b6d629",
-    "839bb370bf3c7d1a44fd27d204c67241",
-    "1caa587b332c8f17b9287025382542fc",
     "e20e2ae0c57e12ae302d85186cd66c23",
     "63093c69cf9cec7fee9dc95073ec27b2",
     "70f9f8b73cb323488b7ad32cf62cbe06",
@@ -1499,7 +1495,11 @@
     "6ba0069ed497393619ef6b028ae5c2ae",
     "tg:FabrizioRomanoTG/69784",
     "8a998f5b2522c73945ee5de9efc211e8",
-    "76fe02121c0c9de476bcfb05fb34a415"
+    "76fe02121c0c9de476bcfb05fb34a415",
+    "81b5174c686e25ae4279071b47ed6d19",
+    "91edb51b35bc330c3ccd10c723ed4885",
+    "dd574a6639c6d81e666fd8812c8d8d99",
+    "fd2f25bec2f6cabfc2466ef175b46228"
   ],
   "deals": {
     "thompson -> arsenal": 2,
@@ -2119,8 +2119,6 @@
     "interest: nouri -> manchester united"
   ],
   "titles": [
-    "transfer rumors: liverpool make endrick offer; amad leads man utd fire sale",
-    "\u2705 \ud83c\udde7\ud83c\uddf7 richarlison has completed the first part of his medical as new trabzonspor ",
     "\u2018fulham won\u2019t let bassey go in january\u2019",
     "\ud83d\udea8 \ud83c\udff4\udb40\udc67\udb40\udc62\udb40\udc65\udb40\udc6e\udb40\udc67\udb40\udc7f exclusive: nico o\u2019reilly agrees to sign new long term contract at manc",
     "\"bayern could be used\": club step up pursuit of top target bayern munich news an",
@@ -2418,7 +2416,9 @@
     "inter weigh up donnarumma move monday's gossip",
     "alejandro garnacho \u2018finds potential chelsea escape route after aston villa loan ",
     "\ud83d\udea8 several clubs start enquiries for amad diallo as january option understand par",
-    "where does yildiz to paris saint germain stand? the figures, the talks and juven"
+    "where does yildiz to paris saint germain stand? the figures, the talks and juven",
+    "milan revisit amad diallo interest: what is happening?",
+    "fenerbahce to loan out lukaku and move ahead of juve for sorloth"
   ],
   "tg_update_offset": 263617426,
   "photos": {

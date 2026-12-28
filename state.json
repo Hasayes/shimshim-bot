@@ -1,7 +1,5 @@
 {
   "sent": [
-    "98d3735fae3a65758ac248d2f92a7853",
-    "c080c7c644227949a52119cb1fd3f057",
     "42076763598dc705f7bbc6d37625d3ec",
     "d5ef10946e89434c6fbc4f902f91c515",
     "92792a600b7b334ab5c1e5ebdcb71366",
@@ -1499,7 +1497,9 @@
     "f7e3171b8959658e6b5cd227a0eac334",
     "15e79e07c022d3a213dbaac46d6eba5b",
     "3b2036a72c9011bcc56a978796cdf2ae",
-    "7f513918b301c69ea13acc5dd35047b2"
+    "7f513918b301c69ea13acc5dd35047b2",
+    "66fd9b1b1cbb31ff7283daf6245a1a2c",
+    "c82e5882404cb4e5187fca20036c4758"
   ],
   "deals": {
     "thompson -> arsenal": 2,
@@ -2121,7 +2121,6 @@
     "interest: nouri -> manchester united"
   ],
   "titles": [
-    "moises caicedo makes promise which many chelsea fans won\u2019t believe after another",
     "sky sports confirm decision man utd just made on hijacking richarlison transfer ",
     "fabrizio romano shares update on man utd move for new sporting director",
     "man city agree deal with \u2018top talent\u2019 to stun chelsea \u2013 fabrizio romano",
@@ -2420,7 +2419,8 @@
     "arsenal actively working on shock january deal to sign \u20ac35m la liga striker",
     "man city face uncertainty over gianluigi donnarumma\u2019s future amid serie a intere",
     "fabrizio romano drops fresh update on struggling man united star amad diallo",
-    "fabrizio romano confirms man utd and liverpool stars are leaving teamtalk"
+    "fabrizio romano confirms man utd and liverpool stars are leaving teamtalk",
+    "romano: amad diallo could leave manchester united as milan, atletico madrid and "
   ],
   "tg_update_offset": 263617426,
   "photos": {
@@ -2725,7 +2725,7 @@
     "david alaba": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/20180610_FIFA_Friendly_Match_Austria_vs._Brazil_David_Alaba_850_1632.jpg/330px-20180610_FIFA_Friendly_Match_Austria_vs._Brazil_David_Alaba_850_1632.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
     "vincent joseph": ""
   },
-  "photo_repair_idx": 1,
+  "photo_repair_idx": 2,
   "crests": {
     "milan": "https://r2.thesportsdb.com/images/media/team/badge/wvspur1448806617.png/small",
     "aik": "https://r2.thesportsdb.com/images/media/team/badge/rwsrxq1420769503.png/small",

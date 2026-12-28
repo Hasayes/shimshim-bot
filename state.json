@@ -1,6 +1,5 @@
 {
   "sent": [
-    "tg:FabrizioRomanoTG/68162",
     "tg:FabrizioRomanoTG/68163",
     "tg:FabrizioRomanoTG/68164",
     "tg:FabrizioRomanoTG/68165",
@@ -1499,7 +1498,8 @@
     "tg:FabrizioRomanoTG/69851",
     "a8c95e9adfe2ca0681ffb7fa7c2a24e6",
     "dfe4d39b05ade99405603176ba7b8c90",
-    "tg:FabrizioRomanoTG/69853"
+    "tg:FabrizioRomanoTG/69853",
+    "4b609db3f778b087da3bd33b50e25423"
   ],
   "deals": {
     "thompson -> arsenal": 2,
@@ -2121,7 +2121,6 @@
     "interest: nouri -> manchester united"
   ],
   "titles": [
-    "tottenham: move for \u20ac100m rated striker in jeopardy as 55 goal star makes decisi",
     "the \u2018biggest problem\u2019 for arsenal in antonio nusa pursuit",
     "man utd \u2018eye former chelsea defender\u2019 in battle against relegation",
     "man utd: prem rival make instant move for amad diallo after exit decision made",
@@ -2420,7 +2419,8 @@
     "\ud83d\udcfa new youtube video uploaded! \ud83c\udfac \ud83d\udea8 \ud83d\udca3 \u20ac70m bid! endrick truth! united decide! clau",
     "gossip: inter weighing up donnarumma move",
     "liverpool strike agreement for potential second january signing in huge blow for",
-    "\ud83d\udfe1 \ud83d\udd35 \u2708\ufe0f paulos abraham has completed his move from hammarby to frosinone for \u20ac4m "
+    "\ud83d\udfe1 \ud83d\udd35 \u2708\ufe0f paulos abraham has completed his move from hammarby to frosinone for \u20ac4m ",
+    "man utd to accept \u2018top offer\u2019 for rashford as romano reveals decision reached on"
   ],
   "tg_update_offset": 263617426,
   "photos": {
@@ -2725,7 +2725,7 @@
     "david alaba": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/20180610_FIFA_Friendly_Match_Austria_vs._Brazil_David_Alaba_850_1632.jpg/330px-20180610_FIFA_Friendly_Match_Austria_vs._Brazil_David_Alaba_850_1632.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
     "vincent joseph": ""
   },
-  "photo_repair_idx": 1,
+  "photo_repair_idx": 2,
   "crests": {
     "milan": "https://r2.thesportsdb.com/images/media/team/badge/wvspur1448806617.png/small",
     "aik": "https://r2.thesportsdb.com/images/media/team/badge/rwsrxq1420769503.png/small",

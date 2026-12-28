@@ -1,6 +1,5 @@
 {
   "sent": [
-    "tg:FabrizioRomanoTG/68145",
     "tg:FabrizioRomanoTG/68148",
     "tg:FabrizioRomanoTG/68149",
     "tg:FabrizioRomanoTG/68151",
@@ -1499,7 +1498,8 @@
     "tg:FabrizioRomanoTG/69830",
     "tg:FabrizioRomanoTG/69831",
     "tg:FabrizioRomanoTG/69834",
-    "tg:FabrizioRomanoTG/69835"
+    "tg:FabrizioRomanoTG/69835",
+    "3ca493f3f17c50e97449d4cad329b7d5"
   ],
   "deals": {
     "thompson -> arsenal": 2,
@@ -2121,7 +2121,6 @@
     "interest: nouri -> manchester united"
   ],
   "titles": [
-    "man utd: al nassr react to simakan approach as romano makes \u2018100%\u2019 claim",
     "\ud83d\udea8 official: lazio win the supercoppa beating inter at san siro! \ud83e\ude75 \ud83e\udd0d \ud83c\udfc6 \u2705 supercup",
     "jean philippe mateta: man united enter talks with crystal palace after major dev",
     "iraola in dreamland as monaco 'ready to sell' lamine camara to liverpool now fab",
@@ -2420,7 +2419,8 @@
     "\ud83d\udea8 \u2728 official: kylian mbappe wins best forward at globe soccer awards 2026 https:",
     "\ud83d\udea8 \u2728 official: kylian mbappe wins the best player of the year award at 2026 globe",
     "\ud83d\udea8 \u2728 official: lamine yamal wins mvp 25/26 best player of the season at globe soc",
-    "\ud83d\udea8 \u2728 official: cristiano ronaldo wins \u201cthe greatest\u201d award at globe soccer awards"
+    "\ud83d\udea8 \u2728 official: cristiano ronaldo wins \u201cthe greatest\u201d award at globe soccer awards",
+    "man utd open talks with bassey\u2019s camp as fulham resist january move"
   ],
   "tg_update_offset": 263617426,
   "photos": {
@@ -2725,7 +2725,7 @@
     "david alaba": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/20180610_FIFA_Friendly_Match_Austria_vs._Brazil_David_Alaba_850_1632.jpg/330px-20180610_FIFA_Friendly_Match_Austria_vs._Brazil_David_Alaba_850_1632.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
     "vincent joseph": ""
   },
-  "photo_repair_idx": 1,
+  "photo_repair_idx": 2,
   "crests": {
     "milan": "https://r2.thesportsdb.com/images/media/team/badge/wvspur1448806617.png/small",
     "aik": "https://r2.thesportsdb.com/images/media/team/badge/rwsrxq1420769503.png/small",

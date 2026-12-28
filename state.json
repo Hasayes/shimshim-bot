@@ -1,8 +1,5 @@
 {
   "sent": [
-    "170d8c592b7d9cbbe0dab110bff76189",
-    "72e54cd1eaad267a5aa7500b9e38a06d",
-    "d496858fa27a7d75ccd9fe66e86867e9",
     "f74aa7748a70e14d61858d883728c095",
     "98d3735fae3a65758ac248d2f92a7853",
     "c080c7c644227949a52119cb1fd3f057",
@@ -1499,7 +1496,10 @@
     "a49a88f1ddc6ed8bce66cd3146965574",
     "ffe583c3c6b75363f7416a0fcff94c83",
     "a1e0dd17b8faee9c62b5193c7c00bf62",
-    "faedc57cae7bd81532f542083eb53e97"
+    "faedc57cae7bd81532f542083eb53e97",
+    "f7e3171b8959658e6b5cd227a0eac334",
+    "15e79e07c022d3a213dbaac46d6eba5b",
+    "3b2036a72c9011bcc56a978796cdf2ae"
   ],
   "deals": {
     "thompson -> arsenal": 2,
@@ -2121,9 +2121,6 @@
     "interest: nouri -> manchester united"
   ],
   "titles": [
-    "man utd choose three top priority striker targets as romano reveals two will say",
-    "\u2018ready to leave\u2019 \u2013 fabrizio romano claims liverpool player \u2018has now decided\u2019 he ",
-    "report: piero ausilio reaches verbal agreement to be next tottenham director of ",
     "romano: chelsea summer transfer\u2019s agents already talking to new clubs about janu",
     "moises caicedo makes promise which many chelsea fans won\u2019t believe after another",
     "sky sports confirm decision man utd just made on hijacking richarlison transfer ",
@@ -2420,7 +2417,10 @@
     "chelsea could offer favourable transfer terms to facilitate alejandro garnacho e",
     "bayern munich face obstacles in pursuit of rio ngumoha and marcus rashford",
     "man united keen on rennes left back mahamadou nagida",
-    "man utd still want mateta after talks, he\u2019s a better fit than watkins"
+    "man utd still want mateta after talks, he\u2019s a better fit than watkins",
+    "arsenal actively working on shock january deal to sign \u20ac35m la liga striker",
+    "man city face uncertainty over gianluigi donnarumma\u2019s future amid serie a intere",
+    "fabrizio romano drops fresh update on struggling man united star amad diallo"
   ],
   "tg_update_offset": 263617426,
   "photos": {
@@ -2725,7 +2725,7 @@
     "david alaba": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/20180610_FIFA_Friendly_Match_Austria_vs._Brazil_David_Alaba_850_1632.jpg/330px-20180610_FIFA_Friendly_Match_Austria_vs._Brazil_David_Alaba_850_1632.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
     "vincent joseph": ""
   },
-  "photo_repair_idx": 2,
+  "photo_repair_idx": 3,
   "crests": {
     "milan": "https://r2.thesportsdb.com/images/media/team/badge/wvspur1448806617.png/small",
     "aik": "https://r2.thesportsdb.com/images/media/team/badge/rwsrxq1420769503.png/small",

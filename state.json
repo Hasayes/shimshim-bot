@@ -1,7 +1,5 @@
 {
   "sent": [
-    "e20e2ae0c57e12ae302d85186cd66c23",
-    "63093c69cf9cec7fee9dc95073ec27b2",
     "70f9f8b73cb323488b7ad32cf62cbe06",
     "a477f3f2ac3ab1ae3a28f9799e2ad7ab",
     "89518ca3a7d1c0684142478ecf062db2",
@@ -1499,7 +1497,9 @@
     "81b5174c686e25ae4279071b47ed6d19",
     "91edb51b35bc330c3ccd10c723ed4885",
     "dd574a6639c6d81e666fd8812c8d8d99",
-    "fd2f25bec2f6cabfc2466ef175b46228"
+    "fd2f25bec2f6cabfc2466ef175b46228",
+    "cc2ec93aa00291c22faecb7e46dab054",
+    "tg:FabrizioRomanoTG/69786"
   ],
   "deals": {
     "thompson -> arsenal": 2,
@@ -1855,7 +1855,8 @@
     "adjei -> manchester united": 2,
     "wilson -> leeds": 2,
     "elliott -> liverpool": 2,
-    "zamorano -> manchester city": 1
+    "zamorano -> manchester city": 1,
+    "pitarch -> racing santander": 1
   },
   "interest": [
     "interest: alvarez -> arsenal",
@@ -2119,8 +2120,6 @@
     "interest: nouri -> manchester united"
   ],
   "titles": [
-    "\u2018fulham won\u2019t let bassey go in january\u2019",
-    "\ud83d\udea8 \ud83c\udff4\udb40\udc67\udb40\udc62\udb40\udc65\udb40\udc6e\udb40\udc67\udb40\udc7f exclusive: nico o\u2019reilly agrees to sign new long term contract at manc",
     "\"bayern could be used\": club step up pursuit of top target bayern munich news an",
     "'bayern could be used': club step up pursuit of top target bayern munich news an",
     "alejandro balde: man united target ready for january premier league move, says f",
@@ -2418,7 +2417,9 @@
     "\ud83d\udea8 several clubs start enquiries for amad diallo as january option understand par",
     "where does yildiz to paris saint germain stand? the figures, the talks and juven",
     "milan revisit amad diallo interest: what is happening?",
-    "fenerbahce to loan out lukaku and move ahead of juve for sorloth"
+    "fenerbahce to loan out lukaku and move ahead of juve for sorloth",
+    "diallo exit? psg, milan and atletico eye man utd winger",
+    "\ud83d\udea8 \ud83d\udfe2 \u26aa\ufe0f thiago pitarch to racing santander on loan from real madrid, deal agreed "
   ],
   "tg_update_offset": 263617426,
   "photos": {
@@ -2723,7 +2724,7 @@
     "david alaba": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/20180610_FIFA_Friendly_Match_Austria_vs._Brazil_David_Alaba_850_1632.jpg/330px-20180610_FIFA_Friendly_Match_Austria_vs._Brazil_David_Alaba_850_1632.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
     "vincent joseph": ""
   },
-  "photo_repair_idx": 1,
+  "photo_repair_idx": 2,
   "crests": {
     "milan": "https://r2.thesportsdb.com/images/media/team/badge/wvspur1448806617.png/small",
     "aik": "https://r2.thesportsdb.com/images/media/team/badge/rwsrxq1420769503.png/small",

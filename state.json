@@ -1,9 +1,5 @@
 {
   "sent": [
-    "tg:FabrizioRomanoTG/68135",
-    "c23fe4815652e0820871c84cbb515091",
-    "4916fa69dba94719474debd02cbb794a",
-    "9ce65164c98f829d6e5b979ee7c4b3e6",
     "6bf8571b6dc5c9944b41516b1339e668",
     "1a25cccf89b1c87662ac71391714078f",
     "tg:FabrizioRomanoTG/68141",
@@ -1499,7 +1495,11 @@
     "20ed084b1c1be44ed97abadf12507bba",
     "88b627c088468cc621a3e145e93be7e6",
     "tg:FabrizioRomanoTG/69814",
-    "tg:FabrizioRomanoTG/69815"
+    "tg:FabrizioRomanoTG/69815",
+    "7116812a0af3b2105f07cb1e84c6879d",
+    "ff1a42fa2531179ef573478d40141a5b",
+    "tg:FabrizioRomanoTG/69821",
+    "tg:FabrizioRomanoTG/69822"
   ],
   "deals": {
     "thompson -> arsenal": 2,
@@ -2121,9 +2121,6 @@
     "interest: nouri -> manchester united"
   ],
   "titles": [
-    "manchester united could get bigger january transfer budget amid premier league r",
-    "better than watkins: mateta will listen to man utd transfer offer",
-    "lifeline from la liga: struggling man united look for a new forward in january w",
     "\ud83d\udea8 pochettino wants manchester united to be active as soon as the january window ",
     "arsenal: romano declares \u00a3100m top arteta target will move \u2013 \u2018i expect him to go",
     "transfer rumors, news: arsenal want porto midfielder froholdt",
@@ -2420,7 +2417,10 @@
     "lookman to roma remains on the cards: gasperini wants him, atletico set their te",
     "barcelona see haaland deal as almost impossible as old desire links him to real ",
     "\ud83d\udea8 \ud83d\udd34 \u26aa\ufe0f official: arsenal\u2019s andrea berta wins best director at globe soccer award",
-    "\ud83d\udea8 \ud83c\uddea\ud83c\uddf8 official: david raya wins best goalkeeper at globe soccer awards 2026 https"
+    "\ud83d\udea8 \ud83c\uddea\ud83c\uddf8 official: david raya wins best goalkeeper at globe soccer awards 2026 https",
+    "bayern munich news: real madrid to make a play for dayot upamecano?; psg conside",
+    "\ud83d\udea8 \ud83c\uddf2\ud83c\udde6 official: achraf hakimi wins best defender at globe soccer awards 2026 \u2728 ht",
+    "\ud83d\udea8 \ud83c\uddf5\ud83c\uddf9 official: vitinha wins best midfielder at globe soccer awards 2026 https://"
   ],
   "tg_update_offset": 263617426,
   "photos": {
@@ -2725,7 +2725,7 @@
     "david alaba": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/20180610_FIFA_Friendly_Match_Austria_vs._Brazil_David_Alaba_850_1632.jpg/330px-20180610_FIFA_Friendly_Match_Austria_vs._Brazil_David_Alaba_850_1632.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
     "vincent joseph": ""
   },
-  "photo_repair_idx": 3,
+  "photo_repair_idx": 1,
   "crests": {
     "milan": "https://r2.thesportsdb.com/images/media/team/badge/wvspur1448806617.png/small",
     "aik": "https://r2.thesportsdb.com/images/media/team/badge/rwsrxq1420769503.png/small",

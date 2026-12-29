@@ -1,6 +1,5 @@
 {
   "sent": [
-    "9c49ca9aa6a24ca768eceffbd4505948",
     "540727d49039ffd4a7af678c31d74c65",
     "49cc16d802626a6affbe3428589991bc",
     "33c96762e4a0a8a6e86a8e5ac1eb519d",
@@ -1499,7 +1498,8 @@
     "6ef115f312a341c0e00aa3c76ebe3d13",
     "2d0f27d9c42d6513350af12dd2bdc43a",
     "b9d468b1e3fe0cac7d4d7e1dec244a27",
-    "18664ed03bafb138a09d8ad233eb196c"
+    "18664ed03bafb138a09d8ad233eb196c",
+    "tg:FabrizioRomanoTG/69893"
   ],
   "deals": {
     "thompson -> arsenal": 2,
@@ -2123,7 +2123,6 @@
     "interest: nouri -> manchester united"
   ],
   "titles": [
-    "\ud83d\udcfa new youtube video uploaded! \ud83c\udfac \ud83d\udea8 \ud83d\udca3 \u20ac45m bid! barca dream! united: target injury",
     "situation not satisfactory: real madrid consider cutting player's loan short",
     "nico o\u2019reilly\u2019s new man city deal branded meaningless amid impending verdict tal",
     "jorge mendes makes his move! man utd offered folarin balogun as monaco striker's",
@@ -2422,7 +2421,8 @@
     "transfer rumors, news: man united unlikely to sign striker mateta",
     "official: thiago pitarch signs for racing santander on loan deal managing madrid",
     "jorge mendes confirms alejandro balde won't move to liverpool or man utd",
-    "romano discloses fresh development concerning man united and liverpool linked mi"
+    "romano discloses fresh development concerning man united and liverpool linked mi",
+    "rt @fabrizioromano : \ud83d\udea8 \ud83e\udd0d breaking: jude bellingham agrees to sign new long term "
   ],
   "tg_update_offset": 263617426,
   "photos": {
@@ -2727,7 +2727,7 @@
     "david alaba": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/20180610_FIFA_Friendly_Match_Austria_vs._Brazil_David_Alaba_850_1632.jpg/330px-20180610_FIFA_Friendly_Match_Austria_vs._Brazil_David_Alaba_850_1632.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
     "vincent joseph": ""
   },
-  "photo_repair_idx": 1,
+  "photo_repair_idx": 2,
   "crests": {
     "milan": "https://r2.thesportsdb.com/images/media/team/badge/wvspur1448806617.png/small",
     "aik": "https://r2.thesportsdb.com/images/media/team/badge/rwsrxq1420769503.png/small",

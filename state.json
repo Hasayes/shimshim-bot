@@ -1,7 +1,5 @@
 {
   "sent": [
-    "a9ce379ae24abdd4479acc2294f93c05",
-    "2440b14401b3947ce593e9cb3ca0fb0b",
     "0742e5b38f91b026a2e992f58b7d34b4",
     "acc02d9d1ecb003ad84be4b79776e53e",
     "tg:FabrizioRomanoTG/68191",
@@ -1499,7 +1497,9 @@
     "7326a1c5d60e4f69041d750c0a41e490",
     "a0968f4327a2537264c362cb10febe3f",
     "5d7169fce81a1f3aa39e66ee71b2b849",
-    "3ef3d360048e3d1a96827b28ae49457a"
+    "3ef3d360048e3d1a96827b28ae49457a",
+    "e3713676d5afd33342f38868bb7dca4b",
+    "tg:FabrizioRomanoTG/69860"
   ],
   "deals": {
     "thompson -> arsenal": 2,
@@ -2121,8 +2121,6 @@
     "interest: nouri -> manchester united"
   ],
   "titles": [
-    "fabrizio romano reveals latest liverpool stance on giovanni leoni future with 'i",
-    "transfer news live: arsenal hijack chelsea move; man utd plot toney bid; camara ",
     "liverpool lead the race for monaco midfielder lamine camara after chelsea move c",
     "gossip: reds will not sanction leoni loan",
     "\ud83d\udea8 \ud83c\udde8\ud83c\uddf4 jhon duran invests in colombian club deportivo pereira as new face of the l",
@@ -2420,7 +2418,9 @@
     "besiktas bid \u20ac3m for napoli\u2019s star",
     "liverpool, man utd receive 'fatal blow' in alejandro balde chase after barcelona",
     "amad diallo\u2019s stance on leaving man utd after psg and ac milan approach",
-    "'there is no chance he leaves' jorge mendes shuts door on liverpool move for ale"
+    "'there is no chance he leaves' jorge mendes shuts door on liverpool move for ale",
+    "mendes shuts door on liverpool move for balde after laporta talks",
+    "\ud83c\udfc6 \u2728 cristiano ronaldo: \u201ci believe kylian mbappe will win the champions league wi"
   ],
   "tg_update_offset": 263617426,
   "photos": {
@@ -2725,7 +2725,7 @@
     "david alaba": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/20180610_FIFA_Friendly_Match_Austria_vs._Brazil_David_Alaba_850_1632.jpg/330px-20180610_FIFA_Friendly_Match_Austria_vs._Brazil_David_Alaba_850_1632.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
     "vincent joseph": ""
   },
-  "photo_repair_idx": 2,
+  "photo_repair_idx": 3,
   "crests": {
     "milan": "https://r2.thesportsdb.com/images/media/team/badge/wvspur1448806617.png/small",
     "aik": "https://r2.thesportsdb.com/images/media/team/badge/rwsrxq1420769503.png/small",

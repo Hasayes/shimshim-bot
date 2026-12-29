@@ -1,8 +1,5 @@
 {
   "sent": [
-    "92792a600b7b334ab5c1e5ebdcb71366",
-    "d12f035ce7450935eb8b5be49138437e",
-    "f6607e36eb9121c5973d88cedae566af",
     "cb859000fe849acaa7a07e0728e3cd19",
     "82d612a681915024798668447c44a969",
     "071a9d761223b45933661f25d8e041e0",
@@ -1499,7 +1496,10 @@
     "66fd9b1b1cbb31ff7283daf6245a1a2c",
     "c82e5882404cb4e5187fca20036c4758",
     "6456ae97963501a9a4be71ecca4ef5b9",
-    "bb63b70d94536ed9bb47c4b3815c9ed9"
+    "bb63b70d94536ed9bb47c4b3815c9ed9",
+    "2b00ec3d3c37e021d6745260b81803bd",
+    "7c26de2b131ce4c56c5f4fd52d4f5146",
+    "c55598f5ae380fb4df65402706b1d029"
   ],
   "deals": {
     "thompson -> arsenal": 2,
@@ -2121,7 +2121,6 @@
     "interest: nouri -> manchester united"
   ],
   "titles": [
-    "man city agree deal with \u2018top talent\u2019 to stun chelsea \u2013 fabrizio romano",
     "romano: man utd make call to sign cristiano ronaldo\u2019s teammate in january",
     "is rio ngumoha leveraging bayern munich for an upgraded contract at liverpool?",
     "man utd urged to look to chicago amid relegation battle",
@@ -2420,7 +2419,8 @@
     "fabrizio romano confirms man utd and liverpool stars are leaving teamtalk",
     "romano: amad diallo could leave manchester united as milan, atletico madrid and ",
     "psg have inquired about manchester united winger amad diallo",
-    "fabrizio romano provides crucial update on calvin bassey\u2019s future amid links to "
+    "fabrizio romano provides crucial update on calvin bassey\u2019s future amid links to ",
+    "amad diallo exit? psg, ac milan and atletico madrid circling as man utd face maj"
   ],
   "tg_update_offset": 263617426,
   "photos": {
@@ -2725,7 +2725,7 @@
     "david alaba": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/20180610_FIFA_Friendly_Match_Austria_vs._Brazil_David_Alaba_850_1632.jpg/330px-20180610_FIFA_Friendly_Match_Austria_vs._Brazil_David_Alaba_850_1632.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
     "vincent joseph": ""
   },
-  "photo_repair_idx": 1,
+  "photo_repair_idx": 2,
   "crests": {
     "milan": "https://r2.thesportsdb.com/images/media/team/badge/wvspur1448806617.png/small",
     "aik": "https://r2.thesportsdb.com/images/media/team/badge/rwsrxq1420769503.png/small",

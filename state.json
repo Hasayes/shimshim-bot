@@ -1,7 +1,5 @@
 {
   "sent": [
-    "0742e5b38f91b026a2e992f58b7d34b4",
-    "acc02d9d1ecb003ad84be4b79776e53e",
     "tg:FabrizioRomanoTG/68191",
     "tg:FabrizioRomanoTG/68192",
     "tg:FabrizioRomanoTG/68193",
@@ -1499,7 +1497,9 @@
     "5d7169fce81a1f3aa39e66ee71b2b849",
     "3ef3d360048e3d1a96827b28ae49457a",
     "e3713676d5afd33342f38868bb7dca4b",
-    "tg:FabrizioRomanoTG/69860"
+    "tg:FabrizioRomanoTG/69860",
+    "92db731afb75c26f41d31b598f77f725",
+    "cf3b87902741a28650e0350cf5244f3f"
   ],
   "deals": {
     "thompson -> arsenal": 2,
@@ -2121,8 +2121,6 @@
     "interest: nouri -> manchester united"
   ],
   "titles": [
-    "liverpool lead the race for monaco midfielder lamine camara after chelsea move c",
-    "gossip: reds will not sanction leoni loan",
     "\ud83d\udea8 \ud83c\udde8\ud83c\uddf4 jhon duran invests in colombian club deportivo pereira as new face of the l",
     "\ud83d\udea8 \ud83d\udd34 \u26aa\ufe0f gianluca prestianni signs new deal at benfica until june 2031 with new re",
     "real madrid rule out january exit for eder militao despite manchester united int",
@@ -2420,7 +2418,9 @@
     "amad diallo\u2019s stance on leaving man utd after psg and ac milan approach",
     "'there is no chance he leaves' jorge mendes shuts door on liverpool move for ale",
     "mendes shuts door on liverpool move for balde after laporta talks",
-    "\ud83c\udfc6 \u2728 cristiano ronaldo: \u201ci believe kylian mbappe will win the champions league wi"
+    "\ud83c\udfc6 \u2728 cristiano ronaldo: \u201ci believe kylian mbappe will win the champions league wi",
+    "talks ongoing: rio ngumoha could leave liverpool in january as sky sports u turn",
+    "romano: man utd face 'complicated' battle to sign mohamed simakan in january"
   ],
   "tg_update_offset": 263617426,
   "photos": {
@@ -2725,7 +2725,7 @@
     "david alaba": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/20180610_FIFA_Friendly_Match_Austria_vs._Brazil_David_Alaba_850_1632.jpg/330px-20180610_FIFA_Friendly_Match_Austria_vs._Brazil_David_Alaba_850_1632.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
     "vincent joseph": ""
   },
-  "photo_repair_idx": 3,
+  "photo_repair_idx": 1,
   "crests": {
     "milan": "https://r2.thesportsdb.com/images/media/team/badge/wvspur1448806617.png/small",
     "aik": "https://r2.thesportsdb.com/images/media/team/badge/rwsrxq1420769503.png/small",

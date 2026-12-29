@@ -1,6 +1,5 @@
 {
   "sent": [
-    "tg:FabrizioRomanoTG/68192",
     "tg:FabrizioRomanoTG/68193",
     "tg:FabrizioRomanoTG/68199",
     "404e91ece8ef1e283b43eb897c19f2ef",
@@ -1499,7 +1498,8 @@
     "tg:FabrizioRomanoTG/69860",
     "92db731afb75c26f41d31b598f77f725",
     "cf3b87902741a28650e0350cf5244f3f",
-    "bbd01387928f7a6d1dc2926200052376"
+    "bbd01387928f7a6d1dc2926200052376",
+    "3f662f69e508c88b0bbf4950bf2f0a70"
   ],
   "deals": {
     "thompson -> arsenal": 2,
@@ -2121,7 +2121,6 @@
     "interest: nouri -> manchester united"
   ],
   "titles": [
-    "\ud83d\udea8 \ud83d\udd34 \u26aa\ufe0f gianluca prestianni signs new deal at benfica until june 2031 with new re",
     "real madrid rule out january exit for eder militao despite manchester united int",
     "fabrizio romano drops massive liverpool morning transfer update",
     "transfer: mourinho blocks real madrid defender from joining man utd",
@@ -2420,7 +2419,8 @@
     "\ud83c\udfc6 \u2728 cristiano ronaldo: \u201ci believe kylian mbappe will win the champions league wi",
     "talks ongoing: rio ngumoha could leave liverpool in january as sky sports u turn",
     "romano: man utd face 'complicated' battle to sign mohamed simakan in january",
-    "report amad diallo targeted by milan after manchester united snub"
+    "report amad diallo targeted by milan after manchester united snub",
+    "psg & atletico want to sign man utd star"
   ],
   "tg_update_offset": 263617426,
   "photos": {
@@ -2725,7 +2725,7 @@
     "david alaba": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/20180610_FIFA_Friendly_Match_Austria_vs._Brazil_David_Alaba_850_1632.jpg/330px-20180610_FIFA_Friendly_Match_Austria_vs._Brazil_David_Alaba_850_1632.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
     "vincent joseph": ""
   },
-  "photo_repair_idx": 2,
+  "photo_repair_idx": 3,
   "crests": {
     "milan": "https://r2.thesportsdb.com/images/media/team/badge/wvspur1448806617.png/small",
     "aik": "https://r2.thesportsdb.com/images/media/team/badge/rwsrxq1420769503.png/small",

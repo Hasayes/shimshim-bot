@@ -1,6 +1,5 @@
 {
   "sent": [
-    "697936a873d3393279260992c617b7b6",
     "tg:FabrizioRomanoTG/68214",
     "tg:FabrizioRomanoTG/68215",
     "tg:FabrizioRomanoTG/68220",
@@ -1499,7 +1498,8 @@
     "b6103069c58c89ee74b15ed13617c4c5",
     "fb90ca93fc2dd487be0822591df0d91b",
     "de767e2d7376e593ce95120680ea00a8",
-    "578f6226fc5f9eb3fbd6dc0eaf150aaa"
+    "578f6226fc5f9eb3fbd6dc0eaf150aaa",
+    "02313887a569fd52bdff9fb6bc63baf4"
   ],
   "deals": {
     "thompson -> arsenal": 2,
@@ -2121,7 +2121,6 @@
     "interest: nouri -> manchester united"
   ],
   "titles": [
-    "man utd \u2018make real madrid enquiry\u2019 as new transfer target emerges london evening",
     "tottenham: spurs agree terms with italian guru as new sporting director, with fi",
     "liverpool must sign lamine camara in january as fabrizio romano confirms transfe",
     "bayern munich ready to offer real madrid target a lucrative deal worth more than",
@@ -2420,7 +2419,8 @@
     "\ud83d\udea8 jorge mendes: \u201cthere\u2019s no chance for balde exit in january he\u2019s gonna stay at ",
     "everton face a \u00a375m defender dilemma: should they even listen in january?",
     "everton ready to trigger roberto fernandez's \u00a329m release clause in january as e",
-    "\u20ac50m or nothing! real madrid name their price for alvaro carreras amid chelsea a"
+    "\u20ac50m or nothing! real madrid name their price for alvaro carreras amid chelsea a",
+    "everton ready to pay \u00a329m release clause for espanyol striker fernandez"
   ],
   "tg_update_offset": 263617426,
   "photos": {
@@ -2725,7 +2725,7 @@
     "david alaba": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/20180610_FIFA_Friendly_Match_Austria_vs._Brazil_David_Alaba_850_1632.jpg/330px-20180610_FIFA_Friendly_Match_Austria_vs._Brazil_David_Alaba_850_1632.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
     "vincent joseph": ""
   },
-  "photo_repair_idx": 1,
+  "photo_repair_idx": 2,
   "crests": {
     "milan": "https://r2.thesportsdb.com/images/media/team/badge/wvspur1448806617.png/small",
     "aik": "https://r2.thesportsdb.com/images/media/team/badge/rwsrxq1420769503.png/small",

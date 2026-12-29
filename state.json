@@ -1,7 +1,5 @@
 {
   "sent": [
-    "444bb7350520ca1a84421cd1139f9539",
-    "b60aa348f4b57745c23a8b6ae2e993ee",
     "aad4ebc9f06b387f7e7cae85e5d24f74",
     "7e156acc3a2dc2e3a0eb0e69b86b2b1e",
     "ffc1a034f4c4b5991aef938ce2d4cf96",
@@ -1499,7 +1497,9 @@
     "e4cf44f86a1da588b1dda2035b097e51",
     "b854a0bbb567a05b5365ee9b2342952a",
     "8ee57285b1d54260e26c08998b65ac22",
-    "ede73d81a414deb9f521fc798777fdba"
+    "ede73d81a414deb9f521fc798777fdba",
+    "1927df4aaf645bec6023462aa9587187",
+    "725376a91495d83143b3f3725e0b541b"
   ],
   "deals": {
     "thompson -> arsenal": 2,
@@ -2121,8 +2121,6 @@
     "interest: nouri -> manchester united"
   ],
   "titles": [
-    "\ud83c\udfc6 \ud83d\udc9b \ud83d\udc99 official: al nassr beat al ahli and win the saudi super cup! \ud83c\uddf8\ud83c\udde6 https://t ",
-    "report: man united make their chido obi call, and hammarby wait",
     "alejandro balde stalls on offer as liverpool, man utd learn barcelona star\u2019s tra",
     "tottenham \u2018set to beat man utd in race for transfer guru\u2019 who signed andre onana",
     "\ud83d\ude2c juve raum, endrick wants milan and chiesa update: morning news \u2600",
@@ -2420,7 +2418,9 @@
     "romano drops major transfer hint involving 23 year old ace man united are \u201cliter",
     "man utd transfer news: three clubs 'enquire' over amad diallo move as red devils",
     "napoli outcast attracts heavyweight interest! besiktas submit \u20ac3m bid for amir r",
-    "report david neres receives \u20ac12m palmeiras offer, while inter want anguissa"
+    "report david neres receives \u20ac12m palmeiras offer, while inter want anguissa",
+    "two european giants considering january move for amad diallo",
+    "besiktas bid \u20ac3m for napoli\u2019s star"
   ],
   "tg_update_offset": 263617426,
   "photos": {
@@ -2725,7 +2725,7 @@
     "david alaba": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/20180610_FIFA_Friendly_Match_Austria_vs._Brazil_David_Alaba_850_1632.jpg/330px-20180610_FIFA_Friendly_Match_Austria_vs._Brazil_David_Alaba_850_1632.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
     "vincent joseph": ""
   },
-  "photo_repair_idx": 2,
+  "photo_repair_idx": 3,
   "crests": {
     "milan": "https://r2.thesportsdb.com/images/media/team/badge/wvspur1448806617.png/small",
     "aik": "https://r2.thesportsdb.com/images/media/team/badge/rwsrxq1420769503.png/small",

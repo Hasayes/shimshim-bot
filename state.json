@@ -1,8 +1,5 @@
 {
   "sent": [
-    "tg:FabrizioRomanoTG/68236",
-    "tg:FabrizioRomanoTG/68237",
-    "tg:FabrizioRomanoTG/68239",
     "tg:FabrizioRomanoTG/68240",
     "tg:FabrizioRomanoTG/68241",
     "tg:FabrizioRomanoTG/68254",
@@ -1499,7 +1496,10 @@
     "d429e0c4cb34bf8ad8b7ca161f46c3f0",
     "tg:FabrizioRomanoTG/69880",
     "a0918763926eb152e05e494b5cd18df4",
-    "976965fa337ace730feac4b0a369a11a"
+    "976965fa337ace730feac4b0a369a11a",
+    "e3a88c72053bd98365620f10dd0deac1",
+    "e882dd8c8823b9f26a6e3455563c8f8e",
+    "tg:FabrizioRomanoTG/69886"
   ],
   "deals": {
     "thompson -> arsenal": 2,
@@ -2123,9 +2123,6 @@
     "interest: nouri -> manchester united"
   ],
   "titles": [
-    "jose mourinho blocks real madrid defender\u2019s potential move to as roma in january",
-    "real madrid reach decision on selling eder militao to man utd in january",
-    "man utd: fabrizio romano hints whether ivan toney is joining in january as \u2018disc",
     "tough task for deco: special anti barcelona clause in espanyol striker's contrac",
     "official: arsenal confirm third major contract extension in 15 days as defender ",
     "romano: inter want mohamed simakan and contact al nassr, cristiano ronaldo's clu",
@@ -2422,7 +2419,10 @@
     "bayern munich news: real madrid could get more active with michael olise, erling",
     "\ud83d\udea8 \ud83c\udde7\ud83c\uddf7 napoli complete deal to sign andre from corinthians, here we go! agreement ",
     "liverpool told three better left backs to sign after balde bullet dodged",
-    "here\u2019s why barcelona have decided against selling alejandro balde in january bar"
+    "here\u2019s why barcelona have decided against selling alejandro balde in january bar",
+    "lookman to roma remains a possibility: gasperini wants him, atletico set the ter",
+    "bayern munich struggle to advance pursuits of ngumoha and rashford",
+    "\ud83d\udea8 more on gianluigi donnarumma: inter have been keen for weeks and already in co"
   ],
   "tg_update_offset": 263617426,
   "photos": {
@@ -2727,7 +2727,7 @@
     "david alaba": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/20180610_FIFA_Friendly_Match_Austria_vs._Brazil_David_Alaba_850_1632.jpg/330px-20180610_FIFA_Friendly_Match_Austria_vs._Brazil_David_Alaba_850_1632.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
     "vincent joseph": ""
   },
-  "photo_repair_idx": 2,
+  "photo_repair_idx": 3,
   "crests": {
     "milan": "https://r2.thesportsdb.com/images/media/team/badge/wvspur1448806617.png/small",
     "aik": "https://r2.thesportsdb.com/images/media/team/badge/rwsrxq1420769503.png/small",

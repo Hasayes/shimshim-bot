@@ -1,6 +1,5 @@
 {
   "sent": [
-    "ef855a969f3c7091bea1b8b399c91398",
     "254fd83058180e6bbf28c3da7a18a41b",
     "7689d0ff99643db40167ddc6cb33b60a",
     "463f77e506005480879a1689649cd221",
@@ -1499,7 +1498,8 @@
     "286036d0f2f7b043d5b3a1387c1c7eed",
     "5469380415335adfa96ae322abaaadaa",
     "e137b3fe7dfeccc8dc89f04edb4d5f5c",
-    "672ed2f89ac2ab0345cd0042a1f925e6"
+    "672ed2f89ac2ab0345cd0042a1f925e6",
+    "8820d4725fc1d009853fbe23ae1b895c"
   ],
   "deals": {
     "thompson -> arsenal": 2,
@@ -2121,7 +2121,6 @@
     "interest: nouri -> manchester united"
   ],
   "titles": [
-    "bernardo silva to sign new deal to stay at manchester city amongst",
     "transfer rumors, news: man united revive pursuit of usmnt's antonee robinson",
     "\ud83d\udd34 mikel arteta when asked if arsenal\u2019s squad is too big: \u201cno, it\u2019s not too big i",
     "\ud83c\udff4\udb40\udc67\udb40\udc62\udb40\udc65\udb40\udc6e\udb40\udc67\udb40\udc7f mikel arteta when asked about ethan nwaneri possibly returning to arsena",
@@ -2420,7 +2419,8 @@
     "sunderland news: fabrizio romano drops update on amad\u2019s future and rivals identi",
     "here we go: racing santander secure 19 year old real madrid midfielder on loan u",
     "arsenal make bid for vasco defender breno sales in \u00a313m deal",
-    "florian plettenberg: bayern munich could turn to man united star after major rio"
+    "florian plettenberg: bayern munich could turn to man united star after major rio",
+    "napoli meetings today for andre, de bruyne and rrahmani big decisions"
   ],
   "tg_update_offset": 263617426,
   "photos": {
@@ -2725,7 +2725,7 @@
     "david alaba": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/20180610_FIFA_Friendly_Match_Austria_vs._Brazil_David_Alaba_850_1632.jpg/330px-20180610_FIFA_Friendly_Match_Austria_vs._Brazil_David_Alaba_850_1632.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
     "vincent joseph": ""
   },
-  "photo_repair_idx": 3,
+  "photo_repair_idx": 1,
   "crests": {
     "milan": "https://r2.thesportsdb.com/images/media/team/badge/wvspur1448806617.png/small",
     "aik": "https://r2.thesportsdb.com/images/media/team/badge/rwsrxq1420769503.png/small",

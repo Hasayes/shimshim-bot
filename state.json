@@ -1,6 +1,5 @@
 {
   "sent": [
-    "f39775155a030fe566661024ab13b78d",
     "e1a7462682097a20868dfe9992ead406",
     "02918c1fdb081e8b75e412370710ebf6",
     "9d7a435676a1a244a9c08a5aad057626",
@@ -1499,7 +1498,8 @@
     "992141b5afbd6bcfa5b25845bf8c618f",
     "392225eaf8a65a7a658649b6302cd6b6",
     "ab827376859d425d4b1a057df06de215",
-    "ee9dc83fbd74a7d18c1f7c28c5e179a7"
+    "ee9dc83fbd74a7d18c1f7c28c5e179a7",
+    "e4cf44f86a1da588b1dda2035b097e51"
   ],
   "deals": {
     "thompson -> arsenal": 2,
@@ -2121,7 +2121,6 @@
     "interest: nouri -> manchester united"
   ],
   "titles": [
-    "bayern munich news: psg a bigger threat than real madrid with michael olise?; th",
     "man united have given 7 stars january transfer green lights for \u00a3143million boos",
     "\ud83c\udfc6 \ud83d\udc9b \ud83d\udc99 official: al nassr beat al ahli and win the saudi super cup! \ud83c\uddf8\ud83c\udde6 https://t ",
     "report: man united make their chido obi call, and hammarby wait",
@@ -2420,7 +2419,8 @@
     "napoli meetings today for andre, de bruyne and rrahmani big decisions",
     "marcus rashford's manchester united future: what lies ahead?",
     "romano drops major transfer hint involving 23 year old ace man united are \u201cliter",
-    "man utd transfer news: three clubs 'enquire' over amad diallo move as red devils"
+    "man utd transfer news: three clubs 'enquire' over amad diallo move as red devils",
+    "napoli outcast attracts heavyweight interest! besiktas submit \u20ac3m bid for amir r"
   ],
   "tg_update_offset": 263617426,
   "photos": {
@@ -2725,7 +2725,7 @@
     "david alaba": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/20180610_FIFA_Friendly_Match_Austria_vs._Brazil_David_Alaba_850_1632.jpg/330px-20180610_FIFA_Friendly_Match_Austria_vs._Brazil_David_Alaba_850_1632.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
     "vincent joseph": ""
   },
-  "photo_repair_idx": 3,
+  "photo_repair_idx": 1,
   "crests": {
     "milan": "https://r2.thesportsdb.com/images/media/team/badge/wvspur1448806617.png/small",
     "aik": "https://r2.thesportsdb.com/images/media/team/badge/rwsrxq1420769503.png/small",

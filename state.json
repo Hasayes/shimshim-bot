@@ -1,6 +1,5 @@
 {
   "sent": [
-    "tg:FabrizioRomanoTG/68235",
     "tg:FabrizioRomanoTG/68236",
     "tg:FabrizioRomanoTG/68237",
     "tg:FabrizioRomanoTG/68239",
@@ -1499,7 +1498,8 @@
     "7c542c1ebd888b736269fa34c2d4fac8",
     "d429e0c4cb34bf8ad8b7ca161f46c3f0",
     "tg:FabrizioRomanoTG/69880",
-    "a0918763926eb152e05e494b5cd18df4"
+    "a0918763926eb152e05e494b5cd18df4",
+    "976965fa337ace730feac4b0a369a11a"
   ],
   "deals": {
     "thompson -> arsenal": 2,
@@ -2123,7 +2123,6 @@
     "interest: nouri -> manchester united"
   ],
   "titles": [
-    "alonso admits to major weakness in his chelsea team which keeps costing them",
     "jose mourinho blocks real madrid defender\u2019s potential move to as roma in january",
     "real madrid reach decision on selling eder militao to man utd in january",
     "man utd: fabrizio romano hints whether ivan toney is joining in january as \u2018disc",
@@ -2422,7 +2421,8 @@
     "\ud83d\udea8 mauricio pochettino on manchester united\u2019s league position: \u201cto be honest, i d",
     "bayern munich news: real madrid could get more active with michael olise, erling",
     "\ud83d\udea8 \ud83c\udde7\ud83c\uddf7 napoli complete deal to sign andre from corinthians, here we go! agreement ",
-    "liverpool told three better left backs to sign after balde bullet dodged"
+    "liverpool told three better left backs to sign after balde bullet dodged",
+    "here\u2019s why barcelona have decided against selling alejandro balde in january bar"
   ],
   "tg_update_offset": 263617426,
   "photos": {
@@ -2727,7 +2727,7 @@
     "david alaba": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/20180610_FIFA_Friendly_Match_Austria_vs._Brazil_David_Alaba_850_1632.jpg/330px-20180610_FIFA_Friendly_Match_Austria_vs._Brazil_David_Alaba_850_1632.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
     "vincent joseph": ""
   },
-  "photo_repair_idx": 1,
+  "photo_repair_idx": 2,
   "crests": {
     "milan": "https://r2.thesportsdb.com/images/media/team/badge/wvspur1448806617.png/small",
     "aik": "https://r2.thesportsdb.com/images/media/team/badge/rwsrxq1420769503.png/small",

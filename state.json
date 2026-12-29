@@ -1,7 +1,5 @@
 {
   "sent": [
-    "085026c140db68a24ff9ffd820126800",
-    "c3718dae27922894692597e257a383e5",
     "9c49ca9aa6a24ca768eceffbd4505948",
     "540727d49039ffd4a7af678c31d74c65",
     "49cc16d802626a6affbe3428589991bc",
@@ -1499,7 +1497,9 @@
     "tg:FabrizioRomanoTG/69888",
     "0d5e0f842663a91fd797f5384fae7f85",
     "6ef115f312a341c0e00aa3c76ebe3d13",
-    "2d0f27d9c42d6513350af12dd2bdc43a"
+    "2d0f27d9c42d6513350af12dd2bdc43a",
+    "b9d468b1e3fe0cac7d4d7e1dec244a27",
+    "18664ed03bafb138a09d8ad233eb196c"
   ],
   "deals": {
     "thompson -> arsenal": 2,
@@ -2123,8 +2123,6 @@
     "interest: nouri -> manchester united"
   ],
   "titles": [
-    "roma move for lookman: the latest",
-    "report: bayern munich is not planning to give manuel neuer a new contract",
     "\ud83d\udcfa new youtube video uploaded! \ud83c\udfac \ud83d\udea8 \ud83d\udca3 \u20ac45m bid! barca dream! united: target injury",
     "situation not satisfactory: real madrid consider cutting player's loan short",
     "nico o\u2019reilly\u2019s new man city deal branded meaningless amid impending verdict tal",
@@ -2422,7 +2420,9 @@
     "\ud83d\udfe1 \ud83d\udd34 \ud83d\udd10 mario hermoso\u2019s new deal at as roma will be confirmed soon \u2014 until june 20",
     "man utd reach final decision on dorgu exit as romano names two \u2018priority\u2019 signin",
     "transfer rumors, news: man united unlikely to sign striker mateta",
-    "official: thiago pitarch signs for racing santander on loan deal managing madrid"
+    "official: thiago pitarch signs for racing santander on loan deal managing madrid",
+    "jorge mendes confirms alejandro balde won't move to liverpool or man utd",
+    "romano discloses fresh development concerning man united and liverpool linked mi"
   ],
   "tg_update_offset": 263617426,
   "photos": {
@@ -2727,7 +2727,7 @@
     "david alaba": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/20180610_FIFA_Friendly_Match_Austria_vs._Brazil_David_Alaba_850_1632.jpg/330px-20180610_FIFA_Friendly_Match_Austria_vs._Brazil_David_Alaba_850_1632.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
     "vincent joseph": ""
   },
-  "photo_repair_idx": 5,
+  "photo_repair_idx": 1,
   "crests": {
     "milan": "https://r2.thesportsdb.com/images/media/team/badge/wvspur1448806617.png/small",
     "aik": "https://r2.thesportsdb.com/images/media/team/badge/rwsrxq1420769503.png/small",

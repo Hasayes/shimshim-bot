@@ -1,6 +1,5 @@
 {
   "sent": [
-    "ca4fcad4fe86ed0677906954d815d63d",
     "bcc341f44b9af077881e9adacd61c653",
     "0f28bff5c1e1ec6b2e7f06f52d2f59ce",
     "ef855a969f3c7091bea1b8b399c91398",
@@ -1499,7 +1498,8 @@
     "c7a89e2043761a40ff9293aad55312d1",
     "19b5002fd08a311fd5a0e0bcd8a7cbd4",
     "0912599cb12d1461a2d3f1160d174119",
-    "286036d0f2f7b043d5b3a1387c1c7eed"
+    "286036d0f2f7b043d5b3a1387c1c7eed",
+    "5469380415335adfa96ae322abaaadaa"
   ],
   "deals": {
     "thompson -> arsenal": 2,
@@ -2121,7 +2121,6 @@
     "interest: nouri -> manchester united"
   ],
   "titles": [
-    "\ud83d\udea8 vinicius junior: \u201cwhen i joined real madrid at 18, i was just a kid i was unde",
     "real madrid vs barcelona: brace yourself for three el clasico",
     "former chelsea striker diego costa set for shocking premier league return",
     "bernardo silva to sign new deal to stay at manchester city amongst",
@@ -2420,7 +2419,8 @@
     "how mauricio pochettino\u2019s passionate outburst could affect marcus rashford trans",
     "arsenal transfer stance on \u00a350million chelsea and man utd target",
     "transfer news live: all the updates from 28 december to 3 january",
-    "sunderland news: fabrizio romano drops update on amad\u2019s future and rivals identi"
+    "sunderland news: fabrizio romano drops update on amad\u2019s future and rivals identi",
+    "here we go: racing santander secure 19 year old real madrid midfielder on loan u"
   ],
   "tg_update_offset": 263617426,
   "photos": {
@@ -2725,7 +2725,7 @@
     "david alaba": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/20180610_FIFA_Friendly_Match_Austria_vs._Brazil_David_Alaba_850_1632.jpg/330px-20180610_FIFA_Friendly_Match_Austria_vs._Brazil_David_Alaba_850_1632.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
     "vincent joseph": ""
   },
-  "photo_repair_idx": 3,
+  "photo_repair_idx": 1,
   "crests": {
     "milan": "https://r2.thesportsdb.com/images/media/team/badge/wvspur1448806617.png/small",
     "aik": "https://r2.thesportsdb.com/images/media/team/badge/rwsrxq1420769503.png/small",

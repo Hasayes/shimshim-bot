@@ -1,6 +1,5 @@
 {
   "sent": [
-    "51071b7cb539fa70203a11cfefb0d448",
     "0717425e39c6e67fb72c7abf0adc07a0",
     "79837711f881a9dda6b9386f6d2aea17",
     "085026c140db68a24ff9ffd820126800",
@@ -1499,7 +1498,8 @@
     "aac2f98c5068ae5c357a8a10409516ec",
     "5ea503442892fd07243e299c43111249",
     "a71274c11ed77d6680db31e3bd3fc41b",
-    "tg:FabrizioRomanoTG/69888"
+    "tg:FabrizioRomanoTG/69888",
+    "0d5e0f842663a91fd797f5384fae7f85"
   ],
   "deals": {
     "thompson -> arsenal": 2,
@@ -2123,7 +2123,6 @@
     "interest: nouri -> manchester united"
   ],
   "titles": [
-    "man utd make contact to sign 28 year old champions league winner to fix key weak",
     "romano: roma contact atletico madrid over ademola lookman, gasperini's top targe",
     "tottenham backed to make morgan gibbs white move as ornstein update emerges",
     "roma move for lookman: the latest",
@@ -2422,7 +2421,8 @@
     "end of an era? man united increasingly likely to part ways with 31 year old defe",
     "psg among clubs 'circling' man utd star",
     "'hibs eye tottenham centre back dorrington' gossip",
-    "\ud83d\udfe1 \ud83d\udd34 \ud83d\udd10 mario hermoso\u2019s new deal at as roma will be confirmed soon \u2014 until june 20"
+    "\ud83d\udfe1 \ud83d\udd34 \ud83d\udd10 mario hermoso\u2019s new deal at as roma will be confirmed soon \u2014 until june 20",
+    "man utd reach final decision on dorgu exit as romano names two \u2018priority\u2019 signin"
   ],
   "tg_update_offset": 263617426,
   "photos": {
@@ -2727,7 +2727,7 @@
     "david alaba": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/20180610_FIFA_Friendly_Match_Austria_vs._Brazil_David_Alaba_850_1632.jpg/330px-20180610_FIFA_Friendly_Match_Austria_vs._Brazil_David_Alaba_850_1632.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
     "vincent joseph": ""
   },
-  "photo_repair_idx": 2,
+  "photo_repair_idx": 3,
   "crests": {
     "milan": "https://r2.thesportsdb.com/images/media/team/badge/wvspur1448806617.png/small",
     "aik": "https://r2.thesportsdb.com/images/media/team/badge/rwsrxq1420769503.png/small",

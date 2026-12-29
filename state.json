@@ -1,6 +1,5 @@
 {
   "sent": [
-    "79837711f881a9dda6b9386f6d2aea17",
     "085026c140db68a24ff9ffd820126800",
     "c3718dae27922894692597e257a383e5",
     "9c49ca9aa6a24ca768eceffbd4505948",
@@ -1499,7 +1498,8 @@
     "a71274c11ed77d6680db31e3bd3fc41b",
     "tg:FabrizioRomanoTG/69888",
     "0d5e0f842663a91fd797f5384fae7f85",
-    "6ef115f312a341c0e00aa3c76ebe3d13"
+    "6ef115f312a341c0e00aa3c76ebe3d13",
+    "2d0f27d9c42d6513350af12dd2bdc43a"
   ],
   "deals": {
     "thompson -> arsenal": 2,
@@ -1856,7 +1856,7 @@
     "wilson -> leeds": 2,
     "elliott -> liverpool": 2,
     "zamorano -> manchester city": 1,
-    "pitarch -> racing santander": 1,
+    "pitarch -> racing santander": 2,
     "akhomach -> valencia": 1,
     "lucca -> genoa": 1,
     "andre -> napoli": 1
@@ -2123,7 +2123,6 @@
     "interest: nouri -> manchester united"
   ],
   "titles": [
-    "tottenham backed to make morgan gibbs white move as ornstein update emerges",
     "roma move for lookman: the latest",
     "report: bayern munich is not planning to give manuel neuer a new contract",
     "\ud83d\udcfa new youtube video uploaded! \ud83c\udfac \ud83d\udea8 \ud83d\udca3 \u20ac45m bid! barca dream! united: target injury",
@@ -2422,7 +2421,8 @@
     "'hibs eye tottenham centre back dorrington' gossip",
     "\ud83d\udfe1 \ud83d\udd34 \ud83d\udd10 mario hermoso\u2019s new deal at as roma will be confirmed soon \u2014 until june 20",
     "man utd reach final decision on dorgu exit as romano names two \u2018priority\u2019 signin",
-    "transfer rumors, news: man united unlikely to sign striker mateta"
+    "transfer rumors, news: man united unlikely to sign striker mateta",
+    "official: thiago pitarch signs for racing santander on loan deal managing madrid"
   ],
   "tg_update_offset": 263617426,
   "photos": {
@@ -2727,7 +2727,7 @@
     "david alaba": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/20180610_FIFA_Friendly_Match_Austria_vs._Brazil_David_Alaba_850_1632.jpg/330px-20180610_FIFA_Friendly_Match_Austria_vs._Brazil_David_Alaba_850_1632.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
     "vincent joseph": ""
   },
-  "photo_repair_idx": 4,
+  "photo_repair_idx": 5,
   "crests": {
     "milan": "https://r2.thesportsdb.com/images/media/team/badge/wvspur1448806617.png/small",
     "aik": "https://r2.thesportsdb.com/images/media/team/badge/rwsrxq1420769503.png/small",

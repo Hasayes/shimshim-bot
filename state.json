@@ -1,7 +1,5 @@
 {
   "sent": [
-    "tg:FabrizioRomanoTG/68225",
-    "tg:FabrizioRomanoTG/68226",
     "tg:FabrizioRomanoTG/68227",
     "tg:FabrizioRomanoTG/68228",
     "tg:FabrizioRomanoTG/68232",
@@ -1499,7 +1497,9 @@
     "c28e087614ed7a1643427ac0c6dc3b41",
     "0226bd344b18f42b1552ca8376351eb0",
     "d5e28a44c0d4062a5de462c86acd4492",
-    "2328fdd9c6e0d208df837adc7636be0b"
+    "2328fdd9c6e0d208df837adc7636be0b",
+    "tg:FabrizioRomanoTG/69872",
+    "tg:FabrizioRomanoTG/69873"
   ],
   "deals": {
     "thompson -> arsenal": 2,
@@ -1857,7 +1857,8 @@
     "elliott -> liverpool": 2,
     "zamorano -> manchester city": 1,
     "pitarch -> racing santander": 1,
-    "akhomach -> valencia": 1
+    "akhomach -> valencia": 1,
+    "lucca -> genoa": 1
   },
   "interest": [
     "interest: alvarez -> arsenal",
@@ -2121,8 +2122,6 @@
     "interest: nouri -> manchester united"
   ],
   "titles": [
-    "romano: man utd 'will sign' striker as forward closes on january move",
-    "derby county takeover: turki al sheikh issues update on social media",
     "arsenal january transfer window preview: what do gunners need and who is linked?",
     "a c milan explore move for lens defender ismaelo ganiou after gila injury",
     "\u2018one to watch\u2019: fabrizio romano drops exciting liverpool transfer update",
@@ -2420,7 +2419,9 @@
     "arsenal decide how much they want man utd to pay for myles lewis skelly",
     "atalanta enquire about bartesaghi as milan consider an exit",
     "man united dealt setback in roberto fernandez transfer pursuit with premier leag",
-    "calvin bassey: \u2018will fit right in at united\u2019, and that is the worry"
+    "calvin bassey: \u2018will fit right in at united\u2019, and that is the worry",
+    "\ud83d\udea8 \ud83d\udd34 \ud83d\udd35 genoa reach verbal agreement with napoli to sign lorenzo lucca initial loa",
+    "\ud83d\udea8 mauricio pochettino on manchester united\u2019s league position: \u201cto be honest, i d"
   ],
   "tg_update_offset": 263617426,
   "photos": {
@@ -2725,7 +2726,7 @@
     "david alaba": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/20180610_FIFA_Friendly_Match_Austria_vs._Brazil_David_Alaba_850_1632.jpg/330px-20180610_FIFA_Friendly_Match_Austria_vs._Brazil_David_Alaba_850_1632.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
     "vincent joseph": ""
   },
-  "photo_repair_idx": 3,
+  "photo_repair_idx": 4,
   "crests": {
     "milan": "https://r2.thesportsdb.com/images/media/team/badge/wvspur1448806617.png/small",
     "aik": "https://r2.thesportsdb.com/images/media/team/badge/rwsrxq1420769503.png/small",

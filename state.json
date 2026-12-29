@@ -1,12 +1,5 @@
 {
   "sent": [
-    "071a9d761223b45933661f25d8e041e0",
-    "78646e1bf8afc8620d5e880387eefec7",
-    "tg:FabrizioRomanoTG/68185",
-    "tg:FabrizioRomanoTG/68186",
-    "6dbbaedc13ffe12f467556a89697ef5b",
-    "448b6dc7066caa2f9ad5f6a33cdb7e0e",
-    "a611e428008ef2ba2a71dc3703d728b2",
     "6b04b488b84bee3dc30189ca267bb9ba",
     "c155b6ba24cd4f5697dee6967d5988f7",
     "ca4fcad4fe86ed0677906954d815d63d",
@@ -1499,7 +1492,14 @@
     "7c26de2b131ce4c56c5f4fd52d4f5146",
     "c55598f5ae380fb4df65402706b1d029",
     "dde6cb26d1c2ec2118dd2879fbf13c4d",
-    "b8247a9bc88d829b8c74d2ad2f95d7d3"
+    "b8247a9bc88d829b8c74d2ad2f95d7d3",
+    "21f50fb391973da356a98513b9003a74",
+    "068c2155430ca45706ab3383bacd6349",
+    "42ad8857c2ea18140126a1072e64ea0f",
+    "1c83312e864a416accbfa2013b0f53b9",
+    "e581c3ec17efb06c3f70615a82fdb46f",
+    "c7a89e2043761a40ff9293aad55312d1",
+    "19b5002fd08a311fd5a0e0bcd8a7cbd4"
   ],
   "deals": {
     "thompson -> arsenal": 2,
@@ -2121,11 +2121,6 @@
     "interest: nouri -> manchester united"
   ],
   "titles": [
-    "man utd urged to look to chicago amid relegation battle",
-    "\ud83d\udea8 liverpool are closely monitoring lamine camara after chelsea deal collapsed on",
-    "man city deliver knockout blow to chelsea as key star agrees lucrative new etiha",
-    "\ud83d\udea8 \ud83c\udde7\ud83c\uddf7 vinicius jr: \u201ci got to play for the biggest club in my country, flamengo th",
-    "sunderland want amad return wednesday's gossip",
     "man city reportedly agree new long term nico o'reilly deal amid chelsea interest",
     "man city agree new long term nico o'reilly deal despite chelsea interest",
     "\ud83d\udea8 vinicius junior: \u201cwhen i joined real madrid at 18, i was just a kid i was unde",
@@ -2420,7 +2415,12 @@
     "fabrizio romano provides crucial update on calvin bassey\u2019s future amid links to ",
     "amad diallo exit? psg, ac milan and atletico madrid circling as man utd face maj",
     "man utd: pochettino reaches decision on selling rashford to bayern munich",
-    "real madrid enquire about betis striker"
+    "real madrid enquire about betis striker",
+    "romano: man utd face schlotterbeck january hurdle",
+    "real madrid open discussions with betis over loan move for 20 year old forward \u2013",
+    "deal agreed: mourinho changes stance and allows real madrid star to leave",
+    "how mauricio pochettino\u2019s passionate outburst could affect marcus rashford trans",
+    "arsenal transfer stance on \u00a350million chelsea and man utd target"
   ],
   "tg_update_offset": 263617426,
   "photos": {
@@ -2725,7 +2725,7 @@
     "david alaba": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/20180610_FIFA_Friendly_Match_Austria_vs._Brazil_David_Alaba_850_1632.jpg/330px-20180610_FIFA_Friendly_Match_Austria_vs._Brazil_David_Alaba_850_1632.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
     "vincent joseph": ""
   },
-  "photo_repair_idx": 3,
+  "photo_repair_idx": 1,
   "crests": {
     "milan": "https://r2.thesportsdb.com/images/media/team/badge/wvspur1448806617.png/small",
     "aik": "https://r2.thesportsdb.com/images/media/team/badge/rwsrxq1420769503.png/small",

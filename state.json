@@ -1,7 +1,5 @@
 {
   "sent": [
-    "33c96762e4a0a8a6e86a8e5ac1eb519d",
-    "f7eb9c1958c6c7138bfd1116a82e327a",
     "428e8c6c3929bcad0349e0ddc2bb3f98",
     "2660912e2b7f0c4ae86db620f801f78c",
     "d3150adf6ecb1e14e5410d8e054fdf07",
@@ -1499,7 +1497,9 @@
     "18664ed03bafb138a09d8ad233eb196c",
     "tg:FabrizioRomanoTG/69893",
     "585c72ca6b6096d2651cf52c08710dbb",
-    "6bf3ed160c56eb9187567158cf8abf4f"
+    "6bf3ed160c56eb9187567158cf8abf4f",
+    "715d0898a0bedcec55758583eea3ea6e",
+    "tg:FabrizioRomanoTG/69894"
   ],
   "deals": {
     "thompson -> arsenal": 2,
@@ -2123,8 +2123,6 @@
     "interest: nouri -> manchester united"
   ],
   "titles": [
-    "nico o\u2019reilly\u2019s new man city deal branded meaningless amid impending verdict tal",
-    "jorge mendes makes his move! man utd offered folarin balogun as monaco striker's",
     "\ud83e\udd0d \ud83c\udde7\ud83c\uddf7 vinicius junior: \u201ci never imagined that i would make it that far and get to",
     "man utd push for january nunez deal thursday's gossip",
     "jorge mendes offers balogun to man utd",
@@ -2422,7 +2420,9 @@
     "jorge mendes confirms alejandro balde won't move to liverpool or man utd",
     "romano discloses fresh development concerning man united and liverpool linked mi",
     "rt @fabrizioromano : \ud83d\udea8 \ud83e\udd0d breaking: jude bellingham agrees to sign new long term ",
-    "atalanta enquire about bartesaghi, milan consider an exit: the situation and ter"
+    "atalanta enquire about bartesaghi, milan consider an exit: the situation and ter",
+    "man utd chances of signing conor gallagher from tottenham rated fabrizio romano",
+    "santos goalkeeper diogenes is missing after an accident in armacao dos buzios, i"
   ],
   "tg_update_offset": 263617426,
   "photos": {
@@ -2727,7 +2727,7 @@
     "david alaba": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/20180610_FIFA_Friendly_Match_Austria_vs._Brazil_David_Alaba_850_1632.jpg/330px-20180610_FIFA_Friendly_Match_Austria_vs._Brazil_David_Alaba_850_1632.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
     "vincent joseph": ""
   },
-  "photo_repair_idx": 3,
+  "photo_repair_idx": 4,
   "crests": {
     "milan": "https://r2.thesportsdb.com/images/media/team/badge/wvspur1448806617.png/small",
     "aik": "https://r2.thesportsdb.com/images/media/team/badge/rwsrxq1420769503.png/small",

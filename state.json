@@ -1,8 +1,5 @@
 {
   "sent": [
-    "463f77e506005480879a1689649cd221",
-    "9eed9d7e2e4e7cfdcd0178c9ac271657",
-    "ce201a0d8a889fc40ed7b51d59ccca96",
     "2b0c4586fef186c7e3484b1922e27465",
     "274e319c4371426e802879871a1ed1e1",
     "f39775155a030fe566661024ab13b78d",
@@ -1499,7 +1496,10 @@
     "672ed2f89ac2ab0345cd0042a1f925e6",
     "8820d4725fc1d009853fbe23ae1b895c",
     "dc97160904f7e2ee447953113b6c7972",
-    "a6525aab741eae6a08e05bbf17ffba84"
+    "a6525aab741eae6a08e05bbf17ffba84",
+    "57e09164633e371dcbd3a75d1469c66a",
+    "992141b5afbd6bcfa5b25845bf8c618f",
+    "392225eaf8a65a7a658649b6302cd6b6"
   ],
   "deals": {
     "thompson -> arsenal": 2,
@@ -2121,7 +2121,6 @@
     "interest: nouri -> manchester united"
   ],
   "titles": [
-    "transfer rumors, news: man united revive pursuit of usmnt's antonee robinson",
     "\ud83d\udd34 mikel arteta when asked if arsenal\u2019s squad is too big: \u201cno, it\u2019s not too big i",
     "\ud83c\udff4\udb40\udc67\udb40\udc62\udb40\udc65\udb40\udc6e\udb40\udc67\udb40\udc7f mikel arteta when asked about ethan nwaneri possibly returning to arsena",
     "bayern munich news: psg a bigger threat than real madrid with michael olise?; th",
@@ -2420,7 +2419,8 @@
     "here we go: racing santander secure 19 year old real madrid midfielder on loan u",
     "arsenal make bid for vasco defender breno sales in \u00a313m deal",
     "florian plettenberg: bayern munich could turn to man united star after major rio",
-    "napoli meetings today for andre, de bruyne and rrahmani big decisions"
+    "napoli meetings today for andre, de bruyne and rrahmani big decisions",
+    "marcus rashford's manchester united future: what lies ahead?"
   ],
   "tg_update_offset": 263617426,
   "photos": {
@@ -2725,7 +2725,7 @@
     "david alaba": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/20180610_FIFA_Friendly_Match_Austria_vs._Brazil_David_Alaba_850_1632.jpg/330px-20180610_FIFA_Friendly_Match_Austria_vs._Brazil_David_Alaba_850_1632.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
     "vincent joseph": ""
   },
-  "photo_repair_idx": 2,
+  "photo_repair_idx": 3,
   "crests": {
     "milan": "https://r2.thesportsdb.com/images/media/team/badge/wvspur1448806617.png/small",
     "aik": "https://r2.thesportsdb.com/images/media/team/badge/rwsrxq1420769503.png/small",

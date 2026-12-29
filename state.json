@@ -1,9 +1,5 @@
 {
   "sent": [
-    "7e156acc3a2dc2e3a0eb0e69b86b2b1e",
-    "ffc1a034f4c4b5991aef938ce2d4cf96",
-    "22235626a3f4c21f555f9f56b0aa7f4f",
-    "8365f09ddfb56a1d6548b39b909e87b0",
     "a9ce379ae24abdd4479acc2294f93c05",
     "2440b14401b3947ce593e9cb3ca0fb0b",
     "0742e5b38f91b026a2e992f58b7d34b4",
@@ -1499,7 +1495,11 @@
     "ede73d81a414deb9f521fc798777fdba",
     "1927df4aaf645bec6023462aa9587187",
     "725376a91495d83143b3f3725e0b541b",
-    "af66913f3776bfb654e8b0d8f3276143"
+    "af66913f3776bfb654e8b0d8f3276143",
+    "7326a1c5d60e4f69041d750c0a41e490",
+    "a0968f4327a2537264c362cb10febe3f",
+    "5d7169fce81a1f3aa39e66ee71b2b849",
+    "3ef3d360048e3d1a96827b28ae49457a"
   ],
   "deals": {
     "thompson -> arsenal": 2,
@@ -2121,8 +2121,6 @@
     "interest: nouri -> manchester united"
   ],
   "titles": [
-    "tottenham \u2018set to beat man utd in race for transfer guru\u2019 who signed andre onana",
-    "\ud83d\ude2c juve raum, endrick wants milan and chiesa update: morning news \u2600",
     "fabrizio romano reveals latest liverpool stance on giovanni leoni future with 'i",
     "transfer news live: arsenal hijack chelsea move; man utd plot toney bid; camara ",
     "liverpool lead the race for monaco midfielder lamine camara after chelsea move c",
@@ -2420,7 +2418,9 @@
     "report david neres receives \u20ac12m palmeiras offer, while inter want anguissa",
     "two european giants considering january move for amad diallo",
     "besiktas bid \u20ac3m for napoli\u2019s star",
-    "liverpool, man utd receive 'fatal blow' in alejandro balde chase after barcelona"
+    "liverpool, man utd receive 'fatal blow' in alejandro balde chase after barcelona",
+    "amad diallo\u2019s stance on leaving man utd after psg and ac milan approach",
+    "'there is no chance he leaves' jorge mendes shuts door on liverpool move for ale"
   ],
   "tg_update_offset": 263617426,
   "photos": {
@@ -2725,7 +2725,7 @@
     "david alaba": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/20180610_FIFA_Friendly_Match_Austria_vs._Brazil_David_Alaba_850_1632.jpg/330px-20180610_FIFA_Friendly_Match_Austria_vs._Brazil_David_Alaba_850_1632.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
     "vincent joseph": ""
   },
-  "photo_repair_idx": 1,
+  "photo_repair_idx": 2,
   "crests": {
     "milan": "https://r2.thesportsdb.com/images/media/team/badge/wvspur1448806617.png/small",
     "aik": "https://r2.thesportsdb.com/images/media/team/badge/rwsrxq1420769503.png/small",

@@ -1,7 +1,5 @@
 {
   "sent": [
-    "tg:FabrizioRomanoTG/68199",
-    "404e91ece8ef1e283b43eb897c19f2ef",
     "tg:FabrizioRomanoTG/68203",
     "c1b077b13fd5daa1568f619164c6e25d",
     "276cd88f205af52ff3c02de5a5bcd7fc",
@@ -1499,7 +1497,9 @@
     "cf3b87902741a28650e0350cf5244f3f",
     "bbd01387928f7a6d1dc2926200052376",
     "3f662f69e508c88b0bbf4950bf2f0a70",
-    "tg:FabrizioRomanoTG/69864"
+    "tg:FabrizioRomanoTG/69864",
+    "6487f8eaf5dd88b3bd14cf90c689a998",
+    "tg:FabrizioRomanoTG/69866"
   ],
   "deals": {
     "thompson -> arsenal": 2,
@@ -2121,8 +2121,6 @@
     "interest: nouri -> manchester united"
   ],
   "titles": [
-    "fabrizio romano drops massive liverpool morning transfer update",
-    "transfer: mourinho blocks real madrid defender from joining man utd",
     "transfer rumors, news: monaco open to january exit for man united target balogun",
     "man utd transfer round up: espanyol want to keep roberto fernandez",
     "romano reveals when arsenal can expect to sign premier league sensation",
@@ -2420,7 +2418,9 @@
     "romano: man utd face 'complicated' battle to sign mohamed simakan in january",
     "report amad diallo targeted by milan after manchester united snub",
     "psg & atletico want to sign man utd star",
-    "\ud83d\udcfa new youtube video uploaded! \ud83c\udfac \ud83d\udea8 \ud83d\udca3 united: the final plan! jacobo ramon: pl sur"
+    "\ud83d\udcfa new youtube video uploaded! \ud83c\udfac \ud83d\udea8 \ud83d\udca3 united: the final plan! jacobo ramon: pl sur",
+    "man utd transfer news: romano reacts to claim about pochettino\u2019s desire to sign ",
+    "\ud83d\udea8 jorge mendes: \u201cthere\u2019s no chance for balde exit in january he\u2019s gonna stay at "
   ],
   "tg_update_offset": 263617426,
   "photos": {
@@ -2725,7 +2725,7 @@
     "david alaba": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/20180610_FIFA_Friendly_Match_Austria_vs._Brazil_David_Alaba_850_1632.jpg/330px-20180610_FIFA_Friendly_Match_Austria_vs._Brazil_David_Alaba_850_1632.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
     "vincent joseph": ""
   },
-  "photo_repair_idx": 1,
+  "photo_repair_idx": 2,
   "crests": {
     "milan": "https://r2.thesportsdb.com/images/media/team/badge/wvspur1448806617.png/small",
     "aik": "https://r2.thesportsdb.com/images/media/team/badge/rwsrxq1420769503.png/small",

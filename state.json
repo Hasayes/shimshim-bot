@@ -1,6 +1,5 @@
 {
   "sent": [
-    "28217fc91381c7d6c28434ea52d40e88",
     "4b032ed365c9707edbc9d2796b96e97f",
     "3188be1b1eaa29b371096a14c44c0247",
     "d49774bcf157dced2a9a1af351548e35",
@@ -1499,7 +1498,8 @@
     "b2c1f223d40ee4d8e12dd4b58fd5d680",
     "df6f734ab30c17064613a8f49ee11496",
     "tg:FabrizioRomanoTG/69909",
-    "bbae13a90544532050e6ac13bdefbb6f"
+    "bbae13a90544532050e6ac13bdefbb6f",
+    "98948cad6f7e6f0871d28e524eab89cb"
   ],
   "deals": {
     "thompson -> arsenal": 2,
@@ -2123,7 +2123,6 @@
     "interest: nouri -> manchester united"
   ],
   "titles": [
-    "liverpool set for \u2018first january signing\u2019 as former star facilitates move london",
     "man utd transfer news: bayern reach decision on shock joshua zirkzee deal",
     "arsenal transfer news: left wing target signs \u00a392m deal after vini jr controvers",
     "unlike toney and watkins, france striker keen on manchester united move",
@@ -2422,7 +2421,8 @@
     "manchester united eyeing potentially controversial \u00a360m transfer deal",
     "calha renewal close \ud83d\udd1c! juve eye varela, fresh endrick bid: morning news\u2600\ufe0f",
     "\ud83d\udea8 \u274c myles lewis skelly has been left out of arsenal squad for the third game in ",
-    "psg line up yildiz bid as january plans take shape"
+    "psg line up yildiz bid as january plans take shape",
+    "real madrid megastar has already signed his renewal until 2032, announcement imm"
   ],
   "tg_update_offset": 263617426,
   "photos": {
@@ -2727,7 +2727,7 @@
     "david alaba": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/20180610_FIFA_Friendly_Match_Austria_vs._Brazil_David_Alaba_850_1632.jpg/330px-20180610_FIFA_Friendly_Match_Austria_vs._Brazil_David_Alaba_850_1632.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
     "vincent joseph": ""
   },
-  "photo_repair_idx": 5,
+  "photo_repair_idx": 1,
   "crests": {
     "milan": "https://r2.thesportsdb.com/images/media/team/badge/wvspur1448806617.png/small",
     "aik": "https://r2.thesportsdb.com/images/media/team/badge/rwsrxq1420769503.png/small",

@@ -1,8 +1,5 @@
 {
   "sent": [
-    "tg:FabrizioRomanoTG/68346",
-    "tg:FabrizioRomanoTG/68347",
-    "1137ba153798863319e791bba7f96f75",
     "1fb7231b472ace937c799cde17cb950e",
     "f31a6e11aae28c8214873a4de4325b0c",
     "5f1b2225303e1efbfc0b6a65476418d5",
@@ -1499,7 +1496,10 @@
     "5965688008f013d6e294788d681ce9bd",
     "228b2e03b07d892cff4c883cbd3eb28d",
     "e9a3775120aa32f6001e602f0d714ddd",
-    "tg:FabrizioRomanoTG/69934"
+    "tg:FabrizioRomanoTG/69934",
+    "fbac7565e85bba008ec302fecb31f202",
+    "eb60d95543642e8d5c3f8a14b722e130",
+    "569cd7c8b78c508a2afb7019bc7df833"
   ],
   "deals": {
     "thompson -> arsenal": 2,
@@ -2123,8 +2123,6 @@
     "interest: nouri -> manchester united"
   ],
   "titles": [
-    "end of an era? man utd prepared to release shaw",
-    "\ud83d\udea8 \ud83d\udfe3 \ud83d\udd35 emiliano buendia signs new deal at aston villa until june 2029 \ud83c\udde6\ud83c\uddf7 https://",
     "napoli and como eye eight cap netherlands international as january move to italy",
     "not endrick: real madrid block their player's move to serie a",
     "man united transfer news: roberto fernandez says 'why not' to premier league swi",
@@ -2422,7 +2420,9 @@
     "arsenal would have to spend even more than reported to sign top january target",
     "alexis mac allister ready to \u2018thank\u2019 liverpool as contract update issued \u2013 \u2018i un",
     "bayern push to tie olise down to new long term contract as real madrid and psg c",
-    "\ud83d\udea8 \ud83c\udde7\ud83c\uddf7 xabi alonso has confirmed estevao was left out due to a \u201ctechnical decision"
+    "\ud83d\udea8 \ud83c\udde7\ud83c\uddf7 xabi alonso has confirmed estevao was left out due to a \u201ctechnical decision",
+    "video: andre leaves brazil for napoli medical",
+    "romano drops 'serious' nusa to arsenal update as agreement is reached amid yildi"
   ],
   "tg_update_offset": 263617426,
   "photos": {
@@ -2727,7 +2727,7 @@
     "david alaba": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/20180610_FIFA_Friendly_Match_Austria_vs._Brazil_David_Alaba_850_1632.jpg/330px-20180610_FIFA_Friendly_Match_Austria_vs._Brazil_David_Alaba_850_1632.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
     "vincent joseph": ""
   },
-  "photo_repair_idx": 1,
+  "photo_repair_idx": 2,
   "crests": {
     "milan": "https://r2.thesportsdb.com/images/media/team/badge/wvspur1448806617.png/small",
     "aik": "https://r2.thesportsdb.com/images/media/team/badge/rwsrxq1420769503.png/small",

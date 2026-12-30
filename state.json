@@ -1,7 +1,5 @@
 {
   "sent": [
-    "d49774bcf157dced2a9a1af351548e35",
-    "tg:FabrizioRomanoTG/68335",
     "tg:FabrizioRomanoTG/68336",
     "tg:FabrizioRomanoTG/68337",
     "tg:FabrizioRomanoTG/68339",
@@ -1499,7 +1497,9 @@
     "bbae13a90544532050e6ac13bdefbb6f",
     "98948cad6f7e6f0871d28e524eab89cb",
     "640b2f22d76807c00ef6dc5dfae6c3f9",
-    "c7d7481257583df9a95f34ab9834a684"
+    "c7d7481257583df9a95f34ab9834a684",
+    "8c865715b304bfd3676d95b21fc3b324",
+    "tg:FabrizioRomanoTG/69916"
   ],
   "deals": {
     "thompson -> arsenal": 2,
@@ -2123,8 +2123,6 @@
     "interest: nouri -> manchester united"
   ],
   "titles": [
-    "unlike toney and watkins, france striker keen on manchester united move",
-    "what fabrizio romano said on ademola lookman\u2019s future amid as roma interest",
     "will scott mctominay sign a new napoli deal? latest on scotland star's future",
     "liverpool considering triggering permanent buy clause for barcelona loanee",
     "arsenal back in for vinicius jr friday's gossip",
@@ -2422,7 +2420,9 @@
     "psg line up yildiz bid as january plans take shape",
     "real madrid megastar has already signed his renewal until 2032, announcement imm",
     "fabrizio romano: man utd offered chance to sign english defender in 'very cheap'",
-    "real madrid will make a move for \u20ac200m rated french superstar if contract talks "
+    "real madrid will make a move for \u20ac200m rated french superstar if contract talks ",
+    "romano explains man united stance after being offered england international tomo",
+    "\ud83d\udea8 \u26ab\ufe0f \ud83d\udd35 talks between inter and hakan calhanoglu over new deal advancing but noth"
   ],
   "tg_update_offset": 263617426,
   "photos": {
@@ -2727,7 +2727,7 @@
     "david alaba": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/20180610_FIFA_Friendly_Match_Austria_vs._Brazil_David_Alaba_850_1632.jpg/330px-20180610_FIFA_Friendly_Match_Austria_vs._Brazil_David_Alaba_850_1632.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
     "vincent joseph": ""
   },
-  "photo_repair_idx": 3,
+  "photo_repair_idx": 4,
   "crests": {
     "milan": "https://r2.thesportsdb.com/images/media/team/badge/wvspur1448806617.png/small",
     "aik": "https://r2.thesportsdb.com/images/media/team/badge/rwsrxq1420769503.png/small",

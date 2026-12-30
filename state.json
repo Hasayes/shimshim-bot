@@ -1,8 +1,5 @@
 {
   "sent": [
-    "48e68c1fa2eaff3067d9594b23d5bb64",
-    "73a6b4132f3d0aba68c6335330b8a3aa",
-    "3666044d2f996658bba43b4b3bbe2af0",
     "e683b53f2a5b6969476ce9dabfd83adf",
     "28217fc91381c7d6c28434ea52d40e88",
     "4b032ed365c9707edbc9d2796b96e97f",
@@ -1499,7 +1496,10 @@
     "739407b688490b9c91e9ececfcc4295f",
     "9361743fad2639f6a181e7b431695f6e",
     "tg:FabrizioRomanoTG/69908",
-    "380a174b7623b1658fd844a332390a61"
+    "380a174b7623b1658fd844a332390a61",
+    "b2c1f223d40ee4d8e12dd4b58fd5d680",
+    "df6f734ab30c17064613a8f49ee11496",
+    "tg:FabrizioRomanoTG/69909"
   ],
   "deals": {
     "thompson -> arsenal": 2,
@@ -2123,9 +2123,6 @@
     "interest: nouri -> manchester united"
   ],
   "titles": [
-    "one in, one out at man utd as roma tee up deal for flop ineos signing",
-    "chelsea pushing for former liverpool star as \u2018concerns\u2019 over blues defender reve",
-    "real madrid set to meet 25 year old forward\u2019s agents in early 2027 to discuss re",
     "real madrid megastar\u2019s renewal talks in final stages, announcement in 2027 \u2013 rom",
     "liverpool set for \u2018first january signing\u2019 as former star facilitates move london",
     "man utd transfer news: bayern reach decision on shock joshua zirkzee deal",
@@ -2422,7 +2419,10 @@
     "bayern munich offering to make michael olise 2nd highest earner, per report",
     "bayern munich news: jurgen klopp backs jamal musiala through tough times; where ",
     "\ud83d\udea8 aston villa have given the green light for a loan for lamare bogarde french, d",
-    "man utd transfer round up: fikayo tomori reportedly offered for january"
+    "man utd transfer round up: fikayo tomori reportedly offered for january",
+    "manchester united eyeing potentially controversial \u00a360m transfer deal",
+    "calha renewal close \ud83d\udd1c! juve eye varela, fresh endrick bid: morning news\u2600\ufe0f",
+    "\ud83d\udea8 \u274c myles lewis skelly has been left out of arsenal squad for the third game in "
   ],
   "tg_update_offset": 263617426,
   "photos": {
@@ -2727,7 +2727,7 @@
     "david alaba": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/20180610_FIFA_Friendly_Match_Austria_vs._Brazil_David_Alaba_850_1632.jpg/330px-20180610_FIFA_Friendly_Match_Austria_vs._Brazil_David_Alaba_850_1632.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
     "vincent joseph": ""
   },
-  "photo_repair_idx": 3,
+  "photo_repair_idx": 4,
   "crests": {
     "milan": "https://r2.thesportsdb.com/images/media/team/badge/wvspur1448806617.png/small",
     "aik": "https://r2.thesportsdb.com/images/media/team/badge/rwsrxq1420769503.png/small",

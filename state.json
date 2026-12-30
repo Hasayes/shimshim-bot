@@ -1,9 +1,5 @@
 {
   "sent": [
-    "b6c4ab57c7912f5e7532e693957d755e",
-    "2ac7f45840f1445fd1569dc2c0647216",
-    "a4c7465f1d6005b2f039029f87a8260f",
-    "d78c89a5be69fcea188cbee947625d5e",
     "tg:FabrizioRomanoTG/68287",
     "45f05250cff9d98273db1b365901d111",
     "4cf279e2014d5540e839ba26114d4799",
@@ -1499,7 +1495,11 @@
     "49ec8e2f48144fc337c50db0a6aa4093",
     "b6a04478b5ec5361c5432f429843ed05",
     "9d732e727f19471335cec1fa3e044247",
-    "d1cd096f636656d2001b08f296b4ac9a"
+    "d1cd096f636656d2001b08f296b4ac9a",
+    "ccab97d8c3764ad2c2ed30580fb8bc0d",
+    "b41a3cbbab9d84628154b85af52d98a1",
+    "8942bfb1038ff42db73e259dd7a82ed9",
+    "070dd961ad72bba0924f94bf1b379f08"
   ],
   "deals": {
     "thompson -> arsenal": 2,
@@ -2123,9 +2123,6 @@
     "interest: nouri -> manchester united"
   ],
   "titles": [
-    "\ud83d\udea8 \ud83c\uddf9\ud83c\uddf7 official: richarlison joins trabzonspor on permanent deal from tottenham he",
-    "roma contact atletico over lookman",
-    "official: trabzonspor reach agreement with salah backed target",
     "\ud83c\uddf9\ud83c\uddf7 \ud83e\udd1d\ud83c\udffc richarlison takes his first photo as new trabzonspor player all completed ",
     "\ud83d\udea8 manu fajardo\u2019s move to liverpool as new director will be completed soon with f",
     "\ud83d\udea8 harvey elliott, open to leave valencia to try get more game time elsewhere fro",
@@ -2422,7 +2419,10 @@
     "arsenal enter race to sign man utd squad player in shock revelation as three tea",
     "man united transfer news: why psg move for amad diallo comes with major risks",
     "napoli monitor real madrid starlet's situation and prepare to pounce",
-    "fiorentina consider terminating real madrid loanee\u2019s contract in january; napoli"
+    "fiorentina consider terminating real madrid loanee\u2019s contract in january; napoli",
+    "pochettino wants six january signings to transform man utd as budget increased t",
+    "man utd want to sign argentina striker in january with scouts impressed by three",
+    "report bartesaghi targeted by atalanta with milan open to sale"
   ],
   "tg_update_offset": 263617426,
   "photos": {
@@ -2727,7 +2727,7 @@
     "david alaba": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/20180610_FIFA_Friendly_Match_Austria_vs._Brazil_David_Alaba_850_1632.jpg/330px-20180610_FIFA_Friendly_Match_Austria_vs._Brazil_David_Alaba_850_1632.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
     "vincent joseph": ""
   },
-  "photo_repair_idx": 5,
+  "photo_repair_idx": 1,
   "crests": {
     "milan": "https://r2.thesportsdb.com/images/media/team/badge/wvspur1448806617.png/small",
     "aik": "https://r2.thesportsdb.com/images/media/team/badge/rwsrxq1420769503.png/small",

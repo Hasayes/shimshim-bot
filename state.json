@@ -1,6 +1,5 @@
 {
   "sent": [
-    "45f05250cff9d98273db1b365901d111",
     "4cf279e2014d5540e839ba26114d4799",
     "d93a344ae560a07f48e38bc1e686ea9a",
     "tg:FabrizioRomanoTG/68288",
@@ -1499,7 +1498,8 @@
     "b41a3cbbab9d84628154b85af52d98a1",
     "8942bfb1038ff42db73e259dd7a82ed9",
     "070dd961ad72bba0924f94bf1b379f08",
-    "9fbd170a975a0ad35a62f470f45f4eac"
+    "9fbd170a975a0ad35a62f470f45f4eac",
+    "8ae00a7d59bcd118c87273ef7b6322ca"
   ],
   "deals": {
     "thompson -> arsenal": 2,
@@ -2123,7 +2123,6 @@
     "interest: nouri -> manchester united"
   ],
   "titles": [
-    "\ud83d\udea8 manu fajardo\u2019s move to liverpool as new director will be completed soon with f",
     "\ud83d\udea8 harvey elliott, open to leave valencia to try get more game time elsewhere fro",
     "\ud83d\udea8 \ud83c\uddee\ud83c\uddf9 lecce have approached leonardo bonucci and his camp to appoint former juven",
     "bayern munich news: is michael olise sitting on an offer from fc bayern?; juvent",
@@ -2422,7 +2421,8 @@
     "pochettino wants six january signings to transform man utd as budget increased t",
     "man utd want to sign argentina striker in january with scouts impressed by three",
     "report bartesaghi targeted by atalanta with milan open to sale",
-    "sheffield wednesday and hibs \u2018showing interest\u2019 in tottenham hotspur\u2019s alfie dor"
+    "sheffield wednesday and hibs \u2018showing interest\u2019 in tottenham hotspur\u2019s alfie dor",
+    "man utd reach decision on signing john stones from inter milan in january"
   ],
   "tg_update_offset": 263617426,
   "photos": {
@@ -2727,7 +2727,7 @@
     "david alaba": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/20180610_FIFA_Friendly_Match_Austria_vs._Brazil_David_Alaba_850_1632.jpg/330px-20180610_FIFA_Friendly_Match_Austria_vs._Brazil_David_Alaba_850_1632.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
     "vincent joseph": ""
   },
-  "photo_repair_idx": 2,
+  "photo_repair_idx": 3,
   "crests": {
     "milan": "https://r2.thesportsdb.com/images/media/team/badge/wvspur1448806617.png/small",
     "aik": "https://r2.thesportsdb.com/images/media/team/badge/rwsrxq1420769503.png/small",

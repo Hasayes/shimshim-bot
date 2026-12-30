@@ -1,6 +1,5 @@
 {
   "sent": [
-    "1818672da44522dc6532c26b2170a315",
     "be37eaeedfe0bd8f78cdbc27ec541347",
     "27cc31faff8b553315129577255a2205",
     "f109ebf962d43e32eb037e6b50f66392",
@@ -1499,7 +1498,8 @@
     "096bcefb2b72afa2d537399af48d4051",
     "076c1e780d7184181fa1bf4b96f5a917",
     "0672cb43ee9ccd326cd66ce6f90bcc26",
-    "293458a089a79006c32de7b7bc4dd6c7"
+    "293458a089a79006c32de7b7bc4dd6c7",
+    "49ec8e2f48144fc337c50db0a6aa4093"
   ],
   "deals": {
     "thompson -> arsenal": 2,
@@ -2123,7 +2123,6 @@
     "interest: nouri -> manchester united"
   ],
   "titles": [
-    "monaco striker balogun 'offered' to manchester united",
     "man utd: jorge mendes has directly offered \u00a340m striker to pochettino \u2013 fabrizio",
     "transfer rumors: man utd\u2019s record malen bid; three player vinicius jr, olise tra",
     "\ud83d\udea8 \ud83c\uddf9\ud83c\uddf7 official: richarlison joins trabzonspor on permanent deal from tottenham he",
@@ -2422,7 +2421,8 @@
     "arsenal emerge as shock contenders to sign man utd forward as psg battle begins",
     "alejandro balde could give liverpool something milos kerkez cannot under andoni ",
     "milan learn asking price for amad diallo but face competition from psg and atlet",
-    "arsenal enter race to sign man utd squad player in shock revelation as three tea"
+    "arsenal enter race to sign man utd squad player in shock revelation as three tea",
+    "man united transfer news: why psg move for amad diallo comes with major risks"
   ],
   "tg_update_offset": 263617426,
   "photos": {
@@ -2727,7 +2727,7 @@
     "david alaba": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/20180610_FIFA_Friendly_Match_Austria_vs._Brazil_David_Alaba_850_1632.jpg/330px-20180610_FIFA_Friendly_Match_Austria_vs._Brazil_David_Alaba_850_1632.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
     "vincent joseph": ""
   },
-  "photo_repair_idx": 3,
+  "photo_repair_idx": 4,
   "crests": {
     "milan": "https://r2.thesportsdb.com/images/media/team/badge/wvspur1448806617.png/small",
     "aik": "https://r2.thesportsdb.com/images/media/team/badge/rwsrxq1420769503.png/small",

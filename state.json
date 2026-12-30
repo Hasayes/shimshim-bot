@@ -1,6 +1,5 @@
 {
   "sent": [
-    "tg:FabrizioRomanoTG/68336",
     "tg:FabrizioRomanoTG/68337",
     "tg:FabrizioRomanoTG/68339",
     "f3caa90c95b66f89d0f18120bb57163a",
@@ -1499,7 +1498,8 @@
     "640b2f22d76807c00ef6dc5dfae6c3f9",
     "c7d7481257583df9a95f34ab9834a684",
     "8c865715b304bfd3676d95b21fc3b324",
-    "tg:FabrizioRomanoTG/69916"
+    "tg:FabrizioRomanoTG/69916",
+    "225104c8d9789b05b47f20291f35f6a8"
   ],
   "deals": {
     "thompson -> arsenal": 2,
@@ -2123,7 +2123,6 @@
     "interest: nouri -> manchester united"
   ],
   "titles": [
-    "will scott mctominay sign a new napoli deal? latest on scotland star's future",
     "liverpool considering triggering permanent buy clause for barcelona loanee",
     "arsenal back in for vinicius jr friday's gossip",
     "inter enter race for ateltico madrid defender robin le normand",
@@ -2422,7 +2421,8 @@
     "fabrizio romano: man utd offered chance to sign english defender in 'very cheap'",
     "real madrid will make a move for \u20ac200m rated french superstar if contract talks ",
     "romano explains man united stance after being offered england international tomo",
-    "\ud83d\udea8 \u26ab\ufe0f \ud83d\udd35 talks between inter and hakan calhanoglu over new deal advancing but noth"
+    "\ud83d\udea8 \u26ab\ufe0f \ud83d\udd35 talks between inter and hakan calhanoglu over new deal advancing but noth",
+    "arsenal transfer destroyed by rival offer with verdict reached as top candidates"
   ],
   "tg_update_offset": 263617426,
   "photos": {
@@ -2727,7 +2727,7 @@
     "david alaba": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/20180610_FIFA_Friendly_Match_Austria_vs._Brazil_David_Alaba_850_1632.jpg/330px-20180610_FIFA_Friendly_Match_Austria_vs._Brazil_David_Alaba_850_1632.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
     "vincent joseph": ""
   },
-  "photo_repair_idx": 4,
+  "photo_repair_idx": 5,
   "crests": {
     "milan": "https://r2.thesportsdb.com/images/media/team/badge/wvspur1448806617.png/small",
     "aik": "https://r2.thesportsdb.com/images/media/team/badge/rwsrxq1420769503.png/small",

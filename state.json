@@ -1,7 +1,5 @@
 {
   "sent": [
-    "428e8c6c3929bcad0349e0ddc2bb3f98",
-    "2660912e2b7f0c4ae86db620f801f78c",
     "d3150adf6ecb1e14e5410d8e054fdf07",
     "7f0c5e2abc326e5e9150d2c8b190d419",
     "915765feaf4c8b5c7fb64aea895f041b",
@@ -1499,7 +1497,9 @@
     "585c72ca6b6096d2651cf52c08710dbb",
     "6bf3ed160c56eb9187567158cf8abf4f",
     "715d0898a0bedcec55758583eea3ea6e",
-    "tg:FabrizioRomanoTG/69894"
+    "tg:FabrizioRomanoTG/69894",
+    "a28254ae70949a832062a8f904b64847",
+    "a75cda22c5ac97214fa308f26cb751b1"
   ],
   "deals": {
     "thompson -> arsenal": 2,
@@ -2123,7 +2123,6 @@
     "interest: nouri -> manchester united"
   ],
   "titles": [
-    "\ud83e\udd0d \ud83c\udde7\ud83c\uddf7 vinicius junior: \u201ci never imagined that i would make it that far and get to",
     "man utd push for january nunez deal thursday's gossip",
     "jorge mendes offers balogun to man utd",
     "\ud83d\udea8 liverpool are closing in on the appointment of manu fajardo as new technical d",
@@ -2422,7 +2421,8 @@
     "rt @fabrizioromano : \ud83d\udea8 \ud83e\udd0d breaking: jude bellingham agrees to sign new long term ",
     "atalanta enquire about bartesaghi, milan consider an exit: the situation and ter",
     "man utd chances of signing conor gallagher from tottenham rated fabrizio romano",
-    "santos goalkeeper diogenes is missing after an accident in armacao dos buzios, i"
+    "santos goalkeeper diogenes is missing after an accident in armacao dos buzios, i",
+    "milan: amad diallo price emerges from england as manchester united set asking pr"
   ],
   "tg_update_offset": 263617426,
   "photos": {
@@ -2727,7 +2727,7 @@
     "david alaba": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/20180610_FIFA_Friendly_Match_Austria_vs._Brazil_David_Alaba_850_1632.jpg/330px-20180610_FIFA_Friendly_Match_Austria_vs._Brazil_David_Alaba_850_1632.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
     "vincent joseph": ""
   },
-  "photo_repair_idx": 4,
+  "photo_repair_idx": 5,
   "crests": {
     "milan": "https://r2.thesportsdb.com/images/media/team/badge/wvspur1448806617.png/small",
     "aik": "https://r2.thesportsdb.com/images/media/team/badge/rwsrxq1420769503.png/small",

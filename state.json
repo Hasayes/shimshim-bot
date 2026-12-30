@@ -1,6 +1,5 @@
 {
   "sent": [
-    "915765feaf4c8b5c7fb64aea895f041b",
     "daf8fbc375af66a0e5474861cc8ee75b",
     "1818672da44522dc6532c26b2170a315",
     "be37eaeedfe0bd8f78cdbc27ec541347",
@@ -1499,7 +1498,8 @@
     "a28254ae70949a832062a8f904b64847",
     "a75cda22c5ac97214fa308f26cb751b1",
     "096bcefb2b72afa2d537399af48d4051",
-    "076c1e780d7184181fa1bf4b96f5a917"
+    "076c1e780d7184181fa1bf4b96f5a917",
+    "0672cb43ee9ccd326cd66ce6f90bcc26"
   ],
   "deals": {
     "thompson -> arsenal": 2,
@@ -2123,7 +2123,6 @@
     "interest: nouri -> manchester united"
   ],
   "titles": [
-    "\ud83d\udea8 liverpool are closing in on the appointment of manu fajardo as new technical d",
     "\ud83d\udea8 \ud83d\udd35 mike penders signs new deal at chelsea until june 2033 \u201ci think there is a v",
     "monaco striker balogun 'offered' to manchester united",
     "man utd: jorge mendes has directly offered \u00a340m striker to pochettino \u2013 fabrizio",
@@ -2422,7 +2421,8 @@
     "santos goalkeeper diogenes is missing after an accident in armacao dos buzios, i",
     "milan: amad diallo price emerges from england as manchester united set asking pr",
     "arsenal emerge as shock contenders to sign man utd forward as psg battle begins",
-    "alejandro balde could give liverpool something milos kerkez cannot under andoni "
+    "alejandro balde could give liverpool something milos kerkez cannot under andoni ",
+    "milan learn asking price for amad diallo but face competition from psg and atlet"
   ],
   "tg_update_offset": 263617426,
   "photos": {
@@ -2727,7 +2727,7 @@
     "david alaba": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/20180610_FIFA_Friendly_Match_Austria_vs._Brazil_David_Alaba_850_1632.jpg/330px-20180610_FIFA_Friendly_Match_Austria_vs._Brazil_David_Alaba_850_1632.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
     "vincent joseph": ""
   },
-  "photo_repair_idx": 1,
+  "photo_repair_idx": 2,
   "crests": {
     "milan": "https://r2.thesportsdb.com/images/media/team/badge/wvspur1448806617.png/small",
     "aik": "https://r2.thesportsdb.com/images/media/team/badge/rwsrxq1420769503.png/small",

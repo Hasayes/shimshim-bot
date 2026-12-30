@@ -1,8 +1,5 @@
 {
   "sent": [
-    "2e38273a62d28d96fd70d448122340f0",
-    "aff4ebf9f5eeec4346a0fe27adeb0305",
-    "97283e39be232eb8b938fd8ad6758f86",
     "tg:FabrizioRomanoTG/68346",
     "tg:FabrizioRomanoTG/68347",
     "1137ba153798863319e791bba7f96f75",
@@ -1499,7 +1496,10 @@
     "39beebdb5d797264185f1469ecd90512",
     "3fb0f866debabebb82e2a2e9628fff84",
     "65f38016c95aa0948b355032c8edc4a9",
-    "5965688008f013d6e294788d681ce9bd"
+    "5965688008f013d6e294788d681ce9bd",
+    "228b2e03b07d892cff4c883cbd3eb28d",
+    "e9a3775120aa32f6001e602f0d714ddd",
+    "tg:FabrizioRomanoTG/69934"
   ],
   "deals": {
     "thompson -> arsenal": 2,
@@ -2123,9 +2123,6 @@
     "interest: nouri -> manchester united"
   ],
   "titles": [
-    "liverpool transfer news: andoni iraola given january window headache as player a",
-    "chelsea target mathys tel wants to leave bayern",
-    "transfer rumors: man utd want darwin nunez; arsenal reignite vinicius jr interes",
     "end of an era? man utd prepared to release shaw",
     "\ud83d\udea8 \ud83d\udfe3 \ud83d\udd35 emiliano buendia signs new deal at aston villa until june 2029 \ud83c\udde6\ud83c\uddf7 https://",
     "napoli and como eye eight cap netherlands international as january move to italy",
@@ -2422,7 +2419,10 @@
     "\"real madrid will definitely be there\": bayern face crucial months over michael ",
     "'real madrid will definitely be there': crucial months ahead for bayern over mic",
     "liverpool closing in on crucial rio ngumoha deal as bayern munich switch focus t",
-    "arsenal would have to spend even more than reported to sign top january target"
+    "arsenal would have to spend even more than reported to sign top january target",
+    "alexis mac allister ready to \u2018thank\u2019 liverpool as contract update issued \u2013 \u2018i un",
+    "bayern push to tie olise down to new long term contract as real madrid and psg c",
+    "\ud83d\udea8 \ud83c\udde7\ud83c\uddf7 xabi alonso has confirmed estevao was left out due to a \u201ctechnical decision"
   ],
   "tg_update_offset": 263617426,
   "photos": {
@@ -2727,7 +2727,7 @@
     "david alaba": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/20180610_FIFA_Friendly_Match_Austria_vs._Brazil_David_Alaba_850_1632.jpg/330px-20180610_FIFA_Friendly_Match_Austria_vs._Brazil_David_Alaba_850_1632.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
     "vincent joseph": ""
   },
-  "photo_repair_idx": 5,
+  "photo_repair_idx": 1,
   "crests": {
     "milan": "https://r2.thesportsdb.com/images/media/team/badge/wvspur1448806617.png/small",
     "aik": "https://r2.thesportsdb.com/images/media/team/badge/rwsrxq1420769503.png/small",

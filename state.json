@@ -1,6 +1,5 @@
 {
   "sent": [
-    "tg:FabrizioRomanoTG/68287",
     "45f05250cff9d98273db1b365901d111",
     "4cf279e2014d5540e839ba26114d4799",
     "d93a344ae560a07f48e38bc1e686ea9a",
@@ -1499,7 +1498,8 @@
     "ccab97d8c3764ad2c2ed30580fb8bc0d",
     "b41a3cbbab9d84628154b85af52d98a1",
     "8942bfb1038ff42db73e259dd7a82ed9",
-    "070dd961ad72bba0924f94bf1b379f08"
+    "070dd961ad72bba0924f94bf1b379f08",
+    "9fbd170a975a0ad35a62f470f45f4eac"
   ],
   "deals": {
     "thompson -> arsenal": 2,
@@ -2123,7 +2123,6 @@
     "interest: nouri -> manchester united"
   ],
   "titles": [
-    "\ud83c\uddf9\ud83c\uddf7 \ud83e\udd1d\ud83c\udffc richarlison takes his first photo as new trabzonspor player all completed ",
     "\ud83d\udea8 manu fajardo\u2019s move to liverpool as new director will be completed soon with f",
     "\ud83d\udea8 harvey elliott, open to leave valencia to try get more game time elsewhere fro",
     "\ud83d\udea8 \ud83c\uddee\ud83c\uddf9 lecce have approached leonardo bonucci and his camp to appoint former juven",
@@ -2422,7 +2421,8 @@
     "fiorentina consider terminating real madrid loanee\u2019s contract in january; napoli",
     "pochettino wants six january signings to transform man utd as budget increased t",
     "man utd want to sign argentina striker in january with scouts impressed by three",
-    "report bartesaghi targeted by atalanta with milan open to sale"
+    "report bartesaghi targeted by atalanta with milan open to sale",
+    "sheffield wednesday and hibs \u2018showing interest\u2019 in tottenham hotspur\u2019s alfie dor"
   ],
   "tg_update_offset": 263617426,
   "photos": {
@@ -2727,7 +2727,7 @@
     "david alaba": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/20180610_FIFA_Friendly_Match_Austria_vs._Brazil_David_Alaba_850_1632.jpg/330px-20180610_FIFA_Friendly_Match_Austria_vs._Brazil_David_Alaba_850_1632.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
     "vincent joseph": ""
   },
-  "photo_repair_idx": 1,
+  "photo_repair_idx": 2,
   "crests": {
     "milan": "https://r2.thesportsdb.com/images/media/team/badge/wvspur1448806617.png/small",
     "aik": "https://r2.thesportsdb.com/images/media/team/badge/rwsrxq1420769503.png/small",

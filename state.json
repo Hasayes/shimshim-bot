@@ -1,6 +1,5 @@
 {
   "sent": [
-    "tg:FabrizioRomanoTG/68315",
     "tg:FabrizioRomanoTG/68322",
     "tg:FabrizioRomanoTG/68323",
     "7a16bf4bc9d179e535f034ea2020f88f",
@@ -1499,7 +1498,8 @@
     "e1c84d2e629cb6298a6e8e1e5dd1f029",
     "f0b2f072cfbb545213dab79c472af9fd",
     "90283b104f08def8c4ba19c1febe6229",
-    "cdd70a57535220f2b12fc57ec5128820"
+    "cdd70a57535220f2b12fc57ec5128820",
+    "b2425733d11166e6a7836ac1224a71e2"
   ],
   "deals": {
     "thompson -> arsenal": 2,
@@ -2123,7 +2123,6 @@
     "interest: nouri -> manchester united"
   ],
   "titles": [
-    "liverpool working to appoint manu fajardo as technical director the athletic the",
     "fabrizio romano drops important rio ngumoha update on thursday morning",
     "transfer rumors, news: pochettino wants man united to sign darwin nunez",
     "liverpool target manu fajardo for the technical director\u2019s chair, report says",
@@ -2422,7 +2421,8 @@
     "man utd react after being offered former derby county player of the year",
     "gianluigi donnarumma \u2018in talks over man city exit\u2019 as enzo maresca brutally drop",
     "juventus: crystal palace and sunderland also interested in kelly",
-    "bayern munich not giving on pursuit of liverpool\u2019s rio ngumoha"
+    "bayern munich not giving on pursuit of liverpool\u2019s rio ngumoha",
+    "juve: crystal palace and sunderland also interested in kelly"
   ],
   "tg_update_offset": 263617426,
   "photos": {
@@ -2727,7 +2727,7 @@
     "david alaba": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/20180610_FIFA_Friendly_Match_Austria_vs._Brazil_David_Alaba_850_1632.jpg/330px-20180610_FIFA_Friendly_Match_Austria_vs._Brazil_David_Alaba_850_1632.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
     "vincent joseph": ""
   },
-  "photo_repair_idx": 1,
+  "photo_repair_idx": 2,
   "crests": {
     "milan": "https://r2.thesportsdb.com/images/media/team/badge/wvspur1448806617.png/small",
     "aik": "https://r2.thesportsdb.com/images/media/team/badge/rwsrxq1420769503.png/small",

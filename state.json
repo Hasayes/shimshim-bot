@@ -1,6 +1,5 @@
 {
   "sent": [
-    "432f1c3c82ddc090aaceee9e8099dd1a",
     "80d4bf2f26dc8a5ace10ae90e3e015cf",
     "2e38273a62d28d96fd70d448122340f0",
     "aff4ebf9f5eeec4346a0fe27adeb0305",
@@ -1499,7 +1498,8 @@
     "d3e32e2411e0e85c804684fbb1e01802",
     "b6e751ad6d1137fd37779570c1b76e90",
     "39beebdb5d797264185f1469ecd90512",
-    "3fb0f866debabebb82e2a2e9628fff84"
+    "3fb0f866debabebb82e2a2e9628fff84",
+    "65f38016c95aa0948b355032c8edc4a9"
   ],
   "deals": {
     "thompson -> arsenal": 2,
@@ -2727,7 +2727,7 @@
     "david alaba": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/20180610_FIFA_Friendly_Match_Austria_vs._Brazil_David_Alaba_850_1632.jpg/330px-20180610_FIFA_Friendly_Match_Austria_vs._Brazil_David_Alaba_850_1632.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
     "vincent joseph": ""
   },
-  "photo_repair_idx": 3,
+  "photo_repair_idx": 4,
   "crests": {
     "milan": "https://r2.thesportsdb.com/images/media/team/badge/wvspur1448806617.png/small",
     "aik": "https://r2.thesportsdb.com/images/media/team/badge/rwsrxq1420769503.png/small",

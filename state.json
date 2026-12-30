@@ -1,6 +1,5 @@
 {
   "sent": [
-    "e3616f236d1458c44a25e065e1ba4d8e",
     "1077ba5171e8fd92385b7331ab5383cb",
     "f7cb5e6dbe2ffd709e7f7090e17a6e85",
     "9386e82113f919bd69476897f9546f0c",
@@ -1499,7 +1498,8 @@
     "43adf52538cbd47cf11b768318e5a585",
     "c6217a9e7a129627ef21a2ce1fe675f3",
     "c187d3282eba6f66f478be32cbe08195",
-    "a9aa9abe43e64fbf054d9afa7f90776a"
+    "a9aa9abe43e64fbf054d9afa7f90776a",
+    "3ba998a5eed36785f0599525d41a1c37"
   ],
   "deals": {
     "thompson -> arsenal": 2,
@@ -2123,7 +2123,6 @@
     "interest: nouri -> manchester united"
   ],
   "titles": [
-    "deal completed: man utd make 'last minute' richarlison move but ineos miss out",
     "\u201conly one team in his head\u201d \u2013 romano delivers blow to liverpool\u2019s january transf",
     "van dijk return offers liverpool boost as leoni exit is ruled out",
     "romano delivers huge balogun to man utd transfer update: \u2018the feeling is\u2019",
@@ -2422,7 +2421,8 @@
     "manchester united ready to accept \u00a350m bid for amad diallo",
     "kelly wanted by manchester united, sunderland and crystal palace",
     "man utd react to ex chelsea star being \u2018offered\u2019 to mauricio pochettino as shock",
-    "psg reach vinicius junior decision entering january transfer window\u2014report"
+    "psg reach vinicius junior decision entering january transfer window\u2014report",
+    "man utd reach decision on signing conor gallagher from tottenham in january"
   ],
   "tg_update_offset": 263617426,
   "photos": {
@@ -2727,7 +2727,7 @@
     "david alaba": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/20180610_FIFA_Friendly_Match_Austria_vs._Brazil_David_Alaba_850_1632.jpg/330px-20180610_FIFA_Friendly_Match_Austria_vs._Brazil_David_Alaba_850_1632.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
     "vincent joseph": ""
   },
-  "photo_repair_idx": 1,
+  "photo_repair_idx": 2,
   "crests": {
     "milan": "https://r2.thesportsdb.com/images/media/team/badge/wvspur1448806617.png/small",
     "aik": "https://r2.thesportsdb.com/images/media/team/badge/rwsrxq1420769503.png/small",

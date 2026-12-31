@@ -1,6 +1,5 @@
 {
   "sent": [
-    "3b6368f5b9edaee5ad4abcb30941da04",
     "77a1d2e244cb340376915208bdfef6cf",
     "0cddf4e5ff4294e03a3c8a759fa721f9",
     "7bdf050efc48f007e1cf72ac0dd8a77e",
@@ -1499,7 +1498,8 @@
     "6bf480544c4139f29326d22a85a6b10d",
     "ffc026c270112bab81de383567cd15a4",
     "c697d2b1a1576dc92b88d12ee0ade8a8",
-    "6e388d9a073f8456efd38a56ecd3748c"
+    "6e388d9a073f8456efd38a56ecd3748c",
+    "ae34785750ae96ab246c130ca1fbc042"
   ],
   "deals": {
     "thompson -> arsenal": 2,
@@ -2123,7 +2123,6 @@
     "interest: nouri -> manchester united"
   ],
   "titles": [
-    "man utd reach decision on signing arsenal striker target in january after he sai",
     "january transfer window: arsenal eye vinicius junior, liverpool target camara",
     "barcelona run into mohammed vi academy's demands over ilyas haidaoui deal",
     "new chelsea update hands potentially huge transfer boost to arsenal",
@@ -2422,7 +2421,8 @@
     "transfer rumors, news: man united want besiktas striker vlahovic",
     "wait or pay? rb leipzig set new condition for antonio nusa transfer as arsenal f",
     "arteta explains lewis skelly fall from grace as man utd, chelsea gifted chance t",
-    "liverpool to launch formal offer after \u20ac70m star agrees to join in january"
+    "liverpool to launch formal offer after \u20ac70m star agrees to join in january",
+    "man utd transfer: 134 goal striker reaches decision on joining red devils in jan"
   ],
   "tg_update_offset": 263617426,
   "photos": {
@@ -2727,7 +2727,7 @@
     "david alaba": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/20180610_FIFA_Friendly_Match_Austria_vs._Brazil_David_Alaba_850_1632.jpg/330px-20180610_FIFA_Friendly_Match_Austria_vs._Brazil_David_Alaba_850_1632.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
     "vincent joseph": ""
   },
-  "photo_repair_idx": 4,
+  "photo_repair_idx": 5,
   "crests": {
     "milan": "https://r2.thesportsdb.com/images/media/team/badge/wvspur1448806617.png/small",
     "aik": "https://r2.thesportsdb.com/images/media/team/badge/rwsrxq1420769503.png/small",

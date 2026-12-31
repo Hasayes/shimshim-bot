@@ -1,8 +1,5 @@
 {
   "sent": [
-    "tg:FabrizioRomanoTG/68378",
-    "eae2294acccddea123c8163293f53d9b",
-    "cf4121e65fbd0c7809e1bac9b9a0a8a4",
     "d93fbd3fb4ab23b25bc30831b6bfae0c",
     "d96f996bf24cb1bb880d365accd944ce",
     "dec4955013aadad7da7906f90fe09773",
@@ -1499,7 +1496,10 @@
     "dc68493427e144a87b642cc0c18ed4ac",
     "57b750553c623961eae9edb868f4734b",
     "9576e9e6f59df3f9e0573b0be69b0c2c",
-    "6b3bd2f230e90f22c8eb9fa094856c27"
+    "6b3bd2f230e90f22c8eb9fa094856c27",
+    "1af6bd93bb3b93c294a2e3ceb6e83cc3",
+    "767f6d8e02e53d5549eb70e7cd1b8ae7",
+    "c642b16ab3cbd22993f3d2e8bbd77f5c"
   ],
   "deals": {
     "thompson -> arsenal": 2,
@@ -2123,8 +2123,6 @@
     "interest: nouri -> manchester united"
   ],
   "titles": [
-    "real madrid fringe star wants to stay at club; determined to turn his situation ",
-    "transfer news live: vinicius jr to arsenal twist, nusa talks; man utd double dea",
     "liverpool receive immediate response on signing man utd target in barcelona doub",
     "transfer rumors, news: liverpool make move for barcelona's balde",
     "barcelona fringe defender offered to liverpool ahead of january window; iraola a",
@@ -2422,7 +2420,9 @@
     "liverpool defender makes january transfer decision amid european interest",
     "tottenham have a genuine reason to target marcus thuram \u2013 but inter hold the car",
     "former real madrid academy star rejected summer reunion despite mourinho\u2019s inter",
-    "romano confirms direct approach from man united for experienced real madrid defe"
+    "romano confirms direct approach from man united for experienced real madrid defe",
+    "fabrizio romano explains why endrick is unlikely to join man united from real ma",
+    "arsenal: rb leipzig reach decision on selling antonio nusa after \u2018agreement\u2019 con"
   ],
   "tg_update_offset": 263617426,
   "photos": {
@@ -2727,7 +2727,7 @@
     "david alaba": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/20180610_FIFA_Friendly_Match_Austria_vs._Brazil_David_Alaba_850_1632.jpg/330px-20180610_FIFA_Friendly_Match_Austria_vs._Brazil_David_Alaba_850_1632.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
     "vincent joseph": ""
   },
-  "photo_repair_idx": 3,
+  "photo_repair_idx": 4,
   "crests": {
     "milan": "https://r2.thesportsdb.com/images/media/team/badge/wvspur1448806617.png/small",
     "aik": "https://r2.thesportsdb.com/images/media/team/badge/rwsrxq1420769503.png/small",

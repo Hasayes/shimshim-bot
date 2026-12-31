@@ -1,8 +1,5 @@
 {
   "sent": [
-    "29b18eae86b72b396f1032943c3f3035",
-    "tg:FabrizioRomanoTG/68386",
-    "08911e4c5382a6b7b9213c0c7bb2b9c4",
     "c29cf57c5d8d71a9002f73dcbd42933d",
     "3b6368f5b9edaee5ad4abcb30941da04",
     "77a1d2e244cb340376915208bdfef6cf",
@@ -1499,7 +1496,10 @@
     "c642b16ab3cbd22993f3d2e8bbd77f5c",
     "ef04bc0280e5d88f09b819d123cce729",
     "af936a19bbe49edadf79c5e83ac9bf9b",
-    "c425bd2842df88e5977d603883b83315"
+    "c425bd2842df88e5977d603883b83315",
+    "6bf480544c4139f29326d22a85a6b10d",
+    "ffc026c270112bab81de383567cd15a4",
+    "c697d2b1a1576dc92b88d12ee0ade8a8"
   ],
   "deals": {
     "thompson -> arsenal": 2,
@@ -2123,8 +2123,6 @@
     "interest: nouri -> manchester united"
   ],
   "titles": [
-    "laliga: alexander arnold takes decision on leaving real madrid amid mourinho snu",
-    "arsenal explore vinicius junior loan move as liverpool plot swoop for lamine cam",
     "\ud83d\udea8 al hilal manager simone inzaghi underwent minor surgery today, nothing alarmin",
     "man utd reach decision on signing arsenal striker target in january after he sai",
     "january transfer window: arsenal eye vinicius junior, liverpool target camara",
@@ -2422,7 +2420,9 @@
     "arsenal: rb leipzig reach decision on selling antonio nusa after \u2018agreement\u2019 con",
     "real madrid reject manchester united enquiries for two defenders ahead of januar",
     "arsenal get antonio nusa update as rb leipzig \u2018change transfer demands\u2019",
-    "transfer rumors, news: man united want besiktas striker vlahovic"
+    "transfer rumors, news: man united want besiktas striker vlahovic",
+    "wait or pay? rb leipzig set new condition for antonio nusa transfer as arsenal f",
+    "arteta explains lewis skelly fall from grace as man utd, chelsea gifted chance t"
   ],
   "tg_update_offset": 263617426,
   "photos": {
@@ -2727,7 +2727,7 @@
     "david alaba": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/20180610_FIFA_Friendly_Match_Austria_vs._Brazil_David_Alaba_850_1632.jpg/330px-20180610_FIFA_Friendly_Match_Austria_vs._Brazil_David_Alaba_850_1632.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
     "vincent joseph": ""
   },
-  "photo_repair_idx": 2,
+  "photo_repair_idx": 3,
   "crests": {
     "milan": "https://r2.thesportsdb.com/images/media/team/badge/wvspur1448806617.png/small",
     "aik": "https://r2.thesportsdb.com/images/media/team/badge/rwsrxq1420769503.png/small",

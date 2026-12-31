@@ -1,7 +1,5 @@
 {
   "sent": [
-    "tg:FabrizioRomanoTG/68368",
-    "tg:FabrizioRomanoTG/68370",
     "tg:FabrizioRomanoTG/68373",
     "tg:FabrizioRomanoTG/68374",
     "51265a68b59993434f22eab4d7e88653",
@@ -1499,7 +1497,9 @@
     "029316cec12ff8d50f20f49cf78010ac",
     "tg:FabrizioRomanoTG/69947",
     "tg:FabrizioRomanoTG/69953",
-    "tg:FabrizioRomanoTG/69954"
+    "tg:FabrizioRomanoTG/69954",
+    "92686b1bf0807818455b300962e59066",
+    "fbb6ccd241810982dd9ed64835b74394"
   ],
   "deals": {
     "thompson -> arsenal": 2,
@@ -2123,7 +2123,6 @@
     "interest: nouri -> manchester united"
   ],
   "titles": [
-    "arsenal eyeing vinicius junior loan amidst january transfer window moves",
     "arsenal eye january loan move for real madrid's vinicius junior: report",
     "ex arsenal striker linked with move to man united in january",
     "arsenal consider january loan for vinicius junior; liverpool target lamine camar",
@@ -2422,7 +2421,8 @@
     "transfer rumors: van dijk agrees liverpool exit; vinicius jr\u2019s new saudi arabia ",
     "\ud83d\udea8 \ud83d\udd34 \u26aa\ufe0f official: max dowman signs new deal at arsenal, his first professional co",
     "\ud83d\udea8 \ud83d\udfe1 \ud83d\udd35 daniel farke signs new long term deal at leeds united valid until june 202",
-    "\ud83d\udea8 exclusive: real madrid sign and seal jj gabriel deal, here we go! \u26aa\ufe0f \ud83d\udca3 agreeme"
+    "\ud83d\udea8 exclusive: real madrid sign and seal jj gabriel deal, here we go! \u26aa\ufe0f \ud83d\udca3 agreeme",
+    "bayern munich news: is fc bayern\u2019s striker of the future already in the bundesli"
   ],
   "tg_update_offset": 263617426,
   "photos": {
@@ -2727,7 +2727,7 @@
     "david alaba": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/20180610_FIFA_Friendly_Match_Austria_vs._Brazil_David_Alaba_850_1632.jpg/330px-20180610_FIFA_Friendly_Match_Austria_vs._Brazil_David_Alaba_850_1632.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
     "vincent joseph": ""
   },
-  "photo_repair_idx": 5,
+  "photo_repair_idx": 1,
   "crests": {
     "milan": "https://r2.thesportsdb.com/images/media/team/badge/wvspur1448806617.png/small",
     "aik": "https://r2.thesportsdb.com/images/media/team/badge/rwsrxq1420769503.png/small",

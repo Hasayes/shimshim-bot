@@ -1,6 +1,5 @@
 {
   "sent": [
-    "f5df3ce7db5e5ebe893b689105a77a31",
     "ed3ec119cab0e4429841f769b09703e5",
     "tg:FabrizioRomanoTG/68354",
     "tg:FabrizioRomanoTG/68355",
@@ -1499,7 +1498,8 @@
     "d67d89a31cc9e9f9e79c82e339679cb2",
     "89ae712354f1f6717568243a3c82ce03",
     "7df0bcae5f50cf86f09bfa7a50d0cbaa",
-    "tg:FabrizioRomanoTG/69941"
+    "tg:FabrizioRomanoTG/69941",
+    "tg:FabrizioRomanoTG/69946"
   ],
   "deals": {
     "thompson -> arsenal": 2,
@@ -2123,7 +2123,6 @@
     "interest: nouri -> manchester united"
   ],
   "titles": [
-    "\ud83d\udea8 \ud83e\udd0d denzel dumfries: \u201ci had some fantastic years at inter, i was happy there, th",
     "\ud83d\udea8 \u26aa\ufe0f denzel dumfries: \u201ci\u2019m now playing less at real madrid than i'd like to but ",
     "\ud83d\udcfa new youtube video uploaded! \ud83c\udfac \ud83d\udea8 \ud83d\udca3 united: deal off! real: leaving?! injury ala",
     "\ud83d\udea8 \ud83d\udd35 \ud83d\udd34 barcelona president laporta set to meet jorge mendes in dubai to discuss a",
@@ -2422,7 +2421,8 @@
     "mourinho's mind is made up: inside manchester united's talks with real madrid ov",
     "man utd reach decision on moving for endrick as romano gives quadruple update",
     "man utd transfer news live: red devils 'enquire' for real madrid duo, neco willi",
-    "\ud83d\udcfa new youtube video uploaded! \ud83c\udfac \ud83d\udea8 \ud83d\udca3 liverpool: talks on! united: poch told the c"
+    "\ud83d\udcfa new youtube video uploaded! \ud83c\udfac \ud83d\udea8 \ud83d\udca3 liverpool: talks on! united: poch told the c",
+    "\ud83d\udea8 \ud83e\udd87 valencia and as roma reach verbal agreement over artem dovbyk deal, here we "
   ],
   "tg_update_offset": 263617426,
   "photos": {
@@ -2727,7 +2727,7 @@
     "david alaba": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/20180610_FIFA_Friendly_Match_Austria_vs._Brazil_David_Alaba_850_1632.jpg/330px-20180610_FIFA_Friendly_Match_Austria_vs._Brazil_David_Alaba_850_1632.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
     "vincent joseph": ""
   },
-  "photo_repair_idx": 5,
+  "photo_repair_idx": 1,
   "crests": {
     "milan": "https://r2.thesportsdb.com/images/media/team/badge/wvspur1448806617.png/small",
     "aik": "https://r2.thesportsdb.com/images/media/team/badge/rwsrxq1420769503.png/small",

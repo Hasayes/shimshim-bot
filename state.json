@@ -1,8 +1,5 @@
 {
   "sent": [
-    "tg:FabrizioRomanoTG/68354",
-    "tg:FabrizioRomanoTG/68355",
-    "tg:FabrizioRomanoTG/68361",
     "tg:FabrizioRomanoTG/68363",
     "06ad59476c2bf781efa4d493d138bcf3",
     "tg:FabrizioRomanoTG/68368",
@@ -1499,7 +1496,10 @@
     "7df0bcae5f50cf86f09bfa7a50d0cbaa",
     "tg:FabrizioRomanoTG/69941",
     "tg:FabrizioRomanoTG/69946",
-    "919c12de66a5278a44e0fde834be23af"
+    "919c12de66a5278a44e0fde834be23af",
+    "2b60639fe9619d47addad364c00e840b",
+    "029316cec12ff8d50f20f49cf78010ac",
+    "tg:FabrizioRomanoTG/69947"
   ],
   "deals": {
     "thompson -> arsenal": 2,
@@ -2123,9 +2123,6 @@
     "interest: nouri -> manchester united"
   ],
   "titles": [
-    "\ud83d\udcfa new youtube video uploaded! \ud83c\udfac \ud83d\udea8 \ud83d\udca3 united: deal off! real: leaving?! injury ala",
-    "\ud83d\udea8 \ud83d\udd35 \ud83d\udd34 barcelona president laporta set to meet jorge mendes in dubai to discuss a",
-    "\ud83d\udea8 \ud83c\udde6\ud83c\uddea excl: sergiy rebrov has agreed to become new al wahda head coach, deal in p",
     "varela: are inter telling the truth? juventus and napoli step up pursuit",
     "arsenal explores january loan for real madrid\u2019s vinicius",
     "arsenal eyeing vinicius junior loan amidst january transfer window moves",
@@ -2422,7 +2419,10 @@
     "man utd transfer news live: red devils 'enquire' for real madrid duo, neco willi",
     "\ud83d\udcfa new youtube video uploaded! \ud83c\udfac \ud83d\udea8 \ud83d\udca3 liverpool: talks on! united: poch told the c",
     "\ud83d\udea8 \ud83e\udd87 valencia and as roma reach verbal agreement over artem dovbyk deal, here we ",
-    "iraola reveals all on chiesa future after liverpool goal as report claims frustr"
+    "iraola reveals all on chiesa future after liverpool goal as report claims frustr",
+    "fabrizio romano drops roberto fernandez to everton update, newcastle approach co",
+    "transfer rumors: van dijk agrees liverpool exit; vinicius jr\u2019s new saudi arabia ",
+    "\ud83d\udea8 \ud83d\udd34 \u26aa\ufe0f official: max dowman signs new deal at arsenal, his first professional co"
   ],
   "tg_update_offset": 263617426,
   "photos": {
@@ -2727,7 +2727,7 @@
     "david alaba": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/20180610_FIFA_Friendly_Match_Austria_vs._Brazil_David_Alaba_850_1632.jpg/330px-20180610_FIFA_Friendly_Match_Austria_vs._Brazil_David_Alaba_850_1632.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
     "vincent joseph": ""
   },
-  "photo_repair_idx": 2,
+  "photo_repair_idx": 3,
   "crests": {
     "milan": "https://r2.thesportsdb.com/images/media/team/badge/wvspur1448806617.png/small",
     "aik": "https://r2.thesportsdb.com/images/media/team/badge/rwsrxq1420769503.png/small",

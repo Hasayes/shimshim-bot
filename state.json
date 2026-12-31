@@ -1,8 +1,5 @@
 {
   "sent": [
-    "67a9f212d4962e2962d9c3e72639704c",
-    "9ef1514924616864e5dcbc02922af269",
-    "fdc4340905055350c4459cbb0843e6f7",
     "fded5757632d7ac76820bfac7f48c85d",
     "938d8d59495c34f00671f66af9429325",
     "f43ea1d8fa512d09297952623e8e20a7",
@@ -1499,7 +1496,10 @@
     "cc9c388f1fdfabeb3341c4893e0f696b",
     "d91ea6d7d3b7c500210e78c8ba4901ac",
     "9d0e88860513675b3aadcbf36b265375",
-    "dc6bcc0a2d7142c0451de44cd0a95c53"
+    "dc6bcc0a2d7142c0451de44cd0a95c53",
+    "f90dcfa852dd08c3e2dab9f39eba172b",
+    "a3ca9f75aad2ca950132d302fbe90f21",
+    "2421e8913c4ffcc69b9e6548d1b0fa42"
   ],
   "deals": {
     "thompson -> arsenal": 2,
@@ -2123,8 +2123,6 @@
     "interest: nouri -> manchester united"
   ],
   "titles": [
-    "as roma open talks with atletico madrid over ademola lookman",
-    "9 transfers man utd can complete in january",
     "antonio nusa prepared to join arsenal in january",
     "juventus make contact for patrick dorgu, man united\u2019s stance is clear",
     "\ud83d\udea8 trent alexander arnold will surely stay at real madrid in january despite top ",
@@ -2422,7 +2420,9 @@
     "rb leipzig set new conditions for arsenal to sign antonio nusa in january transf",
     "\u201cwe have to mention \u201d \u2013 fabrizio romano teases potential man united transfer dea",
     "man utd \u2018offered\u2019 former chelsea center back in avalanche of transfer contacts",
-    "\u20ac80m man utd and arsenal target shocked jose mourinho with transfer rejection"
+    "\u20ac80m man utd and arsenal target shocked jose mourinho with transfer rejection",
+    "man utd learn fee to sign nico schlotterbeck in january after romano confirms in",
+    "man utd: romano reveals ex crystal palace man \u2018ready\u2019 for old trafford move afte"
   ],
   "tg_update_offset": 263617426,
   "photos": {
@@ -2727,7 +2727,7 @@
     "david alaba": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/20180610_FIFA_Friendly_Match_Austria_vs._Brazil_David_Alaba_850_1632.jpg/330px-20180610_FIFA_Friendly_Match_Austria_vs._Brazil_David_Alaba_850_1632.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
     "vincent joseph": ""
   },
-  "photo_repair_idx": 3,
+  "photo_repair_idx": 4,
   "crests": {
     "milan": "https://r2.thesportsdb.com/images/media/team/badge/wvspur1448806617.png/small",
     "aik": "https://r2.thesportsdb.com/images/media/team/badge/rwsrxq1420769503.png/small",

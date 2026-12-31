@@ -1,6 +1,5 @@
 {
   "sent": [
-    "f31a6e11aae28c8214873a4de4325b0c",
     "5f1b2225303e1efbfc0b6a65476418d5",
     "e02ff7f1c7718be840494cfc3d0c4d1f",
     "48ef029a7cef66d7af6f4746200a4b95",
@@ -1499,7 +1498,8 @@
     "fbac7565e85bba008ec302fecb31f202",
     "eb60d95543642e8d5c3f8a14b722e130",
     "569cd7c8b78c508a2afb7019bc7df833",
-    "dab1644b88e65e3540eb1272c796c19e"
+    "dab1644b88e65e3540eb1272c796c19e",
+    "eac7e061190d904410dcc5282e30da98"
   ],
   "deals": {
     "thompson -> arsenal": 2,
@@ -2123,7 +2123,6 @@
     "interest: nouri -> manchester united"
   ],
   "titles": [
-    "not endrick: real madrid block their player's move to serie a",
     "man united transfer news: roberto fernandez says 'why not' to premier league swi",
     "\ud83d\udcfa new youtube video uploaded! \ud83c\udfac \ud83d\udea8 \ud83d\udca3 pl move! two clauses! nico paz: future plans",
     "transfer rumors, news: arsenal eye vinicius junior loan move",
@@ -2422,7 +2421,8 @@
     "\ud83d\udea8 \ud83c\udde7\ud83c\uddf7 xabi alonso has confirmed estevao was left out due to a \u201ctechnical decision",
     "video: andre leaves brazil for napoli medical",
     "romano drops 'serious' nusa to arsenal update as agreement is reached amid yildi",
-    "transfer: rb leipzig take decision on selling nusa to arsenal for \u20ac100m"
+    "transfer: rb leipzig take decision on selling nusa to arsenal for \u20ac100m",
+    "man utd transfer already approved? nottingham forest in talks for \u00a340m red devil"
   ],
   "tg_update_offset": 263617426,
   "photos": {
@@ -2727,7 +2727,7 @@
     "david alaba": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/20180610_FIFA_Friendly_Match_Austria_vs._Brazil_David_Alaba_850_1632.jpg/330px-20180610_FIFA_Friendly_Match_Austria_vs._Brazil_David_Alaba_850_1632.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
     "vincent joseph": ""
   },
-  "photo_repair_idx": 3,
+  "photo_repair_idx": 4,
   "crests": {
     "milan": "https://r2.thesportsdb.com/images/media/team/badge/wvspur1448806617.png/small",
     "aik": "https://r2.thesportsdb.com/images/media/team/badge/rwsrxq1420769503.png/small",

@@ -1,8 +1,5 @@
 {
   "sent": [
-    "f43ea1d8fa512d09297952623e8e20a7",
-    "e7ad6927e6ac1f75385a7290343f7590",
-    "ee949edcbfa84de0b828c75d0e9ec55b",
     "9e220d21e8574544d954bee2ee83eac1",
     "d3e5fd4b66fb4cd40c67f7eec9d13ae6",
     "7732472750122175a01a67f16b5c9b62",
@@ -1499,7 +1496,10 @@
     "a3ca9f75aad2ca950132d302fbe90f21",
     "2421e8913c4ffcc69b9e6548d1b0fa42",
     "b5057fee5b4563ea24e8fcc2b11e2f1f",
-    "3b9493d3c50d28f15fc67fe553d397fa"
+    "3b9493d3c50d28f15fc67fe553d397fa",
+    "c896be11d123744aad5b64a88a88ee61",
+    "dab1543c77c18a91d4ae1b5f46ae0dcb",
+    "be18fb53af02650ac447a0b1005819b5"
   ],
   "deals": {
     "thompson -> arsenal": 2,
@@ -2123,9 +2123,6 @@
     "interest: nouri -> manchester united"
   ],
   "titles": [
-    "\ud83d\udea8 trent alexander arnold will surely stay at real madrid in january despite top ",
-    "\u20ac100 million fuels the battle between real madrid and the premier league for nic",
-    "\u20ac100 million fuels battle between real madrid and the premier league for nico pa",
     "manchester united, atletico madrid, inter milan target super eagles star bassey",
     "football gossip: simakan, mateta, kovacic, raum, nusa",
     "transfer rumors: real madrid make haaland decision; man utd, liverpool battle fo",
@@ -2422,7 +2419,10 @@
     "man utd learn fee to sign nico schlotterbeck in january after romano confirms in",
     "man utd: romano reveals ex crystal palace man \u2018ready\u2019 for old trafford move afte",
     "latest transfer news and rumors: psg ready to spend big again",
-    "romano: man utd hold 'surprise' talks with real madrid about militao and rudiger"
+    "romano: man utd hold 'surprise' talks with real madrid about militao and rudiger",
+    "fabrizio romano reveals real madrid decision on selling ex chelsea star to man u",
+    "fabrizio romano reveals shock man utd talks for real madrid defender",
+    "fabrizio romano reveals shock man utd talks for real madrid defender teamtalk"
   ],
   "tg_update_offset": 263617426,
   "photos": {
@@ -2727,7 +2727,7 @@
     "david alaba": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/20180610_FIFA_Friendly_Match_Austria_vs._Brazil_David_Alaba_850_1632.jpg/330px-20180610_FIFA_Friendly_Match_Austria_vs._Brazil_David_Alaba_850_1632.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
     "vincent joseph": ""
   },
-  "photo_repair_idx": 1,
+  "photo_repair_idx": 2,
   "crests": {
     "milan": "https://r2.thesportsdb.com/images/media/team/badge/wvspur1448806617.png/small",
     "aik": "https://r2.thesportsdb.com/images/media/team/badge/rwsrxq1420769503.png/small",

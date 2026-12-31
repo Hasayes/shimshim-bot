@@ -1,6 +1,5 @@
 {
   "sent": [
-    "51265a68b59993434f22eab4d7e88653",
     "c2df58535d2cdeacf28a3dd891498519",
     "ddb1743666cf118283f0d321daeb6ca1",
     "a4233152948edff6bdf3855870da571f",
@@ -1499,7 +1498,8 @@
     "92686b1bf0807818455b300962e59066",
     "fbb6ccd241810982dd9ed64835b74394",
     "tg:FabrizioRomanoTG/69960",
-    "f0b57cfbe3364c15cda8990cfae396b3"
+    "f0b57cfbe3364c15cda8990cfae396b3",
+    "3e8e3bf717b9108c949942fb85e4dd1f"
   ],
   "deals": {
     "thompson -> arsenal": 2,
@@ -2123,7 +2123,6 @@
     "interest: nouri -> manchester united"
   ],
   "titles": [
-    "arsenal consider january loan for vinicius junior; liverpool target lamine camar",
     "liverpool in camara talks as hull test looms",
     "arsenal eye january loan move for real madrid's vinicius; liverpool target monac",
     "juventus enquire about manchester united winger patrick dorgu",
@@ -2422,7 +2421,8 @@
     "\ud83d\udea8 exclusive: real madrid sign and seal jj gabriel deal, here we go! \u26aa\ufe0f \ud83d\udca3 agreeme",
     "bayern munich news: is fc bayern\u2019s striker of the future already in the bundesli",
     "\ud83d\udea8 \u26aa\ufe0f official: real madrid have signed jj gabriel from manchester united, as rev",
-    "mohamed sylla: man united in talks to sign 17 yo french defender but face compet"
+    "mohamed sylla: man united in talks to sign 17 yo french defender but face compet",
+    "\u201cnot for sale\u201d \u2013 arsenal face growing uncertainty over marquee transfer"
   ],
   "tg_update_offset": 263617426,
   "photos": {
@@ -2727,7 +2727,7 @@
     "david alaba": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/20180610_FIFA_Friendly_Match_Austria_vs._Brazil_David_Alaba_850_1632.jpg/330px-20180610_FIFA_Friendly_Match_Austria_vs._Brazil_David_Alaba_850_1632.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
     "vincent joseph": ""
   },
-  "photo_repair_idx": 3,
+  "photo_repair_idx": 4,
   "crests": {
     "milan": "https://r2.thesportsdb.com/images/media/team/badge/wvspur1448806617.png/small",
     "aik": "https://r2.thesportsdb.com/images/media/team/badge/rwsrxq1420769503.png/small",

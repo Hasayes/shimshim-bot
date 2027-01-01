@@ -1,5 +1,29 @@
 [
  {
+  "id": "tg:FabrizioRomanoTG/70014",
+  "ts": "2027-01-01T18:30:41+00:00",
+  "kind": "interest",
+  "photo": "",
+  "stage": "\u2014",
+  "player": "Amad Diallo",
+  "position": "\u2014",
+  "age": "\u2014",
+  "from_club": "Manchester United",
+  "to_club": "Paris Saint-Germain, AC Milan, Atl\u00e9tico Madrid",
+  "fee": "\u2014",
+  "style": "Pacey right winger with sharp dribbling skills and directness in the final third who thrives on quick transitions.",
+  "fit": "Deploy as a dynamic right-sided attacker in a system that can provide regular playing time and build around his pace and technical ability.",
+  "source": "Fabrizio Romano",
+  "sources": [
+   "Fabrizio Romano"
+  ],
+  "srcTier": "tier1",
+  "summary": "Paris Saint-Germain, AC Milan and Atl\u00e9tico Madrid have enquired about Amad Diallo's situation as a January option. Manchester United will decide whether to sell or keep the player.",
+  "outlet": "Telegram @fabrizioromanotg",
+  "url": "https://t.me/FabrizioRomanoTG/70014",
+  "title": "RT @FabrizioRomano : \ud83d\udea8 Several clubs start enquiries for Amad Diallo as January option. Understand Paris Saint-Germain, "
+ },
+ {
   "id": "tg:FabrizioRomanoTG/69786",
   "ts": "2026-12-29T22:30:52+00:00",
   "kind": "deal",

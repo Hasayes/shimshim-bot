@@ -1,7 +1,5 @@
 {
   "sent": [
-    "a98bace31742c5975cd1b493a5d4364e",
-    "b0e3bf9b273a5e2e0583ffa761076656",
     "93c48788a6c478766162bfcfdec13e0b",
     "d62430d040f5624c35f9c3c8c4678897",
     "c10432f5b6cfc5b9905194fcfc89a5e3",
@@ -1499,7 +1497,9 @@
     "4cdb95c66ca8ef5f91047a3ef4a19a69",
     "cc99f275a2d4c00bb60ee26cbda4d318",
     "ff8d33ed8e5daef75f5788d562ed5843",
-    "tg:FabrizioRomanoTG/69971"
+    "tg:FabrizioRomanoTG/69971",
+    "8392a759d31947a9b3e4c02c294a2b6e",
+    "430e5c742c881ead4b4dc0c59743f414"
   ],
   "deals": {
     "thompson -> arsenal": 2,
@@ -2123,8 +2123,6 @@
     "interest: nouri -> manchester united"
   ],
   "titles": [
-    "andoni iraola reveals linesman\u2019s 5 word message after hull goal controversy vs l",
-    "bayern munich offered alejandro garnacho as marcus rashford approach emerges",
     "man utd: juventus centre back \u2018offered\u2019 to united with price to seal deal reveal",
     "held captive in london: arsenal tighten grip on barcelona target and complicate ",
     "transfer tracker: bayern eye january move for rashford as lazio target barco",
@@ -2422,7 +2420,9 @@
     "will flick give in? dutch gem sets strict condition for barcelona",
     "liverpool: bayern munich make \u2018direct contact\u2019 to sign ngumoha as decision reach",
     "liverpool reach decision on selling rio ngumoha to bayern munich in january amid",
-    "\ud83d\udea8 noa lang open to napoli exit in january following the situation post match aga"
+    "\ud83d\udea8 noa lang open to napoli exit in january following the situation post match aga",
+    "\u2018deal on\u2019: sky germany journalist drops significant update on rio ngumoha\u2019s live",
+    "espanyol receive \u20ac35m bid for roberto fernandez"
   ],
   "tg_update_offset": 263617426,
   "photos": {
@@ -2727,7 +2727,7 @@
     "david alaba": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/20180610_FIFA_Friendly_Match_Austria_vs._Brazil_David_Alaba_850_1632.jpg/330px-20180610_FIFA_Friendly_Match_Austria_vs._Brazil_David_Alaba_850_1632.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
     "vincent joseph": ""
   },
-  "photo_repair_idx": 1,
+  "photo_repair_idx": 2,
   "crests": {
     "milan": "https://r2.thesportsdb.com/images/media/team/badge/wvspur1448806617.png/small",
     "aik": "https://r2.thesportsdb.com/images/media/team/badge/rwsrxq1420769503.png/small",

@@ -1,7 +1,5 @@
 {
   "sent": [
-    "266a6ca97dc7c3681edc8bc6b07e644c",
-    "e12729605c13e12c8d9436235f55f572",
     "f9c9082dfa8ed579e69f07db02f8c80a",
     "tg:FabrizioRomanoTG/68434",
     "tg:FabrizioRomanoTG/68435",
@@ -1499,7 +1497,9 @@
     "00f3ae68e8b33136e315179bf3322ecc",
     "tg:FabrizioRomanoTG/69984",
     "tg:FabrizioRomanoTG/69987",
-    "tg:FabrizioRomanoTG/69996"
+    "tg:FabrizioRomanoTG/69996",
+    "33698c2b355487bf3b256c475e9d69e0",
+    "tg:FabrizioRomanoTG/70000"
   ],
   "deals": {
     "thompson -> arsenal": 2,
@@ -2123,8 +2123,6 @@
     "interest: nouri -> manchester united"
   ],
   "titles": [
-    "fabrizio romano delivers fresh update on liverpool\u2019s transfer plans over midfiel",
-    "\u00a325m man utd transfer given green light as shock serie a target comes to the for",
     "multiple sources back up report linking bayern munich to marcus rashford",
     "transfer news live: arsenal step up \u00a384m nusa talks; man utd triple deal; chelse",
     "\u2018not preparing for any move\u2019: romano delivers fresh man united transfer blow",
@@ -2422,7 +2420,9 @@
     "\ud83d\udea8 \ud83d\udfe1 \ud83d\udd34 pierluigi gollini, set to sign new deal at as roma in the upcoming weeks/d",
     "transfer rumors: arsenal rival chelsea for scott; real madrid\u2019s vitinha approach",
     "\ud83d\udea8 \ud83d\udfe1 \ud83d\udd35 parma have agreed deal to sign joel zwarts from cska sofia as new centre s",
-    "\ud83d\udea8 uli hoene\u00df on jamal musiala's situation: \"no one was attacked we all fully sup"
+    "\ud83d\udea8 uli hoene\u00df on jamal musiala's situation: \"no one was attacked we all fully sup",
+    "frank de boer never wanted player: 'he was absolutely not my signing'",
+    "\ud83d\udea8 federico chiesa wants to play on regular basis and seeking a move away from li"
   ],
   "tg_update_offset": 263617426,
   "photos": {
@@ -2727,7 +2727,7 @@
     "david alaba": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/20180610_FIFA_Friendly_Match_Austria_vs._Brazil_David_Alaba_850_1632.jpg/330px-20180610_FIFA_Friendly_Match_Austria_vs._Brazil_David_Alaba_850_1632.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
     "vincent joseph": ""
   },
-  "photo_repair_idx": 2,
+  "photo_repair_idx": 3,
   "crests": {
     "milan": "https://r2.thesportsdb.com/images/media/team/badge/wvspur1448806617.png/small",
     "aik": "https://r2.thesportsdb.com/images/media/team/badge/rwsrxq1420769503.png/small",

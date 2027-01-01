@@ -1,8 +1,5 @@
 {
   "sent": [
-    "9090dcf552b570db9adbd64cdbf0ec44",
-    "tg:FabrizioRomanoTG/68406",
-    "tg:FabrizioRomanoTG/68407",
     "52e9ccfc0459d3debd88afaeda25137c",
     "52982b69a8e0f8d61adefc04628b5b42",
     "443e7fc380310035a329214c7ae1fa4a",
@@ -1499,7 +1496,10 @@
     "33cc9eb2ad9737e5b059cfa7632d3dc8",
     "a88b905673de0df911defaf06e572d46",
     "4768dbf91d0633aa564e1421595b2e9f",
-    "ad98d0115f974624920e819c614fe21b"
+    "ad98d0115f974624920e819c614fe21b",
+    "2956359fadef60baf4cc00d6f0279e65",
+    "e37f66e4a07bfcd9fb19b03a2f2d2cf5",
+    "e6e229cb2e2e70f3f9182647c7a05f81"
   ],
   "deals": {
     "thompson -> arsenal": 2,
@@ -2123,9 +2123,6 @@
     "interest: nouri -> manchester united"
   ],
   "titles": [
-    "napoli: besiktas push for politano, two offers for beukema latest on andre, thor",
-    "liverpool transfer news: interest in premier league midfielder 'denied' as andon",
-    "fresh green light edges barcelona star closer to the premier league",
     "fabrizio romano issues \u201cconfident\u201d update on rumoured chelsea transfer target\u2019s ",
     "liverpool's awaited signing: a surprise that blows all the speculation away!",
     "ornstein: bayern munich make contact to sign man utd star marcus rashford",
@@ -2422,7 +2419,10 @@
     "tottenham flooded with enquiries for star who may regret joining last summer",
     "romano drops stunning lukaku to man utd transfer update after green light to lea",
     "here we go: real madrid secure jj gabriel signing from manchester united",
-    "liverpool transfer news left back linked as two forwards could leave in january"
+    "liverpool transfer news left back linked as two forwards could leave in january",
+    "liverpool handed potential \u00a360m transfer boost as monaco revisit move for ligue ",
+    "rio ngumoha: \u2018deal on\u2019 as bayern munich take \u2018official\u2019 step to sign liverpool s",
+    "real madrid signs teen prodigy jj gabriel from manchester united"
   ],
   "tg_update_offset": 263617426,
   "photos": {
@@ -2727,7 +2727,7 @@
     "david alaba": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/20180610_FIFA_Friendly_Match_Austria_vs._Brazil_David_Alaba_850_1632.jpg/330px-20180610_FIFA_Friendly_Match_Austria_vs._Brazil_David_Alaba_850_1632.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
     "vincent joseph": ""
   },
-  "photo_repair_idx": 5,
+  "photo_repair_idx": 1,
   "crests": {
     "milan": "https://r2.thesportsdb.com/images/media/team/badge/wvspur1448806617.png/small",
     "aik": "https://r2.thesportsdb.com/images/media/team/badge/rwsrxq1420769503.png/small",

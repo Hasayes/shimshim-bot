@@ -1,7 +1,5 @@
 {
   "sent": [
-    "f2bf27970307765fcf0c8d15bdf645e4",
-    "763802059296a5d0369b8f228ee2ca17",
     "704d02d7436c3a88c297c836e370e0a6",
     "08c5a9eda988ab7ae7b77d7f11e23694",
     "c0cb7d1efeffd306af5d7f01739d2560",
@@ -1499,7 +1497,9 @@
     "e95ab14a229c50453fd578e96acdf99f",
     "5492617eb151ef67c43f84e0f37f5368",
     "0f9d9a5cb27b60bffc2dc6d6c84bae90",
-    "d30dea3d3536ba189bf83a0fd5025ccd"
+    "d30dea3d3536ba189bf83a0fd5025ccd",
+    "8967bc0a18ba6a7e1a15bcfcc5452e77",
+    "8d7d92ef7de385626f8908df9d1bbc53"
   ],
   "deals": {
     "thompson -> arsenal": 2,
@@ -2123,8 +2123,6 @@
     "interest: nouri -> manchester united"
   ],
   "titles": [
-    "man utd given chance to sign 412 goal bulldozer as pochettino gives tacit approv",
-    "marmoush left out over fitness, but de zerbi isn't ruling out a quick return",
     "manchester united's rashford linked with january switch to bayern munich",
     "man utd reach decision on selling rashford to bayern in january after ornstein c",
     "marcus rashford could make shock january transfer from man united to european gi",
@@ -2422,7 +2420,9 @@
     "real madrid agree jj gabriel deal with manchester united, espn reports",
     "all completed man utd transfers in 2026/27",
     "latest transfer news and rumors: jj gabriel joins real madrid",
-    "man utd: romano reveals \u2018here we go\u2019 for first 2027 transfer as real madrid deal"
+    "man utd: romano reveals \u2018here we go\u2019 for first 2027 transfer as real madrid deal",
+    "bayern open talks with liverpool over ngumoha transfer",
+    "fabrizio romano confirms man utd star is joining real madrid \u2013 \u2018here we go\u2019"
   ],
   "tg_update_offset": 263617426,
   "photos": {
@@ -2727,7 +2727,7 @@
     "david alaba": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/20180610_FIFA_Friendly_Match_Austria_vs._Brazil_David_Alaba_850_1632.jpg/330px-20180610_FIFA_Friendly_Match_Austria_vs._Brazil_David_Alaba_850_1632.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
     "vincent joseph": ""
   },
-  "photo_repair_idx": 3,
+  "photo_repair_idx": 4,
   "crests": {
     "milan": "https://r2.thesportsdb.com/images/media/team/badge/wvspur1448806617.png/small",
     "aik": "https://r2.thesportsdb.com/images/media/team/badge/rwsrxq1420769503.png/small",

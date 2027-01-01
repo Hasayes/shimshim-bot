@@ -1,5 +1,29 @@
 [
  {
+  "id": "b5b29f451c73535f88563a780041ef01",
+  "ts": "2027-01-01T19:00:48+00:00",
+  "kind": "interest",
+  "photo": "",
+  "stage": "\u2014",
+  "player": "Rio Ngumoha",
+  "position": "winger",
+  "age": "18",
+  "from_club": "Liverpool",
+  "to_club": "Bayern Munich",
+  "fee": "\u2014",
+  "style": "Pacey, direct winger with strong dribbling ability and potential to develop into a consistent attacking threat.",
+  "fit": "Deploy on the flank in Bayern's high-pressing system to utilize his pace and create opportunities from wide areas.",
+  "source": "Florian Plettenberg",
+  "sources": [
+   "Florian Plettenberg"
+  ],
+  "srcTier": "tier1",
+  "summary": "Bayern Munich have contacted Liverpool about signing 18-year-old winger Rio Ngumoha in the winter transfer window, according to Florian Plettenberg.",
+  "outlet": "yahoo",
+  "url": "https://sports.yahoo.com/soccer/articles/bayern-contact-liverpool-sign-rio-070000340.html",
+  "title": "Bayern contact Liverpool to sign Rio Ngumoha"
+ },
+ {
   "id": "tg:FabrizioRomanoTG/70014",
   "ts": "2027-01-01T18:30:41+00:00",
   "kind": "interest",

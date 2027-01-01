@@ -1,7 +1,5 @@
 {
   "sent": [
-    "08c5a9eda988ab7ae7b77d7f11e23694",
-    "c0cb7d1efeffd306af5d7f01739d2560",
     "71c004eea42ba42f325a7b439b705f91",
     "0c8ae976ad9fcf80d4e1ffa6d9b5f590",
     "tg:FabrizioRomanoTG/68419",
@@ -1499,7 +1497,9 @@
     "d30dea3d3536ba189bf83a0fd5025ccd",
     "8967bc0a18ba6a7e1a15bcfcc5452e77",
     "8d7d92ef7de385626f8908df9d1bbc53",
-    "7ab114c12f67b6666055234ab8d497fc"
+    "7ab114c12f67b6666055234ab8d497fc",
+    "3ccaabefa9d9d3b1a3b9c8f0a4d511c5",
+    "31bd72fad762607d292cc4a314699119"
   ],
   "deals": {
     "thompson -> arsenal": 2,
@@ -2123,8 +2123,6 @@
     "interest: nouri -> manchester united"
   ],
   "titles": [
-    "man utd reach decision on selling rashford to bayern in january after ornstein c",
-    "marcus rashford could make shock january transfer from man united to european gi",
     "man united\u2019s dorgu not for sale",
     "man utd react to bayern munich enquiry for marcus rashford transfer in january",
     "man utd and barcelona eye mateta sunday's gossip",
@@ -2422,7 +2420,9 @@
     "man utd: romano reveals \u2018here we go\u2019 for first 2027 transfer as real madrid deal",
     "bayern open talks with liverpool over ngumoha transfer",
     "fabrizio romano confirms man utd star is joining real madrid \u2013 \u2018here we go\u2019",
-    "fabrizio romano: liverpool in direct talks over huge signing"
+    "fabrizio romano: liverpool in direct talks over huge signing",
+    "real madrid seal deal to sign manchester united wonderkid jj gabriel",
+    "real madrid confirm jj gabriel plan after man utd agreement reached"
   ],
   "tg_update_offset": 263617426,
   "photos": {
@@ -2727,7 +2727,7 @@
     "david alaba": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/20180610_FIFA_Friendly_Match_Austria_vs._Brazil_David_Alaba_850_1632.jpg/330px-20180610_FIFA_Friendly_Match_Austria_vs._Brazil_David_Alaba_850_1632.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
     "vincent joseph": ""
   },
-  "photo_repair_idx": 5,
+  "photo_repair_idx": 1,
   "crests": {
     "milan": "https://r2.thesportsdb.com/images/media/team/badge/wvspur1448806617.png/small",
     "aik": "https://r2.thesportsdb.com/images/media/team/badge/rwsrxq1420769503.png/small",

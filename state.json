@@ -1,6 +1,5 @@
 {
   "sent": [
-    "40bd0637cdd586bafacfd9d84a20133e",
     "678ad6960cb193fa27ea56f81647213b",
     "7bab61accdbefb0cbd78ab4cbfb964f8",
     "tg:FabrizioRomanoTG/68391",
@@ -1499,7 +1498,8 @@
     "e3d41349b8f286b5b0ca393e710b6e5f",
     "83426cf278c78c5bbf9aecbdd65a2cae",
     "b684a75bfb49c72d76c6df8694d0871b",
-    "d540f7509b5c8bef2a04f2b9d1df7dc7"
+    "d540f7509b5c8bef2a04f2b9d1df7dc7",
+    "b885ec39cf47063bfee71610c0144005"
   ],
   "deals": {
     "thompson -> arsenal": 2,
@@ -2123,7 +2123,6 @@
     "interest: nouri -> manchester united"
   ],
   "titles": [
-    "alejandro balde reaches verdict on joining liverpool over man utd with barcelona",
     "meeting in next few days: liverpool transfer target available as premier league ",
     "varela: are inter telling the truth? juventus and napoli step up their pursuit",
     "varela, are inter telling the truth? juventus and napoli mean business",
@@ -2422,7 +2421,8 @@
     "romano drops bombshell on man utd signing lukaku after transfer greenlit",
     "max dowman\u2019s new arsenal contract contains option to extend",
     "done deal: roma have agreement to send dovbyk to valencia",
-    "romano confirms liverpool in \u2018active talks\u2019 to sign lamine camara \u2014 who\u2019s at ris"
+    "romano confirms liverpool in \u2018active talks\u2019 to sign lamine camara \u2014 who\u2019s at ris",
+    "liverpool: romano reveals camara \u2018concrete\u2019 update as decision reached amid tran"
   ],
   "tg_update_offset": 263617426,
   "photos": {
@@ -2727,7 +2727,7 @@
     "david alaba": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/20180610_FIFA_Friendly_Match_Austria_vs._Brazil_David_Alaba_850_1632.jpg/330px-20180610_FIFA_Friendly_Match_Austria_vs._Brazil_David_Alaba_850_1632.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
     "vincent joseph": ""
   },
-  "photo_repair_idx": 4,
+  "photo_repair_idx": 5,
   "crests": {
     "milan": "https://r2.thesportsdb.com/images/media/team/badge/wvspur1448806617.png/small",
     "aik": "https://r2.thesportsdb.com/images/media/team/badge/rwsrxq1420769503.png/small",

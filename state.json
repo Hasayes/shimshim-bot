@@ -1,6 +1,5 @@
 {
   "sent": [
-    "524e51f4d2d45728d821967bc2a44afb",
     "tg:FabrizioRomanoTG/68432",
     "tg:FabrizioRomanoTG/68433",
     "266a6ca97dc7c3681edc8bc6b07e644c",
@@ -1499,7 +1498,8 @@
     "37ff2fb257d57755eaf8afb66189119d",
     "17213e40c3857e3fb7109f2b997805f8",
     "tg:FabrizioRomanoTG/69979",
-    "00f3ae68e8b33136e315179bf3322ecc"
+    "00f3ae68e8b33136e315179bf3322ecc",
+    "tg:FabrizioRomanoTG/69984"
   ],
   "deals": {
     "thompson -> arsenal": 2,
@@ -2123,7 +2123,6 @@
     "interest: nouri -> manchester united"
   ],
   "titles": [
-    "report: man united contact calvin bassey\u2019s agents as fulham sit 17th",
     "real madrid identify superstar signing for 2027 as florentino perez pushes to si",
     "fabrizio romano delivers fresh update on liverpool\u2019s transfer plans over midfiel",
     "\u00a325m man utd transfer given green light as shock serie a target comes to the for",
@@ -2422,7 +2421,8 @@
     "bayern munich in contact with liverpool over rio ngumoha, liverpool don\u2019t want t",
     "arsenal to provide chelsea competition for scott signature paper round",
     "\ud83d\udea8 \ud83d\udfe1 \ud83d\udd34 pierluigi gollini, set to sign new deal at as roma in the upcoming weeks/d",
-    "transfer rumors: arsenal rival chelsea for scott; real madrid\u2019s vitinha approach"
+    "transfer rumors: arsenal rival chelsea for scott; real madrid\u2019s vitinha approach",
+    "\ud83d\udea8 \ud83d\udfe1 \ud83d\udd35 parma have agreed deal to sign joel zwarts from cska sofia as new centre s"
   ],
   "tg_update_offset": 263617426,
   "photos": {
@@ -2727,7 +2727,7 @@
     "david alaba": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/20180610_FIFA_Friendly_Match_Austria_vs._Brazil_David_Alaba_850_1632.jpg/330px-20180610_FIFA_Friendly_Match_Austria_vs._Brazil_David_Alaba_850_1632.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
     "vincent joseph": ""
   },
-  "photo_repair_idx": 4,
+  "photo_repair_idx": 5,
   "crests": {
     "milan": "https://r2.thesportsdb.com/images/media/team/badge/wvspur1448806617.png/small",
     "aik": "https://r2.thesportsdb.com/images/media/team/badge/rwsrxq1420769503.png/small",

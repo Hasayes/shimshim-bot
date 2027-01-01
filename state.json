@@ -1,8 +1,5 @@
 {
   "sent": [
-    "tg:FabrizioRomanoTG/68435",
-    "tg:FabrizioRomanoTG/68436",
-    "tg:FabrizioRomanoTG/68439",
     "tg:FabrizioRomanoTG/68440",
     "tg:FabrizioRomanoTG/68442",
     "tg:FabrizioRomanoTG/68445",
@@ -1499,7 +1496,10 @@
     "33698c2b355487bf3b256c475e9d69e0",
     "tg:FabrizioRomanoTG/70000",
     "tg:FabrizioRomanoTG/70001",
-    "tg:FabrizioRomanoTG/70010"
+    "tg:FabrizioRomanoTG/70010",
+    "cd70da52e318008053f46a68e900d4b8",
+    "3889f264e778e2cb5dbcc957df5a8c89",
+    "d5f3664c4f88e383ea68a3603610b50a"
   ],
   "deals": {
     "thompson -> arsenal": 2,
@@ -2123,9 +2123,6 @@
     "interest: nouri -> manchester united"
   ],
   "titles": [
-    "\u2018not preparing for any move\u2019: romano delivers fresh man united transfer blow",
-    "alexander arnold stays committed to real madrid despite limited playing time",
-    "\ud83d\udcfa new youtube video uploaded! \ud83c\udfac \ud83d\udea8 \ud83d\udca3 offer to real! arsenal bid in! nusa plan! vi",
     "man utd transfer news: fabrizio romano reveals chances of signing calvin bassey ",
     "fabrizio romano confirms liverpool have held talks over signing alejandro balde",
     "man utd transfer: romano reveals rennes decision on selling aboubakar nagida to ",
@@ -2422,7 +2419,10 @@
     "frank de boer never wanted player: 'he was absolutely not my signing'",
     "\ud83d\udea8 federico chiesa wants to play on regular basis and seeking a move away from li",
     "\ud83d\udea8 \ud83d\udd34 \ud83d\udd35 alexis sanchez has verbally agreed to join u de chile after leaving montre",
-    "\ud83d\udea8 \ud83d\udfe1 \ud83d\udd35 after joel zwarts deal done with cska sofia for \u20ac3m, parma also agree on d"
+    "\ud83d\udea8 \ud83d\udfe1 \ud83d\udd35 after joel zwarts deal done with cska sofia for \u20ac3m, parma also agree on d",
+    "bayern munch news: happy new year from bfw; nicolo tresoldi probably not moving ",
+    "5 man utd stars now free to leave club as transfer talks get green light",
+    "five man utd stars can now leave for free after ineos give transfer green light"
   ],
   "tg_update_offset": 263617426,
   "photos": {
@@ -2727,7 +2727,7 @@
     "david alaba": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/20180610_FIFA_Friendly_Match_Austria_vs._Brazil_David_Alaba_850_1632.jpg/330px-20180610_FIFA_Friendly_Match_Austria_vs._Brazil_David_Alaba_850_1632.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
     "vincent joseph": ""
   },
-  "photo_repair_idx": 5,
+  "photo_repair_idx": 1,
   "crests": {
     "milan": "https://r2.thesportsdb.com/images/media/team/badge/wvspur1448806617.png/small",
     "aik": "https://r2.thesportsdb.com/images/media/team/badge/rwsrxq1420769503.png/small",

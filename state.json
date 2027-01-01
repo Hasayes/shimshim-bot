@@ -1,7 +1,5 @@
 {
   "sent": [
-    "6edc95bc6a629891fc107db8f5eaa3fe",
-    "3c7e76c15cbc1449476eb77f142f7452",
     "82b2e5b8e81097dc92b9ccfc68167f66",
     "26f3cc8b67c854bd77bc3ad67b35a3be",
     "418e8fb0dd974f5dfbf887de2c6e23ee",
@@ -1499,7 +1497,9 @@
     "tg:FabrizioRomanoTG/70014",
     "b5b29f451c73535f88563a780041ef01",
     "86f937d30f5eb0d632f37a0ec044f8d3",
-    "tg:FabrizioRomanoTG/70016"
+    "tg:FabrizioRomanoTG/70016",
+    "4bff194d5cb464387efa27e5901b897d",
+    "tg:FabrizioRomanoTG/70018"
   ],
   "deals": {
     "thompson -> arsenal": 2,
@@ -2127,8 +2127,6 @@
     "interest: ngumoha -> bayern munich"
   ],
   "titles": [
-    "kvaratskhelia and doue replacement: psg prepare huge bid for juventus star",
-    "fc barcelona news: 27 december 2026; hansi flick blocks alejandro balde departur",
     "romano gives huge schlotterbeck to man utd transfer update: \u2018it\u2019s true\u2019",
     "transfer rumors, news: real madrid want haaland, olise if vinicius junior leaves",
     "trent alexander arnold makes decision over premier league return",
@@ -2426,7 +2424,9 @@
     "rt @fabrizioromano : \ud83d\udea8 several clubs start enquiries for amad diallo as january ",
     "bayern contact liverpool to sign rio ngumoha",
     "liverpool push for lamine camara as ngumoha talks continue",
-    "\ud83d\udea8 manchester united value amad diallo at minimum \u20ac50m, potentially up to \u20ac60m pa"
+    "\ud83d\udea8 manchester united value amad diallo at minimum \u20ac50m, potentially up to \u20ac60m pa",
+    "romano: liverpool open talks with club to sign lamine camara",
+    "\ud83d\udea8 \ud83d\udfe1 \ud83d\udd34 as roma in direct club to club talks with chelsea for alejandro garnacho a"
   ],
   "tg_update_offset": 263617426,
   "photos": {
@@ -2731,7 +2731,7 @@
     "david alaba": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/20180610_FIFA_Friendly_Match_Austria_vs._Brazil_David_Alaba_850_1632.jpg/330px-20180610_FIFA_Friendly_Match_Austria_vs._Brazil_David_Alaba_850_1632.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
     "vincent joseph": ""
   },
-  "photo_repair_idx": 6,
+  "photo_repair_idx": 7,
   "crests": {
     "milan": "https://r2.thesportsdb.com/images/media/team/badge/wvspur1448806617.png/small",
     "aik": "https://r2.thesportsdb.com/images/media/team/badge/rwsrxq1420769503.png/small",

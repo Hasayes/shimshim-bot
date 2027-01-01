@@ -1,6 +1,5 @@
 {
   "sent": [
-    "fe75f0f8aa192a15eab9da24adae4066",
     "0572f3e2b9fc4027b12261083bcb3522",
     "a98bace31742c5975cd1b493a5d4364e",
     "b0e3bf9b273a5e2e0583ffa761076656",
@@ -1499,7 +1498,8 @@
     "b1c84118761969773aba2114964a1897",
     "3f7b0b4c0cc496479f2bde937d31d8cb",
     "4cdb95c66ca8ef5f91047a3ef4a19a69",
-    "cc99f275a2d4c00bb60ee26cbda4d318"
+    "cc99f275a2d4c00bb60ee26cbda4d318",
+    "ff8d33ed8e5daef75f5788d562ed5843"
   ],
   "deals": {
     "thompson -> arsenal": 2,
@@ -2123,7 +2123,6 @@
     "interest: nouri -> manchester united"
   ],
   "titles": [
-    "man utd and barcelona eye mateta sunday's gossip",
     "lloyd kelly offered to manchester united",
     "andoni iraola reveals linesman\u2019s 5 word message after hull goal controversy vs l",
     "bayern munich offered alejandro garnacho as marcus rashford approach emerges",
@@ -2422,7 +2421,8 @@
     "real madrid seal deal to sign manchester united wonderkid jj gabriel",
     "real madrid confirm jj gabriel plan after man utd agreement reached",
     "will flick give in? dutch gem sets strict condition for barcelona",
-    "liverpool: bayern munich make \u2018direct contact\u2019 to sign ngumoha as decision reach"
+    "liverpool: bayern munich make \u2018direct contact\u2019 to sign ngumoha as decision reach",
+    "liverpool reach decision on selling rio ngumoha to bayern munich in january amid"
   ],
   "tg_update_offset": 263617426,
   "photos": {
@@ -2727,7 +2727,7 @@
     "david alaba": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/20180610_FIFA_Friendly_Match_Austria_vs._Brazil_David_Alaba_850_1632.jpg/330px-20180610_FIFA_Friendly_Match_Austria_vs._Brazil_David_Alaba_850_1632.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
     "vincent joseph": ""
   },
-  "photo_repair_idx": 4,
+  "photo_repair_idx": 5,
   "crests": {
     "milan": "https://r2.thesportsdb.com/images/media/team/badge/wvspur1448806617.png/small",
     "aik": "https://r2.thesportsdb.com/images/media/team/badge/rwsrxq1420769503.png/small",

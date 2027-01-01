@@ -1,6 +1,5 @@
 {
   "sent": [
-    "c10432f5b6cfc5b9905194fcfc89a5e3",
     "ae334c045ec6370ea1d85057c2dd71b1",
     "17dbd44e202748e6532d853d9126587e",
     "tg:FabrizioRomanoTG/68426",
@@ -1499,7 +1498,8 @@
     "8392a759d31947a9b3e4c02c294a2b6e",
     "430e5c742c881ead4b4dc0c59743f414",
     "e0c188dca76dc85bcea423f76b3d48b7",
-    "074d98ce57582514a1285410f04ae709"
+    "074d98ce57582514a1285410f04ae709",
+    "0e03bacff452ec74a61e757c836a89d0"
   ],
   "deals": {
     "thompson -> arsenal": 2,
@@ -2123,7 +2123,6 @@
     "interest: nouri -> manchester united"
   ],
   "titles": [
-    "held captive in london: arsenal tighten grip on barcelona target and complicate ",
     "transfer tracker: bayern eye january move for rashford as lazio target barco",
     "bayern munich prepared to offer key man utd attacker escape route in january\u2014rep",
     "transfer rumors: man utd brace for rashford bid; vinicius jr\u2019s premier league lo",
@@ -2422,7 +2421,8 @@
     "\ud83d\udea8 noa lang open to napoli exit in january following the situation post match aga",
     "\u2018deal on\u2019: sky germany journalist drops significant update on rio ngumoha\u2019s live",
     "espanyol receive \u20ac35m bid for roberto fernandez",
-    "arsenal to rival chelsea for scott friday's gossip"
+    "arsenal to rival chelsea for scott friday's gossip",
+    "fabrizio romano confirms manchester united make contact to sign real madrid star"
   ],
   "tg_update_offset": 263617426,
   "photos": {
@@ -2727,7 +2727,7 @@
     "david alaba": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/20180610_FIFA_Friendly_Match_Austria_vs._Brazil_David_Alaba_850_1632.jpg/330px-20180610_FIFA_Friendly_Match_Austria_vs._Brazil_David_Alaba_850_1632.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
     "vincent joseph": ""
   },
-  "photo_repair_idx": 3,
+  "photo_repair_idx": 4,
   "crests": {
     "milan": "https://r2.thesportsdb.com/images/media/team/badge/wvspur1448806617.png/small",
     "aik": "https://r2.thesportsdb.com/images/media/team/badge/rwsrxq1420769503.png/small",

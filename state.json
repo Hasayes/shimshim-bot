@@ -1,7 +1,5 @@
 {
   "sent": [
-    "4c41e1b87e6c4a2cd5fd9de45b5f4960",
-    "989c4003d697342f857629d269b1f0f1",
     "6a952785b099fb56e4eef12c37fb8f47",
     "47cb293193bb47747e78737532f0dce8",
     "4849e8ab6e4051e717dc1d2ad55c7db5",
@@ -1499,7 +1497,9 @@
     "340c4c6cb9908c54f4208b03bc50745d",
     "67abd2de852b8daec3a66af59b332515",
     "8f2a8c02dc8f4522b21e9860ba14c1a9",
-    "e254e2d220a99594ccb3c238a249c2be"
+    "e254e2d220a99594ccb3c238a249c2be",
+    "406e2dcf2449b214b2db89bc54fa097a",
+    "20d8cd84b0922c10a1937b061c9d9a77"
   ],
   "deals": {
     "thompson -> arsenal": 2,
@@ -2127,8 +2127,6 @@
     "interest: ngumoha -> bayern munich"
   ],
   "titles": [
-    "kone not a priority for chelsea",
-    "marcus rashford: psg join bayern munich in race after man utd star reaches exit ",
     "barcelona defender demands guaranteed opportunities in order to stay amid liverp",
     "man utd \u2018add surprise former premier league defender\u2019 to january shortlist",
     "report: donnarumma seriously considering serie a return amid inter links",
@@ -2426,7 +2424,9 @@
     "transfer news live: arsenal get nusa update, paz interest; man utd deal agreed; ",
     "ac milan make approach to sign man utd star after endrick injury blow changes pl",
     "romano: man utd hold talks with agent of david raum over january move",
-    "transfer rumors, news: barcelona, man united eye benfica's vangelis pavlidis"
+    "transfer rumors, news: barcelona, man united eye benfica's vangelis pavlidis",
+    "real madrid react after being \u2018offered\u2019 man utd winger amad diallo \u2018following en",
+    "amad diallo's chances of leaving man united have increased following long term i"
   ],
   "tg_update_offset": 263617426,
   "photos": {
@@ -2731,7 +2731,7 @@
     "david alaba": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/20180610_FIFA_Friendly_Match_Austria_vs._Brazil_David_Alaba_850_1632.jpg/330px-20180610_FIFA_Friendly_Match_Austria_vs._Brazil_David_Alaba_850_1632.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
     "vincent joseph": ""
   },
-  "photo_repair_idx": 4,
+  "photo_repair_idx": 5,
   "crests": {
     "milan": "https://r2.thesportsdb.com/images/media/team/badge/wvspur1448806617.png/small",
     "aik": "https://r2.thesportsdb.com/images/media/team/badge/rwsrxq1420769503.png/small",

@@ -1,6 +1,5 @@
 {
   "sent": [
-    "tg:FabrizioRomanoTG/68426",
     "tg:FabrizioRomanoTG/68429",
     "tg:FabrizioRomanoTG/68430",
     "tg:FabrizioRomanoTG/68431",
@@ -1499,7 +1498,8 @@
     "074d98ce57582514a1285410f04ae709",
     "0e03bacff452ec74a61e757c836a89d0",
     "178a770f11ff296a9caeba8d18961b81",
-    "tg:FabrizioRomanoTG/69974"
+    "tg:FabrizioRomanoTG/69974",
+    "37ff2fb257d57755eaf8afb66189119d"
   ],
   "deals": {
     "thompson -> arsenal": 2,
@@ -2123,7 +2123,6 @@
     "interest: nouri -> manchester united"
   ],
   "titles": [
-    "transfer rumors: man utd brace for rashford bid; vinicius jr\u2019s premier league lo",
     "\ud83d\udea8 \ud83c\uddea\ud83c\uddf8 manchester city reach verbal agreement to sign 17 year old centre back juni",
     "inter milan rule out january move for bassey",
     "lloyd kelly: man united offered ex bournemouth star available for less than his ",
@@ -2422,7 +2421,8 @@
     "arsenal to rival chelsea for scott friday's gossip",
     "fabrizio romano confirms manchester united make contact to sign real madrid star",
     "everton submit \u20ac35m bid for tottenham and arsenal target, given permission to sp",
-    "\ud83d\udea8 \ud83c\udde6\ud83c\uddf7 alejandro garnacho, ready to leave aston villa this month with his camp now"
+    "\ud83d\udea8 \ud83c\udde6\ud83c\uddf7 alejandro garnacho, ready to leave aston villa this month with his camp now",
+    "bayern munich in contact with liverpool over rio ngumoha, liverpool don\u2019t want t"
   ],
   "tg_update_offset": 263617426,
   "photos": {
@@ -2727,7 +2727,7 @@
     "david alaba": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/20180610_FIFA_Friendly_Match_Austria_vs._Brazil_David_Alaba_850_1632.jpg/330px-20180610_FIFA_Friendly_Match_Austria_vs._Brazil_David_Alaba_850_1632.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
     "vincent joseph": ""
   },
-  "photo_repair_idx": 5,
+  "photo_repair_idx": 1,
   "crests": {
     "milan": "https://r2.thesportsdb.com/images/media/team/badge/wvspur1448806617.png/small",
     "aik": "https://r2.thesportsdb.com/images/media/team/badge/rwsrxq1420769503.png/small",

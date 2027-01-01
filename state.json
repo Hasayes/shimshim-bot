@@ -1,6 +1,5 @@
 {
   "sent": [
-    "tg:FabrizioRomanoTG/68442",
     "tg:FabrizioRomanoTG/68445",
     "tg:FabrizioRomanoTG/68449",
     "tg:FabrizioRomanoTG/68451",
@@ -1499,7 +1498,8 @@
     "cd70da52e318008053f46a68e900d4b8",
     "3889f264e778e2cb5dbcc957df5a8c89",
     "d5f3664c4f88e383ea68a3603610b50a",
-    "tg:FabrizioRomanoTG/70013"
+    "tg:FabrizioRomanoTG/70013",
+    "a36f633fa88d3eeeb5b979fa894aecaf"
   ],
   "deals": {
     "thompson -> arsenal": 2,
@@ -2123,7 +2123,6 @@
     "interest: nouri -> manchester united"
   ],
   "titles": [
-    "fabrizio romano confirms liverpool have held talks over signing alejandro balde",
     "man utd transfer: romano reveals rennes decision on selling aboubakar nagida to ",
     "psg ready to send opening offer for yildiz as juventus set asking price",
     "manchester united offered chance to sign juventus defender lloyd kelly",
@@ -2422,7 +2421,8 @@
     "bayern munch news: happy new year from bfw; nicolo tresoldi probably not moving ",
     "5 man utd stars now free to leave club as transfer talks get green light",
     "five man utd stars can now leave for free after ineos give transfer green light",
-    "\ud83d\udea8 liverpool are making progress in talks over new deal for alisson to be signed "
+    "\ud83d\udea8 liverpool are making progress in talks over new deal for alisson to be signed ",
+    "liverpool in line to make 9 transfers this month as andoni iraola hatches plan"
   ],
   "tg_update_offset": 263617426,
   "photos": {
@@ -2727,7 +2727,7 @@
     "david alaba": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/20180610_FIFA_Friendly_Match_Austria_vs._Brazil_David_Alaba_850_1632.jpg/330px-20180610_FIFA_Friendly_Match_Austria_vs._Brazil_David_Alaba_850_1632.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
     "vincent joseph": ""
   },
-  "photo_repair_idx": 2,
+  "photo_repair_idx": 3,
   "crests": {
     "milan": "https://r2.thesportsdb.com/images/media/team/badge/wvspur1448806617.png/small",
     "aik": "https://r2.thesportsdb.com/images/media/team/badge/rwsrxq1420769503.png/small",

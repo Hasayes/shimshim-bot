@@ -1,8 +1,5 @@
 {
   "sent": [
-    "6adfa456a85f769b04b928b2b164eb39",
-    "31379ff4827aae532757123bc368e5fb",
-    "3ee677efa917602b5f72a9b74f54e24f",
     "a5a3653e08851dd852ad498450f32836",
     "147730729ef07f173c0ca677489d38f9",
     "a2c8084b092098ad5a2e5e4a69cb59e3",
@@ -1499,7 +1496,10 @@
     "3fae4bd346b5f4609a842c441e0d1094",
     "2e3b989da302042b4b6d532c64b80840",
     "7de48d809d9de1044d2af0749bc3646e",
-    "e4795d518d0bc1c77754bbf188583d6c"
+    "e4795d518d0bc1c77754bbf188583d6c",
+    "e0d96dbd4ede0d4bae8bcdc80376f008",
+    "c13c3357227b99bf07fccd0cbd04d8de",
+    "2b2266382599176003ab034e09b470a6"
   ],
   "deals": {
     "thompson -> arsenal": 2,
@@ -2129,8 +2129,6 @@
     "interest: camara -> liverpool"
   ],
   "titles": [
-    "alejandro garnacho \u2018finds potential chelsea escape route after aston villa loan ",
-    "\ud83d\udea8 several clubs start enquiries for amad diallo as january option understand par",
     "where does yildiz to paris saint germain stand? the figures, the talks and juven",
     "milan revisit amad diallo interest: what is happening?",
     "fenerbahce to loan out lukaku and move ahead of juve for sorloth",
@@ -2428,7 +2426,9 @@
     "inter milan's carlos augusto: fit for sassuolo match",
     "roma step up pursuit of garnacho amid regular contact with chelsea and his agent",
     "liverpool get green light to sign lamine camara in january, he dreams of anfield",
-    "milan make first official contact with manchester united as diallo talks begin"
+    "milan make first official contact with manchester united as diallo talks begin",
+    "milan open talks with manchester united over diallo",
+    "manchester united and ac milan in talks over \u20ac60m transfer"
   ],
   "tg_update_offset": 263617426,
   "photos": {
@@ -2733,7 +2733,7 @@
     "david alaba": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/20180610_FIFA_Friendly_Match_Austria_vs._Brazil_David_Alaba_850_1632.jpg/330px-20180610_FIFA_Friendly_Match_Austria_vs._Brazil_David_Alaba_850_1632.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
     "vincent joseph": ""
   },
-  "photo_repair_idx": 7,
+  "photo_repair_idx": 8,
   "crests": {
     "milan": "https://r2.thesportsdb.com/images/media/team/badge/wvspur1448806617.png/small",
     "aik": "https://r2.thesportsdb.com/images/media/team/badge/rwsrxq1420769503.png/small",

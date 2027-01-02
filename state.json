@@ -1,6 +1,5 @@
 {
   "sent": [
-    "dfa4cea3c7d2d52eb96d497c91cec11d",
     "tg:FabrizioRomanoTG/68466",
     "tg:FabrizioRomanoTG/68467",
     "5acdc6d36c7b80158c4a85a11c015075",
@@ -1499,7 +1498,8 @@
     "fc827e6b8e9376f8493883e55493367b",
     "3bf19359ed9a72ebf84117b4de154e9c",
     "d88b1ed28f40596e2c9bab0be9343f86",
-    "0535116d82375c6dfa6310020766e454"
+    "0535116d82375c6dfa6310020766e454",
+    "f94ce8bd9fa772ac6b30e9512e860d8d"
   ],
   "deals": {
     "thompson -> arsenal": 2,
@@ -2128,7 +2128,6 @@
     "interest: nusa -> arsenal"
   ],
   "titles": [
-    "man utd make approach to sign \u00a333m star wanted by ruben amorim at ac milan",
     "man utd transfer round up: marcus rashford linked with january exit",
     "arsenal still exploring deal for brazilian teenager after \u20ac12m verbal bid",
     "romano: man utd 'in love' with jarell quansah, vivell wants him in january",
@@ -2427,7 +2426,8 @@
     "\u201cmassive\u201d interest in manchester united star as fabrizio romano shares major upd",
     "lamine camara chooses between liverpool and chelsea with deal agreed",
     "bayern munich offering to make michael olise second highest earner, per report",
-    "fabrizio romano names arsenal\u2019s \u201cideal\u201d transfer target as he predicts \u201cabsolute"
+    "fabrizio romano names arsenal\u2019s \u201cideal\u201d transfer target as he predicts \u201cabsolute",
+    "harvey elliott in talks over shock premier league transfer as liverpool move to "
   ],
   "tg_update_offset": 263617426,
   "photos": {
@@ -2732,7 +2732,7 @@
     "david alaba": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/20180610_FIFA_Friendly_Match_Austria_vs._Brazil_David_Alaba_850_1632.jpg/330px-20180610_FIFA_Friendly_Match_Austria_vs._Brazil_David_Alaba_850_1632.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
     "vincent joseph": ""
   },
-  "photo_repair_idx": 4,
+  "photo_repair_idx": 5,
   "crests": {
     "milan": "https://r2.thesportsdb.com/images/media/team/badge/wvspur1448806617.png/small",
     "aik": "https://r2.thesportsdb.com/images/media/team/badge/rwsrxq1420769503.png/small",

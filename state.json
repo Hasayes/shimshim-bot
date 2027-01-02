@@ -1,6 +1,5 @@
 {
   "sent": [
-    "731d57fca558b88a87fed40915553698",
     "tg:FabrizioRomanoTG/68477",
     "tg:FabrizioRomanoTG/68480",
     "tg:FabrizioRomanoTG/68481",
@@ -1499,7 +1498,8 @@
     "272ae087f57db06a6f6075eaa1f4c252",
     "74aaba335f94ba4cb189528f4a3f59bf",
     "0c2a059d09ed1c1f1b4e9c3381fec56d",
-    "01df06bf4dbc4c5ce56964b3bae95150"
+    "01df06bf4dbc4c5ce56964b3bae95150",
+    "4e2d1405bae33236d01e892f587b70a0"
   ],
   "deals": {
     "thompson -> arsenal": 2,
@@ -2128,7 +2128,6 @@
     "interest: nusa -> arsenal"
   ],
   "titles": [
-    "fulham block inter milan\u2019s january approach for calvin bassey",
     "juventus open to kelly sale as man utd, palace and sunderland circle",
     "fabrizio romano reveals man utd \u2018in love\u2019 with \u00a354m ex liverpool star",
     "bayern munich knock on rashford's door as pochettino sends decisive message",
@@ -2427,7 +2426,8 @@
     "transfer: alexis sanchez's new club revealed",
     "mauricio pochettino hints at contract talks for manchester united duo",
     "latest transfer news and rumors: bayern eyeing ngumoha",
-    "liverpool duo the casualties of winter deal at anfield"
+    "liverpool duo the casualties of winter deal at anfield",
+    "man city: rayan ait nouri race heats up after man utd transfer u turn"
   ],
   "tg_update_offset": 263617426,
   "photos": {
@@ -2732,7 +2732,7 @@
     "david alaba": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/20180610_FIFA_Friendly_Match_Austria_vs._Brazil_David_Alaba_850_1632.jpg/330px-20180610_FIFA_Friendly_Match_Austria_vs._Brazil_David_Alaba_850_1632.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
     "vincent joseph": ""
   },
-  "photo_repair_idx": 8,
+  "photo_repair_idx": 1,
   "crests": {
     "milan": "https://r2.thesportsdb.com/images/media/team/badge/wvspur1448806617.png/small",
     "aik": "https://r2.thesportsdb.com/images/media/team/badge/rwsrxq1420769503.png/small",

@@ -1,5 +1,29 @@
 [
  {
+  "id": "948c5c931234ca1c17dc7ef65c7cc2fd",
+  "ts": "2027-01-02T04:45:37+00:00",
+  "kind": "interest",
+  "photo": "https://r2.thesportsdb.com/images/media/player/cutout/1fl2tg1766237973.png/small",
+  "stage": "\u2014",
+  "player": "Lamine Camara",
+  "position": "Midfielder",
+  "age": "\u2014",
+  "from_club": "AS Monaco",
+  "to_club": "Liverpool",
+  "fee": "\u2014",
+  "style": "Dynamic central midfielder with strong ball recovery and progressive passing abilities, anchoring play through the middle.",
+  "fit": "Deploy as a box-to-box presence in Liverpool's midfield to provide defensive cover and transition the ball forward into attacking phases.",
+  "source": "NEWS.MC",
+  "sources": [
+   "NEWS.MC"
+  ],
+  "srcTier": "standard",
+  "summary": "Liverpool have opened talks with AS Monaco over the signing of Senegal midfielder Lamine Camara, with transfer interest intensifying in the January window.",
+  "outlet": "news_mc",
+  "url": "https://news.mc/2027/01/01/liverpool-open-talks-for-as-monaco-midfielder-lamine-camara-as-transfer-interest-intensifies/",
+  "title": "Liverpool open talks for AS Monaco midfielder Lamine Camara as transfer interest intensifies"
+ },
+ {
   "id": "3da1d360532a64b6a22fab11b414eeed",
   "ts": "2027-01-02T01:15:38+00:00",
   "kind": "interest",

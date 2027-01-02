@@ -1,7 +1,5 @@
 {
   "sent": [
-    "be16b46f97c1aa8655a97d1ff34d78d4",
-    "e37afe61964b6de64c730aa052e38e5d",
     "d0037f0247562eac2115e2d07007f437",
     "858dce8ed2a63b7da7f93e9cca2a1bee",
     "def7d13aae0205a3f320f01bdc1a69a5",
@@ -1499,7 +1497,9 @@
     "a63dc4e54e521f8f2b2423d2735d2c49",
     "23c7d74a39241f2a4f1eab829aeda399",
     "7e167d0a973654825358058e4aa808ad",
-    "tg:FabrizioRomanoTG/70031"
+    "tg:FabrizioRomanoTG/70031",
+    "23f415a035db5c597eeac2787cb91b60",
+    "tg:FabrizioRomanoTG/70035"
   ],
   "deals": {
     "thompson -> arsenal": 2,
@@ -2130,8 +2130,6 @@
     "interest: bassey -> manchester united"
   ],
   "titles": [
-    "bayern munich news: real madrid to make a play for dayot upamecano?; psg conside",
-    "\ud83d\udea8 \ud83c\uddf2\ud83c\udde6 official: achraf hakimi wins best defender at globe soccer awards 2026 \u2728 ht",
     "\ud83d\udea8 \ud83c\uddf5\ud83c\uddf9 official: vitinha wins best midfielder at globe soccer awards 2026 https://",
     "\ud83d\udea8 official: pau cubarsi wins best emerging talent at globe soccer awards 2026 \ud83c\uddea\ud83c\uddf8",
     "\ud83d\udea8 \u2728 official: kylian mbappe wins best forward at globe soccer awards 2026 https:",
@@ -2429,7 +2427,9 @@
     "as roma push for fourth dutchman and alejandro garnacho",
     "amad linked with amorim reunion at ac milan",
     "liverpool transfers: iraola\u2019s two \u2018real\u2019 january targets confirmed as tsimikas l",
-    "\ud83d\udea8 amad diallo has been benched for the 7th game in a row as his last start was o"
+    "\ud83d\udea8 amad diallo has been benched for the 7th game in a row as his last start was o",
+    "transfer rumors: $210 million prepared for haaland; man utd\u2019s four way lewis ske",
+    "\u26aa\ufe0f jose mourinho on jj gabriel: \u201ci don\u2019t know much about the guy he\u2019s clearly a "
   ],
   "tg_update_offset": 263617426,
   "photos": {
@@ -2734,7 +2734,7 @@
     "david alaba": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/20180610_FIFA_Friendly_Match_Austria_vs._Brazil_David_Alaba_850_1632.jpg/330px-20180610_FIFA_Friendly_Match_Austria_vs._Brazil_David_Alaba_850_1632.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
     "vincent joseph": ""
   },
-  "photo_repair_idx": 1,
+  "photo_repair_idx": 2,
   "crests": {
     "milan": "https://r2.thesportsdb.com/images/media/team/badge/wvspur1448806617.png/small",
     "aik": "https://r2.thesportsdb.com/images/media/team/badge/rwsrxq1420769503.png/small",

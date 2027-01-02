@@ -1,6 +1,5 @@
 {
   "sent": [
-    "tg:FabrizioRomanoTG/68520",
     "tg:FabrizioRomanoTG/68523",
     "6708381e62628f0f2baebef970263a1a",
     "tg:FabrizioRomanoTG/68527",
@@ -1499,7 +1498,8 @@
     "6aa5a0df0c6dadbf993e9ca82735930f",
     "851604924f860ac684ea67dfb52bd37a",
     "6ebed620c4fdb771776ad3ecd22ebceb",
-    "c3858be4b2ed7e047cd65c89f569095e"
+    "c3858be4b2ed7e047cd65c89f569095e",
+    "4565c189e23aa3641f4787d6d141d91f"
   ],
   "deals": {
     "thompson -> arsenal": 2,
@@ -2126,10 +2126,10 @@
     "interest: diallo -> atletico madrid",
     "interest: ngumoha -> bayern munich",
     "interest: nusa -> arsenal",
-    "interest: camara -> liverpool"
+    "interest: camara -> liverpool",
+    "interest: bassey -> manchester united"
   ],
   "titles": [
-    "diallo exit? psg, milan and atletico eye man utd winger",
     "\ud83d\udea8 \ud83d\udfe2 \u26aa\ufe0f thiago pitarch to racing santander on loan from real madrid, deal agreed ",
     "real madrid enquire about real betis striker",
     "\ud83d\udea8 \ud83e\udd87 ilias akhomach to valencia, here we go! deal in place with villarreal for th",
@@ -2428,7 +2428,8 @@
     "manchester united and ac milan in talks over \u20ac60m transfer",
     "amad: talks started between milan and man united as red devils name asking price",
     "manchester united star keen on reunion with ruben amorim as ac milan start talks",
-    "milan make first official contact over diallo as talks begin with manchester uni"
+    "milan make first official contact over diallo as talks begin with manchester uni",
+    "transfer: 'why man united can't sign bassey for pochettino' romano"
   ],
   "tg_update_offset": 263617426,
   "photos": {
@@ -2733,7 +2734,7 @@
     "david alaba": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/20180610_FIFA_Friendly_Match_Austria_vs._Brazil_David_Alaba_850_1632.jpg/330px-20180610_FIFA_Friendly_Match_Austria_vs._Brazil_David_Alaba_850_1632.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
     "vincent joseph": ""
   },
-  "photo_repair_idx": 3,
+  "photo_repair_idx": 4,
   "crests": {
     "milan": "https://r2.thesportsdb.com/images/media/team/badge/wvspur1448806617.png/small",
     "aik": "https://r2.thesportsdb.com/images/media/team/badge/rwsrxq1420769503.png/small",

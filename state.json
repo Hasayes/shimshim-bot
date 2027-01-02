@@ -1,6 +1,5 @@
 {
   "sent": [
-    "tg:FabrizioRomanoTG/68532",
     "tg:FabrizioRomanoTG/68534",
     "37cd8583b447e6275a6c7c20413ce3f3",
     "be16b46f97c1aa8655a97d1ff34d78d4",
@@ -1499,7 +1498,8 @@
     "3f0cd7fbdbc031a096ce55257dfe5e9e",
     "477208abb8fb733286cb940166f2ce28",
     "a08b01f0994073c9794d2410ed377b02",
-    "a63dc4e54e521f8f2b2423d2735d2c49"
+    "a63dc4e54e521f8f2b2423d2735d2c49",
+    "23c7d74a39241f2a4f1eab829aeda399"
   ],
   "deals": {
     "thompson -> arsenal": 2,
@@ -2130,7 +2130,6 @@
     "interest: bassey -> manchester united"
   ],
   "titles": [
-    "barcelona see haaland deal as almost impossible as old desire links him to real ",
     "\ud83d\udea8 \ud83d\udd34 \u26aa\ufe0f official: arsenal\u2019s andrea berta wins best director at globe soccer award",
     "\ud83d\udea8 \ud83c\uddea\ud83c\uddf8 official: david raya wins best goalkeeper at globe soccer awards 2026 https",
     "bayern munich news: real madrid to make a play for dayot upamecano?; psg conside",
@@ -2429,7 +2428,8 @@
     "juventus contact raum's agents",
     "juventus make contact with raum's agents",
     "milan reportedly make amad approach, with a \u20ac50m question attached",
-    "as roma push for fourth dutchman and alejandro garnacho"
+    "as roma push for fourth dutchman and alejandro garnacho",
+    "amad linked with amorim reunion at ac milan"
   ],
   "tg_update_offset": 263617426,
   "photos": {
@@ -2734,7 +2734,7 @@
     "david alaba": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/20180610_FIFA_Friendly_Match_Austria_vs._Brazil_David_Alaba_850_1632.jpg/330px-20180610_FIFA_Friendly_Match_Austria_vs._Brazil_David_Alaba_850_1632.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
     "vincent joseph": ""
   },
-  "photo_repair_idx": 8,
+  "photo_repair_idx": 9,
   "crests": {
     "milan": "https://r2.thesportsdb.com/images/media/team/badge/wvspur1448806617.png/small",
     "aik": "https://r2.thesportsdb.com/images/media/team/badge/rwsrxq1420769503.png/small",

@@ -1,6 +1,5 @@
 {
   "sent": [
-    "47cb293193bb47747e78737532f0dce8",
     "4849e8ab6e4051e717dc1d2ad55c7db5",
     "tg:FabrizioRomanoTG/68459",
     "tg:FabrizioRomanoTG/68461",
@@ -1499,7 +1498,8 @@
     "e254e2d220a99594ccb3c238a249c2be",
     "406e2dcf2449b214b2db89bc54fa097a",
     "20d8cd84b0922c10a1937b061c9d9a77",
-    "tg:FabrizioRomanoTG/70022"
+    "tg:FabrizioRomanoTG/70022",
+    "4a9622aaa2c0ab8c1cd06688dc0d2a12"
   ],
   "deals": {
     "thompson -> arsenal": 2,
@@ -2127,7 +2127,6 @@
     "interest: ngumoha -> bayern munich"
   ],
   "titles": [
-    "man utd \u2018add surprise former premier league defender\u2019 to january shortlist",
     "report: donnarumma seriously considering serie a return amid inter links",
     "former real madrid and barcelona target: united come knocking for major german d",
     "chelsea reach final verdict on selling malo gusto to liverpool, man utd in janua",
@@ -2426,7 +2425,8 @@
     "transfer rumors, news: barcelona, man united eye benfica's vangelis pavlidis",
     "real madrid react after being \u2018offered\u2019 man utd winger amad diallo \u2018following en",
     "amad diallo's chances of leaving man united have increased following long term i",
-    "\ud83d\udea8 harvey elliott, expected to leave valencia this month as wants loan terminated"
+    "\ud83d\udea8 harvey elliott, expected to leave valencia this month as wants loan terminated",
+    "man utd reach decision on hijacking agreed nott\u2019m forest deal as star flies to e"
   ],
   "tg_update_offset": 263617426,
   "photos": {
@@ -2731,7 +2731,7 @@
     "david alaba": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/20180610_FIFA_Friendly_Match_Austria_vs._Brazil_David_Alaba_850_1632.jpg/330px-20180610_FIFA_Friendly_Match_Austria_vs._Brazil_David_Alaba_850_1632.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
     "vincent joseph": ""
   },
-  "photo_repair_idx": 6,
+  "photo_repair_idx": 7,
   "crests": {
     "milan": "https://r2.thesportsdb.com/images/media/team/badge/wvspur1448806617.png/small",
     "aik": "https://r2.thesportsdb.com/images/media/team/badge/rwsrxq1420769503.png/small",

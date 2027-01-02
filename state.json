@@ -1,8 +1,5 @@
 {
   "sent": [
-    "tg:FabrizioRomanoTG/68495",
-    "tg:FabrizioRomanoTG/68498",
-    "819ccf66a2f62605317a23335037b75f",
     "a9c9d6d627fb5042de8fd0bfb4c72195",
     "fe99ba33a4cc7519603a09ba38a45a5c",
     "2f43b14973ace97c140d458a0fdd67bd",
@@ -1499,7 +1496,10 @@
     "0f4173ba697dbbf8460f8c3534b4676f",
     "6a18856a1c58d8e38220223f77ee3912",
     "799223dc6b06dee17e2d72655b4f99ed",
-    "1eba35c7c875734fce1e9f7126f73c34"
+    "1eba35c7c875734fce1e9f7126f73c34",
+    "dab11378159c3067dd124369782c4cec",
+    "4519471468f2e61b85c9bbc5bc18c1d9",
+    "3780d756922a115e98ae026257dd4f83"
   ],
   "deals": {
     "thompson -> arsenal": 2,
@@ -2129,8 +2129,6 @@
     "interest: camara -> liverpool"
   ],
   "titles": [
-    "xabi alonso says wesley fofana should apologise to chelsea fans",
-    "manchester united offered \u00a325m defender as january transfer opportunity emerges",
     "report: roma renew interest in chelsea winger garnacho",
     "inter weigh up donnarumma move monday's gossip",
     "alejandro garnacho \u2018finds potential chelsea escape route after aston villa loan ",
@@ -2428,7 +2426,9 @@
     "liverpool laughing as darwin nunez reaches shock decision on joining man utd",
     "valencia schedule medical for artem dovbyk",
     "oosterwolde awaits roma: dutchman convinced of capital club",
-    "bayern contact liverpool over 'desired target' ngumoha euro transfer news"
+    "bayern contact liverpool over 'desired target' ngumoha euro transfer news",
+    "inter milan's carlos augusto: fit for sassuolo match",
+    "roma step up pursuit of garnacho amid regular contact with chelsea and his agent"
   ],
   "tg_update_offset": 263617426,
   "photos": {
@@ -2733,7 +2733,7 @@
     "david alaba": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/20180610_FIFA_Friendly_Match_Austria_vs._Brazil_David_Alaba_850_1632.jpg/330px-20180610_FIFA_Friendly_Match_Austria_vs._Brazil_David_Alaba_850_1632.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
     "vincent joseph": ""
   },
-  "photo_repair_idx": 4,
+  "photo_repair_idx": 5,
   "crests": {
     "milan": "https://r2.thesportsdb.com/images/media/team/badge/wvspur1448806617.png/small",
     "aik": "https://r2.thesportsdb.com/images/media/team/badge/rwsrxq1420769503.png/small",

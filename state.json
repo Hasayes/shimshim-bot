@@ -1,8 +1,5 @@
 {
   "sent": [
-    "tg:FabrizioRomanoTG/68459",
-    "tg:FabrizioRomanoTG/68461",
-    "tg:FabrizioRomanoTG/68462",
     "739ce4cb2d66c0372d1716adf0ec002a",
     "43aebfaa15eeb8a036fc3816ebe5dfcb",
     "ac97d0da874e9a21d9a49200ee6af34a",
@@ -1499,7 +1496,10 @@
     "20d8cd84b0922c10a1937b061c9d9a77",
     "tg:FabrizioRomanoTG/70022",
     "4a9622aaa2c0ab8c1cd06688dc0d2a12",
-    "77a98ed8202ea62c885d2c43f49604e0"
+    "77a98ed8202ea62c885d2c43f49604e0",
+    "3da1d360532a64b6a22fab11b414eeed",
+    "f262e791763dc4bd1800b13e6ed96d17",
+    "d062929c224bee31363a2f578b1ace7c"
   ],
   "deals": {
     "thompson -> arsenal": 2,
@@ -2124,12 +2124,10 @@
     "interest: diallo -> psg",
     "interest: diallo -> milan",
     "interest: diallo -> atletico madrid",
-    "interest: ngumoha -> bayern munich"
+    "interest: ngumoha -> bayern munich",
+    "interest: nusa -> arsenal"
   ],
   "titles": [
-    "former real madrid and barcelona target: united come knocking for major german d",
-    "chelsea reach final verdict on selling malo gusto to liverpool, man utd in janua",
-    "rashford's future: could united spoil bayern's plan?",
     "why roma star kone is not a transfer priority for chelsea in january",
     "man utd make approach to sign \u00a333m star wanted by ruben amorim at ac milan metro",
     "man utd make approach to sign \u00a333m star wanted by ruben amorim at ac milan",
@@ -2426,7 +2424,10 @@
     "amad diallo's chances of leaving man united have increased following long term i",
     "\ud83d\udea8 harvey elliott, expected to leave valencia this month as wants loan terminated",
     "man utd reach decision on hijacking agreed nott\u2019m forest deal as star flies to e",
-    "fabrizio romano reveals when real madrid will make a decision on former academy "
+    "fabrizio romano reveals when real madrid will make a decision on former academy ",
+    "arsenal agreement done as fabrizio romano reveals when mammoth transfer could ha",
+    "\u201cmassive\u201d interest in manchester united star as fabrizio romano shares major upd",
+    "lamine camara chooses between liverpool and chelsea with deal agreed"
   ],
   "tg_update_offset": 263617426,
   "photos": {
@@ -2731,7 +2732,7 @@
     "david alaba": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/20180610_FIFA_Friendly_Match_Austria_vs._Brazil_David_Alaba_850_1632.jpg/330px-20180610_FIFA_Friendly_Match_Austria_vs._Brazil_David_Alaba_850_1632.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
     "vincent joseph": ""
   },
-  "photo_repair_idx": 1,
+  "photo_repair_idx": 2,
   "crests": {
     "milan": "https://r2.thesportsdb.com/images/media/team/badge/wvspur1448806617.png/small",
     "aik": "https://r2.thesportsdb.com/images/media/team/badge/rwsrxq1420769503.png/small",

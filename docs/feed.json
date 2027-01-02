@@ -1,5 +1,29 @@
 [
  {
+  "id": "3da1d360532a64b6a22fab11b414eeed",
+  "ts": "2027-01-02T01:15:38+00:00",
+  "kind": "interest",
+  "photo": "",
+  "stage": "\u2014",
+  "player": "Antonio Nusa",
+  "position": "\u2014",
+  "age": "\u2014",
+  "from_club": "RB Leipzig",
+  "to_club": "Arsenal",
+  "fee": "\u2014",
+  "style": "Pacey left-sided attacker who uses direct dribbling and acceleration to create space and score from wide positions.",
+  "fit": "Deploy as a left winger or left forward in Arsenal's attacking setup to provide width, penetration, and goal-scoring threat in the final third.",
+  "source": "Fabrizio Romano (via teamtalk)",
+  "sources": [
+   "Fabrizio Romano"
+  ],
+  "srcTier": "tier1",
+  "summary": "Two separate sources have confirmed Arsenal have an agreement in principle on personal terms with Antonio Nusa, with Fabrizio Romano reporting on the timings of the potential transfer.",
+  "outlet": "teamtalk",
+  "url": "https://www.teamtalk.com/arsenal/antonio-nusa-agreement-done-fabrizio-romano-reveals-when-mammoth-transfer-could-happen",
+  "title": "Arsenal agreement DONE as Fabrizio Romano reveals when mammoth transfer could happen"
+ },
+ {
   "id": "b5b29f451c73535f88563a780041ef01",
   "ts": "2027-01-01T19:00:48+00:00",
   "kind": "interest",

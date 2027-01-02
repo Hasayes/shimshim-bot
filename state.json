@@ -1,6 +1,5 @@
 {
   "sent": [
-    "a5a3653e08851dd852ad498450f32836",
     "147730729ef07f173c0ca677489d38f9",
     "a2c8084b092098ad5a2e5e4a69cb59e3",
     "0497581fea50b85dd3d0890a7f01d1b5",
@@ -1499,7 +1498,8 @@
     "e4795d518d0bc1c77754bbf188583d6c",
     "e0d96dbd4ede0d4bae8bcdc80376f008",
     "c13c3357227b99bf07fccd0cbd04d8de",
-    "2b2266382599176003ab034e09b470a6"
+    "2b2266382599176003ab034e09b470a6",
+    "0ac9fd74bcd0e2cd34e19c7489b7e54a"
   ],
   "deals": {
     "thompson -> arsenal": 2,
@@ -2129,7 +2129,6 @@
     "interest: camara -> liverpool"
   ],
   "titles": [
-    "where does yildiz to paris saint germain stand? the figures, the talks and juven",
     "milan revisit amad diallo interest: what is happening?",
     "fenerbahce to loan out lukaku and move ahead of juve for sorloth",
     "diallo exit? psg, milan and atletico eye man utd winger",
@@ -2428,7 +2427,8 @@
     "liverpool get green light to sign lamine camara in january, he dreams of anfield",
     "milan make first official contact with manchester united as diallo talks begin",
     "milan open talks with manchester united over diallo",
-    "manchester united and ac milan in talks over \u20ac60m transfer"
+    "manchester united and ac milan in talks over \u20ac60m transfer",
+    "amad: talks started between milan and man united as red devils name asking price"
   ],
   "tg_update_offset": 263617426,
   "photos": {
@@ -2733,7 +2733,7 @@
     "david alaba": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/20180610_FIFA_Friendly_Match_Austria_vs._Brazil_David_Alaba_850_1632.jpg/330px-20180610_FIFA_Friendly_Match_Austria_vs._Brazil_David_Alaba_850_1632.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
     "vincent joseph": ""
   },
-  "photo_repair_idx": 8,
+  "photo_repair_idx": 1,
   "crests": {
     "milan": "https://r2.thesportsdb.com/images/media/team/badge/wvspur1448806617.png/small",
     "aik": "https://r2.thesportsdb.com/images/media/team/badge/rwsrxq1420769503.png/small",

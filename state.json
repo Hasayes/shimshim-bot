@@ -1,6 +1,5 @@
 {
   "sent": [
-    "5acdc6d36c7b80158c4a85a11c015075",
     "181ec6263ea9769400ba08e78d3083c6",
     "731d57fca558b88a87fed40915553698",
     "tg:FabrizioRomanoTG/68477",
@@ -1499,7 +1498,8 @@
     "0535116d82375c6dfa6310020766e454",
     "f94ce8bd9fa772ac6b30e9512e860d8d",
     "272ae087f57db06a6f6075eaa1f4c252",
-    "74aaba335f94ba4cb189528f4a3f59bf"
+    "74aaba335f94ba4cb189528f4a3f59bf",
+    "0c2a059d09ed1c1f1b4e9c3381fec56d"
   ],
   "deals": {
     "thompson -> arsenal": 2,
@@ -2128,7 +2128,6 @@
     "interest: nusa -> arsenal"
   ],
   "titles": [
-    "romano: man utd 'in love' with jarell quansah, vivell wants him in january",
     "romano confirms man utd interest in \u00a350m defensive monster \u2013 \u2018top player\u2019",
     "fulham block inter milan\u2019s january approach for calvin bassey",
     "juventus open to kelly sale as man utd, palace and sunderland circle",
@@ -2427,7 +2426,8 @@
     "fabrizio romano names arsenal\u2019s \u201cideal\u201d transfer target as he predicts \u201cabsolute",
     "harvey elliott in talks over shock premier league transfer as liverpool move to ",
     "transfer: alexis sanchez's new club revealed",
-    "mauricio pochettino hints at contract talks for manchester united duo"
+    "mauricio pochettino hints at contract talks for manchester united duo",
+    "latest transfer news and rumors: bayern eyeing ngumoha"
   ],
   "tg_update_offset": 263617426,
   "photos": {
@@ -2732,7 +2732,7 @@
     "david alaba": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/20180610_FIFA_Friendly_Match_Austria_vs._Brazil_David_Alaba_850_1632.jpg/330px-20180610_FIFA_Friendly_Match_Austria_vs._Brazil_David_Alaba_850_1632.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
     "vincent joseph": ""
   },
-  "photo_repair_idx": 6,
+  "photo_repair_idx": 7,
   "crests": {
     "milan": "https://r2.thesportsdb.com/images/media/team/badge/wvspur1448806617.png/small",
     "aik": "https://r2.thesportsdb.com/images/media/team/badge/rwsrxq1420769503.png/small",

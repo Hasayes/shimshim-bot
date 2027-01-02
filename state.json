@@ -1,7 +1,5 @@
 {
   "sent": [
-    "147730729ef07f173c0ca677489d38f9",
-    "a2c8084b092098ad5a2e5e4a69cb59e3",
     "0497581fea50b85dd3d0890a7f01d1b5",
     "9a6975d7816b27ffa90cd1f056eb83fe",
     "tg:FabrizioRomanoTG/68520",
@@ -1499,7 +1497,9 @@
     "e0d96dbd4ede0d4bae8bcdc80376f008",
     "c13c3357227b99bf07fccd0cbd04d8de",
     "2b2266382599176003ab034e09b470a6",
-    "0ac9fd74bcd0e2cd34e19c7489b7e54a"
+    "0ac9fd74bcd0e2cd34e19c7489b7e54a",
+    "6aa5a0df0c6dadbf993e9ca82735930f",
+    "851604924f860ac684ea67dfb52bd37a"
   ],
   "deals": {
     "thompson -> arsenal": 2,
@@ -2129,7 +2129,6 @@
     "interest: camara -> liverpool"
   ],
   "titles": [
-    "milan revisit amad diallo interest: what is happening?",
     "fenerbahce to loan out lukaku and move ahead of juve for sorloth",
     "diallo exit? psg, milan and atletico eye man utd winger",
     "\ud83d\udea8 \ud83d\udfe2 \u26aa\ufe0f thiago pitarch to racing santander on loan from real madrid, deal agreed ",
@@ -2428,7 +2427,8 @@
     "milan make first official contact with manchester united as diallo talks begin",
     "milan open talks with manchester united over diallo",
     "manchester united and ac milan in talks over \u20ac60m transfer",
-    "amad: talks started between milan and man united as red devils name asking price"
+    "amad: talks started between milan and man united as red devils name asking price",
+    "manchester united star keen on reunion with ruben amorim as ac milan start talks"
   ],
   "tg_update_offset": 263617426,
   "photos": {
@@ -2733,7 +2733,7 @@
     "david alaba": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/20180610_FIFA_Friendly_Match_Austria_vs._Brazil_David_Alaba_850_1632.jpg/330px-20180610_FIFA_Friendly_Match_Austria_vs._Brazil_David_Alaba_850_1632.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
     "vincent joseph": ""
   },
-  "photo_repair_idx": 1,
+  "photo_repair_idx": 2,
   "crests": {
     "milan": "https://r2.thesportsdb.com/images/media/team/badge/wvspur1448806617.png/small",
     "aik": "https://r2.thesportsdb.com/images/media/team/badge/rwsrxq1420769503.png/small",
